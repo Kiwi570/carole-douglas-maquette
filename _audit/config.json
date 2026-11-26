@@ -1,0 +1,6 @@
+{
+  "siteActuel": "www.carole-douglas.com",
+  "pagesTypes": ["/", "/accompagnements", "/renaissance-energie", "/entreprises", "/rendez-vous"],
+  "effets": ["cairn", "cairn-defait", "decoupe-galet", "phrases-allumees", "equilibre"],
+  "grille": { "dispenses": {} }
+}

@@ -1,0 +1,16 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HealthAndBeautyBusiness",
+  "name": "Carole Douglas, sophrologue et naturopathe",
+  "url": "https://carole-douglas-maquette.vercel.app/",
+  "telephone": "+33628209664",
+  "email": "Caroledouglas76@yahoo.com",
+  "address": { "@type": "PostalAddress", "streetAddress": "107 avenue Foch", "addressLocality": "Le Havre", "addressCountry": "FR" },
+  "sameAs": ["https://www.instagram.com/carole_douglas_sophro_naturo/", "https://www.facebook.com/caroleDouglasSophrologue", "https://www.youtube.com/@CaroleDouglas"],
+  "makesOffer": [
+    { "@type": "Offer", "name": "Séance de sophrologie", "price": "65", "priceCurrency": "EUR" },
+    { "@type": "Offer", "name": "Séance de naturopathie", "price": "75", "priceCurrency": "EUR" },
+    { "@type": "Offer", "name": "Renaissance Énergie, accompagnement de 3 mois", "price": "490", "priceCurrency": "EUR" }
+  ],
+  "description": { "fr": "Sophrologue, naturopathe et formatrice au Havre : prévention santé et énergie, séances au cabinet ou en visio, accompagnement Renaissance Énergie et formations TINOVA pour les entreprises." }
+}

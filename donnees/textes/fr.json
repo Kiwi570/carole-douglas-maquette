@@ -1,0 +1,343 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "English version",
+    "actionEntete": "Prendre rendez-vous",
+    "appeler": "Appeler",
+    "sommaire": "Sommaire",
+    "confort": "Suivre Carole",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette de présentation : formulaires et réservations simulés, rien n'est envoyé.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Sophrologie · Naturopathie · Le Havre",
+    "metier": "Sophrologue, naturopathe et formatrice",
+    "legal": "Mentions légales · Politique de confidentialité : à compléter",
+    "declaration": "Déclaration d'activité enregistrée sous le numéro 28760800876. Cet enregistrement ne vaut pas agrément de l'État.",
+    "sante": "La sophrologie et la naturopathie ne remplacent pas un traitement médical : en cas de problème de santé, consultez un professionnel de santé.",
+    "surRendezVous": "Sur rendez-vous uniquement",
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "youtube": "YouTube",
+    "nouvelOnglet": "(s'ouvre dans un nouvel onglet)",
+    "visio": "Au cabinet ou en visio",
+    "logoAccueil": "Carole Douglas, retour à l'accueil",
+    "actionCourte": "Rendez-vous"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Carole Douglas · Sophrologue et naturopathe au Havre",
+      "description": "Prévention santé et énergie : sophrologie, naturopathie et accompagnement Renaissance Énergie au Havre, au cabinet avenue Foch ou en visio.",
+      "nav": "Accueil",
+      "partageAlt": "Carole Douglas, sophrologue et naturopathe au Havre : retrouver une énergie stable",
+      "accroche": "Retrouver une énergie stable"
+    },
+    "accompagnements": {
+      "titre": "Accompagnements · Carole Douglas, sophrologie et naturopathie au Havre",
+      "description": "L'approche de Carole Douglas en cinq leviers, la sophrologie (65 €), la naturopathie (75 €), la sophrologie collective du mercredi et les tarifs.",
+      "nav": "Accompagnements",
+      "partageAlt": "Les accompagnements de Carole Douglas : sophrologie, naturopathie et séances collectives",
+      "accroche": "Sophrologie, naturopathie, collectif"
+    },
+    "renaissance-energie": {
+      "titre": "Renaissance Énergie · Accompagnement de 3 mois au Havre ou en visio",
+      "description": "Un accompagnement premium de 3 mois en sophrologie et naturopathie, dédié aux femmes qui veulent sortir du stress chronique : 490 €, appel découverte offert.",
+      "nav": "Renaissance Énergie",
+      "partageAlt": "Renaissance Énergie : accompagnement de 3 mois, 490 €",
+      "accroche": "3 mois pour retrouver de l'énergie"
+    },
+    "entreprises": {
+      "titre": "Entreprises · TINOVA Formation, prévention santé et QVCT au Havre",
+      "description": "Formations, ateliers QVCT, conférences et sophrologie en entreprise au Havre et alentours : gestion du stress, sommeil, sédentarité. Sur devis.",
+      "nav": "Entreprises",
+      "partageAlt": "TINOVA Formation : prévention santé et QVCT pour les entreprises",
+      "accroche": "Prévention santé et QVCT"
+    },
+    "rendez-vous": {
+      "titre": "Rendez-vous et contact · Carole Douglas, 107 avenue Foch, Le Havre",
+      "description": "Demandez un rendez-vous de sophrologie, de naturopathie ou l'appel découverte de Renaissance Énergie : au cabinet du 107 avenue Foch ou en visio.",
+      "nav": "Rendez-vous",
+      "partageAlt": "Prendre rendez-vous avec Carole Douglas au Havre ou en visio",
+      "accroche": "Au cabinet ou en visio"
+    },
+    "404": {
+      "titre": "Page introuvable · Carole Douglas",
+      "description": "Cette page n'existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    }
+  },
+  "accueil": {
+    "hero": {
+      "surtitre": "Sophrologue et naturopathe · Le Havre",
+      "titre1": "Retrouver",
+      "titre2": "une énergie",
+      "titre3": "stable",
+      "texte": "Comprendre ce qui épuise votre corps, puis réactiver pas à pas vos ressources : stress, sommeil, respiration, mouvement, alimentation.",
+      "action": "Prendre rendez-vous",
+      "approche": "Découvrir mon approche",
+      "info": "Cabinet au 107 avenue Foch, Le Havre · ou en visio",
+      "alt": "Mer calme au petit matin, vue depuis une plage de galets",
+      "cairn": "Cinq galets empilés en équilibre"
+    },
+    "reconnaitre": {
+      "titre": "Vous vous reconnaissez ?",
+      "intro": "Ce que décrivent souvent les femmes qui poussent la porte du cabinet :",
+      "conclusion": "L'objectif n'est pas de faire plus d'efforts. C'est de comprendre ce qui épuise votre corps, et de réactiver progressivement vos ressources naturelles d'énergie.",
+      "lien": "Voir l'accompagnement Renaissance Énergie",
+      "alt": "Une femme de dos, enveloppée dans un plaid, près d'une fenêtre qui donne sur la mer"
+    },
+    "leviers": {
+      "surtitre": "Mon approche",
+      "titre": "Cinq leviers qui tiennent ensemble",
+      "texte": "Une approche globale de la prévention santé : on explore ensemble ce qui influence votre énergie au quotidien, levier par levier.",
+      "lien": "Découvrir l'approche en détail"
+    },
+    "outils": {
+      "surtitre": "Mes outils",
+      "titre": "Sophrologie, naturopathie, et un temps en groupe",
+      "texte": "Séances individuelles au cabinet ou en visio, et une séance collective chaque mercredi au Havre.",
+      "voir": "En savoir plus"
+    },
+    "renaissance": {
+      "mot1": "Renaissance",
+      "mot2": "Énergie",
+      "legende": "Accompagnement premium · 3 mois · 490 €",
+      "titre": "Trois mois pour sortir du stress chronique",
+      "texte": "Un accompagnement individuel qui réunit la sophrologie et la naturopathie, dédié aux femmes qui veulent retrouver une énergie plus stable et durable.",
+      "inclus1": "Appel découverte de 30 minutes offert, sans engagement",
+      "inclus2": "Un suivi chaque semaine, une fiche conseil à chaque séance",
+      "inclus3": "Accès au studio en ligne en bonus",
+      "action": "Découvrir Renaissance Énergie",
+      "appel": "Réserver l'appel découverte",
+      "alt": "Une femme de dos marche au bord de l'eau au lever du jour"
+    },
+    "cabinet": {
+      "surtitre": "Votre accompagnante",
+      "titre": "Carole Douglas, au cabinet ou en visio",
+      "texte": "Sophrologue, naturopathe et formatrice, Carole vous reçoit au cabinet du 107 avenue Foch, au Havre, ou en visio, où que vous soyez. Elle intervient aussi en entreprise avec TINOVA Formation et partage des séances guidées sur sa chaîne YouTube.",
+      "point1": "Séance d'1 h à 1 h 30, sur rendez-vous uniquement",
+      "point2": "Paiement par chèque ou en espèces, le jour de la séance",
+      "point3": "Certaines mutuelles peuvent prendre en charge la sophrologie : renseignez-vous",
+      "action": "Prendre rendez-vous",
+      "plan": "Plan schématique, non à l'échelle",
+      "planTitre": "Plan schématique du centre du Havre : l'avenue Foch mène à la mer, le cabinet est au numéro 107",
+      "mer": "La Manche",
+      "avenue": "Avenue Foch",
+      "repere": "Cabinet · 107",
+      "acces": "Plan et accès",
+      "altCarole": "Carole Douglas, sophrologue et naturopathe, assise dans un canapé",
+      "altCabinet": "Le cabinet de Carole Douglas au Havre : fresque dorée et plantes"
+    },
+    "entreprises": {
+      "surtitre": "TINOVA Formation",
+      "titre": "Pour les entreprises : prévenir l'épuisement",
+      "texte": "Formations, ateliers QVCT et conférences pour vos équipes, au Havre et alentours. Sur devis.",
+      "action": "Voir les formations et ateliers",
+      "devis": "Demander un devis",
+      "alt": "Table de réunion avec carnets et verres d'eau dans la lumière du matin"
+    },
+    "entre": {
+      "surtitre": "Entre deux séances",
+      "titre": "Des programmes à suivre chez vous",
+      "texte": "Des séances guidées pour le soir, le matin et les périodes chargées, à suivre à votre rythme.",
+      "youtube": "Séances gratuites sur YouTube",
+      "lettre": "La lettre de Carole",
+      "lettreTexte": "Conseils de saison et nouvelles séances, de temps en temps.",
+      "prenom": "Prénom",
+      "email": "E-mail",
+      "rejoindre": "Rejoindre la lettre",
+      "donnees": "Votre prénom et votre e-mail servent seulement à envoyer la lettre ; désinscription en un clic. <a href=\"#pied\">Politique de confidentialité : à compléter</a>."
+    },
+    "appel": {
+      "titre": "Un premier pas, à votre rythme",
+      "texte": "Une question avant de vous lancer ? Appelez Carole ou demandez un rendez-vous : elle vous rappelle pour fixer le moment.",
+      "action": "Prendre rendez-vous",
+      "appeler": "Appeler le 06 28 20 96 64"
+    }
+  },
+  "accompagnements": {
+    "titre1": "Mes",
+    "titre2": "accompagnements",
+    "texte": "Une approche centrée sur la prévention santé : comprendre ce qui influence votre énergie, puis choisir l'outil qui vous convient.",
+    "action": "Prendre rendez-vous",
+    "info": "Sophrologie 65 € · Naturopathie 75 €",
+    "alt": "Pièce de séance paisible, deux fauteuils, un plaid et la lumière du matin",
+    "sommaire": "Sur cette page",
+    "approche": {
+      "titre": "L'approche en cinq leviers",
+      "texte": "On regarde ensemble ce qui pèse sur votre énergie. Chaque levier se travaille en séance et chez vous, avec des outils simples."
+    },
+    "sophro": {
+      "surtitre": "Séance individuelle · 65 €",
+      "titre": "Sophrologie",
+      "texte": "Quand le stress s'installe, que les tensions s'accumulent et que le mental ne s'arrête jamais, la sophrologie aide à ralentir, respirer et relâcher. Elle développe une meilleure écoute du corps et de ses sensations.",
+      "outils": "Respiration, relaxation, mouvement doux et visualisation",
+      "but": "Mieux réguler le stress, favoriser la récupération, préserver l'énergie au quotidien",
+      "forfait": "Aussi en forfait : bilan et 4 séances (tarif donné à la réservation)",
+      "alt": "Une femme de dos, assise face à la mer sur une plage de galets"
+    },
+    "naturo": {
+      "surtitre": "Séance individuelle · 75 €",
+      "titre": "Naturopathie",
+      "texte": "Une approche globale et personnalisée pour comprendre vos habitudes, repérer les déséquilibres du quotidien et mettre en place des changements simples et durables. L'idée n'est pas de tout bouleverser, mais de trouver les leviers qui soutiennent votre énergie et votre récupération.",
+      "outils": "Alimentation, sommeil, mouvement, gestion du stress, respiration, rythme de vie",
+      "but": "Premier bilan, puis séances de suivi",
+      "forfait": "Aussi en forfait : bilan et 3 séances (tarif donné à la réservation)",
+      "alt": "Bol de soupe de saison, pain et tisane près d'une fenêtre"
+    },
+    "collectif": {
+      "surtitre": "Séance collective · mercredi 18 h – 19 h",
+      "titre": "Sophrologie en groupe",
+      "texte": "En petit groupe, chez À Corps et Âmes, studio de yoga et salon de soins du quartier Notre-Dame. Chaque séance invite à la détente, à la régénération et à l'écoute de soi.",
+      "citation": "Un temps pour soi, mais aussi une énergie qui se partage.",
+      "lieu": "À Corps et Âmes · 42 rue des Galions, Le Havre",
+      "reserver": "Réserver sa place chez À Corps et Âmes",
+      "alt": "Studio clair avec des tapis disposés en cercle, le soir"
+    },
+    "tarifs": {
+      "titre": "Tarifs",
+      "texte": "Au cabinet ou en visio, sur rendez-vous uniquement.",
+      "entreprise": "Entreprises",
+      "devis": "sur devis",
+      "paiement": "Paiement par chèque ou en espèces, le jour de la séance.",
+      "mutuelle": "Certaines mutuelles peuvent prendre en charge la sophrologie : renseignez-vous auprès de la vôtre.",
+      "annulation": "Un empêchement ? Prévenez au moins 24 h à l'avance."
+    },
+    "appel": {
+      "titre": "Par où commencer ?",
+      "texte": "Si vous hésitez entre sophrologie et naturopathie, dites-le dans votre demande : Carole vous oriente au premier échange.",
+      "action": "Prendre rendez-vous"
+    }
+  },
+  "renaissance": {
+    "surtitre": "Accompagnement premium · dédié aux femmes",
+    "titre1": "Renaissance",
+    "titre2": "Énergie",
+    "texte": "Trois mois en sophrologie et naturopathie pour sortir du stress chronique et retrouver une énergie plus stable et durable.",
+    "action": "Réserver l'appel découverte",
+    "info": "Appel de 30 minutes offert, sans engagement",
+    "alt": "Une femme de dos marche au bord de l'eau au lever du jour",
+    "duree": "3 mois",
+    "prix": "490 €",
+    "modalites": "Au cabinet, avenue Foch, ou en visio",
+    "pourqui": {
+      "titre": "Pour qui ?",
+      "texte": "Pour les femmes qui se reconnaissent dans l'une de ces situations :"
+    },
+    "piliers": {
+      "titre": "Cinq piliers, travaillés ensemble",
+      "texte": "L'objectif n'est pas de faire plus d'efforts, mais de comprendre ce qui épuise votre corps et de réactiver progressivement vos ressources."
+    },
+    "travail": {
+      "titre": "Ce que nous travaillons",
+      "note": "Ces objectifs se travaillent ensemble : chaque parcours est différent et aucun résultat n'est garanti."
+    },
+    "inclus": {
+      "titre": "Ce qui est compris"
+    },
+    "modalitesTitre": "Modalités",
+    "acompte": "Acompte de 100 € à la réservation, solde réglé sur place.",
+    "deuxFois": "Paiement possible en deux fois.",
+    "annulation": "Annulation : prévenir au moins 24 h à l'avance.",
+    "immersion": "Envie d'essayer d'abord ? Une journée Immersion Renaissance Énergie existe aussi (tarif donné à la réservation).",
+    "appel": {
+      "titre": "Commencer par une conversation",
+      "texte": "Trente minutes au téléphone ou en visio pour faire le point sur votre énergie et voir si l'accompagnement vous correspond. Offert et sans engagement.",
+      "action": "Réserver l'appel découverte",
+      "altPortrait": "Portrait de Carole Douglas",
+      "avec": "Avec Carole Douglas, sophrologue et naturopathe"
+    }
+  },
+  "entreprises": {
+    "surtitre": "TINOVA Formation",
+    "titre1": "Prévention santé",
+    "titre2": "et QVCT",
+    "texte": "Prévenir l'épuisement et renforcer la performance durable de vos équipes : formations, ateliers, conférences et séances de sophrologie au Havre et alentours.",
+    "action": "Demander un devis",
+    "info": "Formations, ateliers et conférences · sur devis",
+    "alt": "Salle de réunion lumineuse et vide, chaises en cercle et plantes",
+    "formations": {
+      "titre": "Formations professionnelles",
+      "texte": "Des formations qui allient théorie et pratique."
+    },
+    "ateliers": {
+      "titre": "Ateliers QVCT",
+      "texte": "Des ateliers courts pour sensibiliser vos équipes et leur donner des outils concrets.",
+      "alt": "Table de réunion avec carnets, verres d'eau et lumière du matin"
+    },
+    "sophro": {
+      "titre": "Sophrologie en entreprise",
+      "texte": "Des séances de 30 minutes ou d'1 heure, dans vos locaux au Havre et alentours, pour améliorer le bien-être et la performance de vos collaborateurs.",
+      "duree": "30 min ou 1 h"
+    },
+    "evenements": {
+      "titre": "Conférences et événements",
+      "texte": "Conférences, séminaires et team-building autour de la prévention santé."
+    },
+    "devis": {
+      "titre": "Demander un devis",
+      "texte": "Décrivez votre besoin en quelques lignes : Carole vous répond avec une proposition adaptée.",
+      "entreprise": "Entreprise",
+      "nom": "Nom et prénom",
+      "email": "E-mail professionnel",
+      "tel": "Téléphone",
+      "format": "Ce qui vous intéresse",
+      "effectif": "Nombre de personnes concernées",
+      "message": "Votre besoin",
+      "envoyer": "Envoyer la demande",
+      "donnees": "Vos coordonnées servent seulement à répondre à votre demande. <a href=\"#pied\">Politique de confidentialité : à compléter</a>."
+    }
+  },
+  "rdv": {
+    "titre": "Prendre rendez-vous",
+    "texte": "Choisissez une prestation et vos préférences : Carole vous rappelle pour fixer l'heure.",
+    "info": "06 28 20 96 64 · 107 avenue Foch, Le Havre",
+    "etapes": "Trois étapes : la prestation, vos préférences, vos coordonnées.",
+    "etape1": "Prestation",
+    "etape2": "Préférences",
+    "etape3": "Coordonnées",
+    "choisir": "Quelle prestation ?",
+    "lieu": "Où ?",
+    "cabinet": "Au cabinet, avenue Foch",
+    "visio": "En visio",
+    "moment": "Moment préféré",
+    "matin": "Matin",
+    "apresmidi": "Après-midi",
+    "soir": "Fin de journée",
+    "precision": "Une précision (facultatif)",
+    "nom": "Nom et prénom",
+    "email": "E-mail",
+    "tel": "Téléphone",
+    "suivant": "Continuer",
+    "precedent": "Retour",
+    "envoyer": "Envoyer la demande",
+    "recap": "Votre demande",
+    "recapVide": "Choisissez une prestation pour commencer.",
+    "rappel": "Carole vous rappelle pour fixer l'heure : aucun créneau n'est réservé en ligne.",
+    "donnees": "Vos coordonnées servent seulement à organiser le rendez-vous. <a href=\"#pied\">Politique de confidentialité : à compléter</a>.",
+    "alt": "Coin d'accueil calme avec fauteuil, plante et lumière douce",
+    "contact": {
+      "titre": "Contact et accès",
+      "telephone": "Téléphone",
+      "email": "E-mail",
+      "adresse": "Cabinet",
+      "collectif": "Séance collective",
+      "collectifLieu": "À Corps et Âmes, 42 rue des Galions (quartier Notre-Dame), le mercredi de 18 h à 19 h",
+      "conditions": "Paiement par chèque ou en espèces, le jour de la séance. Annulation : prévenir au moins 24 h à l'avance."
+    },
+    "aChoisir": "À choisir"
+  },
+  "introuvable": {
+    "titre": "Ce chemin ne mène pas au cabinet",
+    "texte": "La page que vous cherchez n'existe pas ou a changé d'adresse. Revenez à l'accueil, ou prenez directement rendez-vous.",
+    "retour": "Revenir à l'accueil",
+    "rdv": "Prendre rendez-vous",
+    "alt": "Un galet seul sur le sable mouillé, la mer au loin"
+  }
+}

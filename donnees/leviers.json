@@ -1,0 +1,7 @@
+[
+  { "id": "stress", "galet": 1, "titre": { "fr": "Stress et système nerveux" }, "court": { "fr": "Stress" }, "texte": { "fr": "Comprendre l'effet du stress sur l'énergie, la récupération et le sommeil, puis réapprendre à revenir au calme." } },
+  { "id": "sommeil", "galet": 2, "titre": { "fr": "Sommeil et récupération" }, "court": { "fr": "Sommeil" }, "texte": { "fr": "Comprendre comment vous récupérez et adopter des habitudes favorables à un sommeil de qualité." } },
+  { "id": "respiration", "galet": 3, "titre": { "fr": "Respiration" }, "court": { "fr": "Respiration" }, "texte": { "fr": "Utiliser le souffle pour réguler, récupérer et se reconnecter à son corps." } },
+  { "id": "mouvement", "galet": 4, "titre": { "fr": "Mouvement" }, "court": { "fr": "Mouvement" }, "texte": { "fr": "Remettre l'activité physique au cœur de la vitalité, progressivement et sans épuisement." } },
+  { "id": "alimentation", "galet": 5, "titre": { "fr": "Alimentation et micronutrition" }, "court": { "fr": "Alimentation" }, "texte": { "fr": "Soutenir les besoins de l'organisme par une alimentation adaptée et une approche individualisée." } }
+]

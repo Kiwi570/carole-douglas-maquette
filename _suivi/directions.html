@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carole Douglas · directions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Albert+Sans:wght@400;600&family=Gloock&family=Hanken+Grotesk:wght@400;600&family=Petrona:ital,wght@0,500;1,500&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE planche de travail, claire et calme
+   IDEA trois directions côte à côte, comme des nuanciers posés sur une table
+   PICTURE chaque carte montre son premier écran en miniature, palette et titres réels
+   COLOUR chaque carte garde ses propres couleurs, le cadre reste neutre
+   TYPE chaque direction avec ses polices, le cadre en Albert Sans
+   LAYOUT trois colonnes, une seule sous 900 px */
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#f4f3f0;color:#1d1d1b;font:16px/1.55 "Albert Sans",system-ui,sans-serif;overflow-x:clip}
+header{padding:clamp(24px,4vw,48px) max(5vw,16px) 8px}
+header h1{font:400 clamp(28px,4vw,44px)/1.08 "Young Serif",serif;margin:0 0 8px}
+header p{margin:0;max-width:70ch;color:#4a4a46}
+.grille{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding:24px max(5vw,16px) 48px}
+@media(max-width:1000px){.grille{grid-template-columns:minmax(0,1fr)}}
+.dir{border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 1px 0 rgba(0,0,0,.06),0 10px 30px -18px rgba(0,0,0,.25);display:flex;flex-direction:column}
+.ecran{position:relative;aspect-ratio:16/10;padding:22px 22px 18px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.ecran .nav{position:absolute;top:14px;left:22px;right:22px;display:flex;justify-content:space-between;font-size:13px;opacity:.85}
+.ecran .bouton{display:inline-block;margin-top:12px;padding:9px 16px;border-radius:999px;font-size:13px;font-weight:600}
+.etiquette{font-size:13px;letter-spacing:.02em;margin:0 0 6px;opacity:.8}
+.corps{padding:20px 22px 24px;display:grid;gap:16px}
+.corps h2{font-size:20px;margin:0;font-weight:600}
+.reco{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:#1d1d1b;color:#fff;margin-left:6px;vertical-align:middle}
+.nuancier{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.nuancier div{border-radius:8px;height:58px;padding:6px;font-size:13px;display:flex;align-items:flex-end;line-height:1.2}
+.contraste{font-size:13px;color:#4a4a46;margin:0}
+.typo p{margin:0}
+dl{margin:0;display:grid;gap:10px}
+dt{font-weight:600;font-size:14px}
+dd{margin:0;font-size:15px;color:#33332f}
+ol{margin:0;padding-left:20px;font-size:15px;color:#33332f}
+ol li{margin:2px 0}
+/* A · Cairn */
+.a .ecran{background:#ECEAE6;color:#1F2B33}
+.a .ecran>div:not(.cairn):not(.nav){max-width:62%}
+.a .titre{font:400 clamp(26px,2.6vw,36px)/1.05 "Young Serif",serif;margin:0;max-width:12ch}
+.a .titre em{font-style:normal;color:#17616E}
+.a .bouton{background:#17616E;color:#fff}
+.a .corps{font-family:"Albert Sans",sans-serif}
+.a .cairn{position:absolute;right:26px;bottom:20px;width:34%;display:flex;flex-direction:column;align-items:center;gap:3px}
+.a .cairn span{display:block;background:linear-gradient(160deg,#a9a59d,#6e6a63);border-radius:50%;box-shadow:inset -6px -6px 12px rgba(0,0,0,.18),inset 4px 4px 8px rgba(255,255,255,.35)}
+/* B · Horizon */
+.b .ecran{background:linear-gradient(#c9d3d8 0 54%,#7f95a0 54% 100%);color:#132232}
+.b .ecran::before{content:"";position:absolute;left:0;right:0;top:54%;height:1px;background:#fff;opacity:.9}
+.b .ecran .soleil{position:absolute;left:62%;top:calc(54% - 22px);width:44px;height:44px;border-radius:50%;background:#e8a06a;clip-path:inset(0 0 50% 0)}
+.b .titre{font:400 clamp(26px,2.6vw,36px)/1.05 "Gloock",serif;margin:0;max-width:13ch;position:absolute;top:22%;left:22px}
+.b .ecran>div:last-child{color:#fff}
+.b .bouton{background:#AD4A1C;color:#fff}
+.b .corps{font-family:"Hanken Grotesk",sans-serif}
+/* C · Carnet */
+.c .ecran{background:#F4F1EA;color:#23261F;display:grid;grid-template-columns:1.1fr .9fr;gap:14px;align-items:end}
+.c .titre{font:500 clamp(26px,2.6vw,36px)/1.05 "Petrona",serif;margin:0}
+.c .titre i{color:#3F5E3A}
+.c .bouton{background:#3F5E3A;color:#fff}
+.c .sommaire{font:400 13px/1.5 "Work Sans",sans-serif;border-left:1px solid #23261f33;padding-left:12px}
+.c .sommaire b{font-family:"Petrona",serif;font-style:italic;font-weight:500;color:#3F5E3A;margin-right:6px}
+.c .corps{font-family:"Work Sans",sans-serif}
+footer{padding:0 max(5vw,16px) 40px;color:#4a4a46;font-size:14px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Carole Douglas, trois directions</h1>
+  <p>Sophrologue, naturopathe et formatrice au Havre. Chaque direction garde le même contenu (vos cinq leviers, vos trois outils, Renaissance Énergie, TINOVA pour les entreprises) et change l'ambiance, la palette, les titres et l'idée qui relie le site.</p>
+</header>
+<main class="grille">
+
+<article class="dir a">
+  <div class="ecran">
+    <div class="nav"><span>Carole Douglas</span><span>Approche · Outils · Renaissance · Entreprises</span></div>
+    <div>
+      <p class="etiquette">Sophrologie et naturopathie · Le Havre ou visio</p>
+      <p class="titre">Retrouver une énergie <em>stable</em></p>
+      <span class="bouton">Prendre rendez-vous</span>
+    </div>
+    <div class="cairn" aria-hidden="true">
+      <span style="width:38%;height:22px"></span><span style="width:52%;height:26px"></span><span style="width:66%;height:28px"></span><span style="width:82%;height:32px"></span><span style="width:96%;height:36px"></span>
+    </div>
+  </div>
+  <div class="corps">
+    <h2>A · Le cairn de galets <span class="reco">Recommandé</span></h2>
+    <p style="margin:0">Clair, minéral et doux. Les galets de la plage du Havre, empilés en équilibre : vos cinq leviers qui tiennent ensemble.</p>
+    <div class="nuancier">
+      <div style="background:#ECEAE6;border:1px solid #0001">Galet<br>#ECEAE6</div>
+      <div style="background:#DCD8D0">Sable gris<br>#DCD8D0</div>
+      <div style="background:#1F2B33;color:#ECEAE6">Ardoise<br>#1F2B33</div>
+      <div style="background:#17616E;color:#fff">Bleu Manche<br>#17616E</div>
+    </div>
+    <p class="contraste">Bouton blanc sur bleu Manche : 7,1:1. Texte ardoise sur galet : 12:1.</p>
+    <div class="typo"><p style="font:400 22px/1.1 'Young Serif',serif">Young Serif, titres ronds et francs</p><p>Albert Sans pour le texte, sobre et très lisible.</p></div>
+    <dl>
+      <dt>L'idée qui relie</dt><dd>À l'ouverture, cinq galets tombent et s'empilent à côté du titre. Plus bas, le cairn se défait : chaque galet devient l'un de vos leviers (stress, sommeil, respiration, mouvement, alimentation). L'idée reste là, nulle part ailleurs.</dd>
+      <dt>Plan de l'accueil</dt><dd><ol><li>Ouverture et cairn</li><li>« Vous vous reconnaissez ? »</li><li>Les cinq leviers</li><li>Mes outils, avec les vrais tarifs</li><li>Renaissance Énergie, bande ardoise</li><li>Le cabinet, avenue Foch</li><li>Entreprises (TINOVA)</li><li>Studio en ligne et blog</li><li>Appel final</li></ol></dd>
+      <dt>Animations principales</dt><dd>Galets qui se posent avec un petit rebond, photos révélées par une découpe en forme de galet, cartes qui s'empilent, voile en vague comme la marée sur les galets.</dd>
+      <dt>Favorite la plus proche</dt><dd>Agence AE : même harmonie claire et sombre, photos en grand.</dd>
+    </dl>
+  </div>
+</article>
+
+<article class="dir b">
+  <div class="ecran">
+    <div class="nav" style="color:#132232"><span>Carole Douglas</span><span>Approche · Outils · Renaissance</span></div>
+    <p class="titre">Quand l'énergie se lève à nouveau</p>
+    <span class="soleil" aria-hidden="true"></span>
+    <div>
+      <p class="etiquette">Prévention santé et énergie · Le Havre</p>
+      <span class="bouton">Prendre rendez-vous</span>
+    </div>
+  </div>
+  <div class="corps">
+    <h2>B · Horizon de la Manche</h2>
+    <p style="margin:0">Clair et sombre alternés, lumière du port au petit matin. Renaissance Énergie comme un jour qui se lève.</p>
+    <div class="nuancier">
+      <div style="background:#E7ECEE;border:1px solid #0001">Brume<br>#E7ECEE</div>
+      <div style="background:#C9D3D8">Ciel<br>#C9D3D8</div>
+      <div style="background:#132232;color:#E7ECEE">Marine<br>#132232</div>
+      <div style="background:#AD4A1C;color:#fff">Feu de port<br>#AD4A1C</div>
+    </div>
+    <p class="contraste">Bouton blanc sur feu de port : 5,6:1. Texte marine sur brume : 13,5:1.</p>
+    <div class="typo"><p style="font:400 22px/1.1 'Gloock',serif">Gloock, titres élégants, très contrastés</p><p style="font-family:'Hanken Grotesk'">Hanken Grotesk pour le texte.</p></div>
+    <dl>
+      <dt>L'idée qui relie</dt><dd>Une ligne d'horizon se trace à l'ouverture, la mer ondule doucement (WebGL), et au fil de la page la brume se lève : le fond passe du gris-bleu du matin au clair du jour.</dd>
+      <dt>Plan de l'accueil</dt><dd>Ouverture plein cadre sur la mer, puis le ciel et la mer partagent chaque grande section : texte en haut, image en bas.</dd>
+      <dt>Animations principales</dt><dd>Horizon qui se dessine, onde sur l'eau, brume qui se dissipe au défilement, voile en rideau.</dd>
+      <dt>Favorite la plus proche</dt><dd>Les Plus Hautes Eaux et Ice Attitude : un beau moment d'ouverture tiré du lieu.</dd>
+    </dl>
+  </div>
+</article>
+
+<article class="dir c">
+  <div class="ecran">
+    <div class="nav"><span>Carole Douglas</span><span>Carnet · Outils · Studio</span></div>
+    <div>
+      <p class="etiquette">Le carnet d'énergie</p>
+      <p class="titre">Comprendre ce qui <i>vous épuise</i></p>
+      <span class="bouton">Prendre rendez-vous</span>
+    </div>
+    <div class="sommaire"><div><b>1</b>Stress</div><div><b>2</b>Sommeil</div><div><b>3</b>Respiration</div><div><b>4</b>Mouvement</div><div><b>5</b>Alimentation</div></div>
+  </div>
+  <div class="corps">
+    <h2>C · Le carnet d'énergie</h2>
+    <p style="margin:0">Clair et éditorial, comme un magazine de santé bien fait. Votre blog et vos programmes mis en avant.</p>
+    <div class="nuancier">
+      <div style="background:#F4F1EA;border:1px solid #0001">Lin<br>#F4F1EA</div>
+      <div style="background:#DDE3D3">Sauge<br>#DDE3D3</div>
+      <div style="background:#23261F;color:#F4F1EA">Encre<br>#23261F</div>
+      <div style="background:#3F5E3A;color:#fff">Mousse<br>#3F5E3A</div>
+    </div>
+    <p class="contraste">Bouton blanc sur mousse : 7,3:1. Texte encre sur lin : 13,5:1.</p>
+    <div class="typo"><p style="font:500 22px/1.1 'Petrona',serif"><i>Petrona</i>, titres éditoriaux en italique</p><p style="font-family:'Work Sans'">Work Sans pour le texte.</p></div>
+    <dl>
+      <dt>L'idée qui relie</dt><dd>Une Une de magazine : grand titre, grande photo, sommaire des cinq leviers qui s'ouvre comme des onglets. Les articles du blog et le studio en rangée.</dd>
+      <dt>Plan de l'accueil</dt><dd>Une éditoriale, sommaire des leviers, outils, Renaissance en dossier, articles, studio, appel final.</dd>
+      <dt>Animations principales</dt><dd>Titres en lignes, traits qui se dessinent sous les rubriques, rangée d'articles qui glisse, voile qui monte comme une page.</dd>
+      <dt>Favorite la plus proche</dt><dd>Fit-Tri et Lemoy : sobres, tenus d'un bout à l'autre.</dd>
+    </dl>
+  </div>
+</article>
+
+</main>
+<footer>Ce que les trois gardent : vrais tarifs (65 €, 75 €, 490 €), cabinet au 107 avenue Foch, séances en visio, sophrologie collective le mercredi à 18 h, aucune promesse de guérison, mention « ne remplace pas un traitement médical ».</footer>
+</body>
+</html>

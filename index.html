@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Carole Douglas · Sophrologue et naturopathe au Havre</title>
+<meta name="description" content="Prévention santé et énergie : sophrologie, naturopathie et accompagnement Renaissance Énergie au Havre, au cabinet avenue Foch ou en visio.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://carole-douglas-maquette.vercel.app/">
+<style>:root{--fond:#ECEAE6;--texte:#1F2B33;--voile-fond:#1F2B33}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/young-serif-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/albert-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#ECEAE6">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Carole Douglas">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Carole Douglas · Sophrologue et naturopathe au Havre">
+<meta property="og:description" content="Prévention santé et énergie : sophrologie, naturopathie et accompagnement Renaissance Énergie au Havre, au cabinet avenue Foch ou en visio.">
+<meta property="og:url" content="https://carole-douglas-maquette.vercel.app/">
+<meta property="og:image" content="https://carole-douglas-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Carole Douglas, sophrologue et naturopathe au Havre : retrouver une énergie stable">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HealthAndBeautyBusiness","name":"Carole Douglas, sophrologue et naturopathe","url":"https://carole-douglas-maquette.vercel.app/","telephone":"+33628209664","email":"Caroledouglas76@yahoo.com","address":{"@type":"PostalAddress","streetAddress":"107 avenue Foch","addressLocality":"Le Havre","addressCountry":"FR"},"sameAs":["https://www.instagram.com/carole_douglas_sophro_naturo/","https://www.facebook.com/caroleDouglasSophrologue","https://www.youtube.com/@CaroleDouglas"],"makesOffer":[{"@type":"Offer","name":"Séance de sophrologie","price":"65","priceCurrency":"EUR"},{"@type":"Offer","name":"Séance de naturopathie","price":"75","priceCurrency":"EUR"},{"@type":"Offer","name":"Renaissance Énergie, accompagnement de 3 mois","price":"490","priceCurrency":"EUR"}],"description":"Sophrologue, naturopathe et formatrice au Havre : prévention santé et énergie, séances au cabinet ou en visio, accompagnement Renaissance Énergie et formations TINOVA pour les entreprises."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/logo-clair.png" alt="" width="84" height="84"><span data-voile-libelle>Accueil</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.png" alt="" width="120" height="120" data-ouverture-objet>
+  <p class="ouverture-nom">Carole Douglas</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Sophrologie · Naturopathie · Le Havre</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="Carole Douglas, retour à l&#39;accueil" aria-current="page">
+      <img src="/assets/images/logo-monogramme.png" alt="" width="44" height="44"><span class="entete-nom">Carole Douglas<small>Sophrologue, naturopathe et formatrice</small></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/accompagnements" data-libelle="Accompagnements">Accompagnements</a></li><li><a href="/renaissance-energie" data-libelle="Renaissance Énergie">Renaissance Énergie</a></li><li><a href="/entreprises" data-libelle="Entreprises">Entreprises</a></li><li><a href="/rendez-vous" data-libelle="Rendez-vous">Rendez-vous</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/rendez-vous" data-libelle="Rendez-vous">Prendre rendez-vous</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/accompagnements" class="menu-lien" data-libelle="Accompagnements">Accompagnements</a></li><li style="--i:2"><a href="/renaissance-energie" class="menu-lien" data-libelle="Renaissance Énergie">Renaissance Énergie</a></li><li style="--i:3"><a href="/entreprises" class="menu-lien" data-libelle="Entreprises">Entreprises</a></li><li style="--i:4"><a href="/rendez-vous" class="menu-lien" data-libelle="Rendez-vous">Rendez-vous</a></li></ul>
+  <p><a class="bouton" href="tel:+33628209664">Appeler 06 28 20 96 64</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="hero ecran" id="debut">
+  <div class="hero-texte">
+    <span class="surtitre">Sophrologue et naturopathe · Le Havre</span>
+    <h1 data-anime="gsap" data-grille="typo"><span class="hero-ligne">Retrouver</span><span class="hero-ligne">une énergie</span><span class="hero-ligne mot-accent">stable</span></h1>
+    <p class="chapo" data-anime>Comprendre ce qui épuise votre corps, puis réactiver pas à pas vos ressources : stress, sommeil, respiration, mouvement, alimentation.</p>
+    <p class="hero-actions" data-anime>
+      <a href="/rendez-vous" class="bouton" data-libelle="Rendez-vous" data-action-principale data-survol="magnetique">Prendre rendez-vous</a>
+      <a href="/accompagnements#approche" class="bouton bouton--contour" data-libelle="Accompagnements">Découvrir mon approche</a>
+    </p>
+    <p class="info-cle" data-info-cle data-anime>Cabinet au 107 avenue Foch, Le Havre · ou en visio</p>
+  </div>
+  <div class="hero-visuel">
+    <figure class="media hero-media forme-galet" data-grok data-fx="onde" style="--cadrage:50% 60%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/accueil-ouverture-mobile-640.webp 640w, /assets/images/grok/accueil-ouverture-mobile-1080.webp 1080w" sizes="(max-width: 760px) 80vw, 42vw">
+    <img src="/assets/images/grok/accueil-ouverture-1280.webp" srcset="/assets/images/grok/accueil-ouverture-640.webp 640w, /assets/images/grok/accueil-ouverture-960.webp 960w, /assets/images/grok/accueil-ouverture-1280.webp 1280w" sizes="(max-width: 760px) 80vw, 42vw" alt="Mer calme au petit matin, vue depuis une plage de galets" width="1280" height="1600" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <div class="cairn" role="img" aria-label="Cinq galets empilés en équilibre" data-iris-centre data-effet="cairn" data-grille="manipuler fil">
+      <img class="cairn-galet" src="/assets/images/galets/galet-1.webp" alt="" width="300" height="92" decoding="async" fetchpriority="high"><img class="cairn-galet" src="/assets/images/galets/galet-2.webp" alt="" width="250" height="84" decoding="async"><img class="cairn-galet" src="/assets/images/galets/galet-3.webp" alt="" width="210" height="76" decoding="async"><img class="cairn-galet" src="/assets/images/galets/galet-4.webp" alt="" width="170" height="66" decoding="async"><img class="cairn-galet" src="/assets/images/galets/galet-5.webp" alt="" width="128" height="56" decoding="async">
+    </div>
+  </div>
+</section>
+<section class="section conteneur reconnaitre" id="reconnaitre">
+  <figure class="media reconnaitre-media forme-galet" data-grok data-fx="parallaxe" style="--cadrage:50% 45%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/accueil-reconnaissez-mobile-640.webp 640w, /assets/images/grok/accueil-reconnaissez-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 38vw">
+    <img src="/assets/images/grok/accueil-reconnaissez-1280.webp" srcset="/assets/images/grok/accueil-reconnaissez-640.webp 640w, /assets/images/grok/accueil-reconnaissez-960.webp 960w, /assets/images/grok/accueil-reconnaissez-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 38vw" alt="Une femme de dos, enveloppée dans un plaid, près d&#39;une fenêtre qui donne sur la mer" width="1280" height="1600" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div>
+    <h2 data-anime="lignes">Vous vous reconnaissez ?</h2>
+    <p class="chapo">Ce que décrivent souvent les femmes qui poussent la porte du cabinet :</p>
+    <ul class="situations">
+      <li class="situations-fil" aria-hidden="true" data-effet="phrases-allumees"><span></span></li>
+      <li class="situation">Vous avez l&#39;impression de subir le stress.</li><li class="situation">La fatigue est là en permanence, même après une nuit.</li><li class="situation">Votre énergie monte et descend sans prévenir.</li><li class="situation">Le sommeil n&#39;est plus réparateur.</li><li class="situation">Le mental ne s&#39;arrête jamais.</li><li class="situation">Vous avez perdu vos repères dans votre corps.</li>
+    </ul>
+    <p class="reconnaitre-conclusion" data-anime>L&#39;objectif n&#39;est pas de faire plus d&#39;efforts. C&#39;est de comprendre ce qui épuise votre corps, et de réactiver progressivement vos ressources naturelles d&#39;énergie.</p>
+    <p><a href="/renaissance-energie" class="lien-fleche" data-libelle="Renaissance Énergie">Voir l&#39;accompagnement Renaissance Énergie</a></p>
+  </div>
+</section>
+<section class="section bande-sable" id="leviers">
+  <div class="conteneur">
+    <div class="leviers-tete">
+      <div>
+        <span class="surtitre">Mon approche</span>
+        <h2 data-anime="lignes">Cinq leviers qui tiennent ensemble</h2>
+      </div>
+      <p class="chapo" data-anime>Une approche globale de la prévention santé : on explore ensemble ce qui influence votre énergie au quotidien, levier par levier.</p>
+    </div>
+    <ol class="leviers-grille" data-effet="cairn-defait" data-grille="scene" data-visuel>
+      <li class="levier" id="levier-stress">
+        <div class="levier-galet"><img class="levier-galet-img" src="/assets/images/galets/galet-1.webp" alt="" width="300" height="92" decoding="async"></div>
+        <h3>Stress et système nerveux</h3>
+        <p>Comprendre l&#39;effet du stress sur l&#39;énergie, la récupération et le sommeil, puis réapprendre à revenir au calme.</p>
+      </li><li class="levier" id="levier-sommeil">
+        <div class="levier-galet"><img class="levier-galet-img" src="/assets/images/galets/galet-2.webp" alt="" width="250" height="84" decoding="async"></div>
+        <h3>Sommeil et récupération</h3>
+        <p>Comprendre comment vous récupérez et adopter des habitudes favorables à un sommeil de qualité.</p>
+      </li><li class="levier" id="levier-respiration">
+        <div class="levier-galet"><img class="levier-galet-img" src="/assets/images/galets/galet-3.webp" alt="" width="210" height="76" decoding="async"></div>
+        <h3>Respiration</h3>
+        <p>Utiliser le souffle pour réguler, récupérer et se reconnecter à son corps.</p>
+      </li><li class="levier" id="levier-mouvement">
+        <div class="levier-galet"><img class="levier-galet-img" src="/assets/images/galets/galet-4.webp" alt="" width="170" height="66" decoding="async"></div>
+        <h3>Mouvement</h3>
+        <p>Remettre l&#39;activité physique au cœur de la vitalité, progressivement et sans épuisement.</p>
+      </li><li class="levier" id="levier-alimentation">
+        <div class="levier-galet"><img class="levier-galet-img" src="/assets/images/galets/galet-5.webp" alt="" width="128" height="56" decoding="async"></div>
+        <h3>Alimentation et micronutrition</h3>
+        <p>Soutenir les besoins de l&#39;organisme par une alimentation adaptée et une approche individualisée.</p>
+      </li>
+    </ol>
+    <p class="leviers-lien"><a href="/accompagnements#approche" class="lien-fleche" data-libelle="Accompagnements">Découvrir l&#39;approche en détail</a></p>
+  </div>
+</section>
+<section class="section conteneur" id="outils">
+  <div class="outils-tete">
+    <span class="surtitre">Mes outils</span>
+    <h2 data-anime="lignes">Sophrologie, naturopathie, et un temps en groupe</h2>
+    <p class="chapo" data-anime>Séances individuelles au cabinet ou en visio, et une séance collective chaque mercredi au Havre.</p>
+  </div>
+  <div class="outils-grille">
+    <article class="outil">
+      <figure class="media outil-media forme-galet" data-grok data-effet="decoupe-galet" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/outil-sophrologie-1168.webp" srcset="/assets/images/grok/outil-sophrologie-640.webp 640w, /assets/images/grok/outil-sophrologie-960.webp 960w, /assets/images/grok/outil-sophrologie-1168.webp 1168w" sizes="(max-width: 900px) 92vw, 30vw" alt="Une femme de dos, assise face à la mer sur une plage de galets" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <span class="surtitre" data-prix>Séance individuelle · 65 €</span>
+      <h3>Sophrologie</h3>
+      <p>Respiration, relaxation, mouvement doux et visualisation. Au cabinet ou en visio.</p>
+      <a href="/accompagnements#sophrologie" class="lien-fleche" data-libelle="Accompagnements">En savoir plus</a>
+    </article>
+    <article class="outil">
+      <figure class="media outil-media forme-galet" data-grok data-effet="decoupe-galet" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/outil-naturopathie-1168.webp" srcset="/assets/images/grok/outil-naturopathie-640.webp 640w, /assets/images/grok/outil-naturopathie-960.webp 960w, /assets/images/grok/outil-naturopathie-1168.webp 1168w" sizes="(max-width: 900px) 92vw, 30vw" alt="Bol de soupe de saison, pain et tisane près d&#39;une fenêtre" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <span class="surtitre" data-prix>Séance individuelle · 75 €</span>
+      <h3>Naturopathie</h3>
+      <p>Alimentation, sommeil, mouvement, gestion du stress, respiration, rythme de vie. Au cabinet ou en visio.</p>
+      <a href="/accompagnements#naturopathie" class="lien-fleche" data-libelle="Accompagnements">En savoir plus</a>
+    </article>
+    <article class="outil">
+      <figure class="media outil-media forme-galet" data-grok data-effet="decoupe-galet" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/outil-collective-1168.webp" srcset="/assets/images/grok/outil-collective-640.webp 640w, /assets/images/grok/outil-collective-960.webp 960w, /assets/images/grok/outil-collective-1168.webp 1168w" sizes="(max-width: 900px) 92vw, 30vw" alt="Studio clair avec des tapis disposés en cercle, le soir" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <span class="surtitre">Séance collective · mercredi 18 h – 19 h</span>
+      <h3>Sophrologie en groupe</h3>
+      <p>À Corps et Âmes · 42 rue des Galions, Le Havre.</p>
+      <a href="/accompagnements#collectif" class="lien-fleche" data-libelle="Accompagnements">En savoir plus</a>
+    </article>
+  </div>
+</section>
+<section class="renaissance-scene" id="renaissance" data-fx="plein-ecran" data-entete-cache data-fx-depart="inset(16% 22% 16% 22% round 46%)">
+  <div data-collant>
+    <figure class="media " data-grok style="--cadrage:62% 55%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/renaissance-ouverture-mobile-640.webp 640w, /assets/images/grok/renaissance-ouverture-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/renaissance-ouverture-1280.webp" srcset="/assets/images/grok/renaissance-ouverture-640.webp 640w, /assets/images/grok/renaissance-ouverture-1280.webp 1280w, /assets/images/grok/renaissance-ouverture-1920.webp 1920w" sizes="100vw" alt="Une femme de dos marche au bord de l&#39;eau au lever du jour" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <p class="renaissance-mots" aria-hidden="true"><span data-fx-ecarte="g">Renaissance</span><span data-fx-ecarte="d">Énergie</span></p>
+    <p class="renaissance-legende" data-fx-apres>Accompagnement premium · 3 mois · 490 €</p>
+  </div>
+</section>
+<section class="section ardoise renaissance-detail" id="renaissance-detail">
+  <div class="conteneur renaissance-grille">
+    <div>
+      <span class="surtitre">Renaissance Énergie</span>
+      <h2 data-anime="lignes">Trois mois pour sortir du stress chronique</h2>
+      <p class="chapo" data-anime>Un accompagnement individuel qui réunit la sophrologie et la naturopathie, dédié aux femmes qui veulent retrouver une énergie plus stable et durable.</p>
+      <p class="prix-grand" data-prix><span>3 mois</span><span>490 €</span></p>
+      <div class="renaissance-actions">
+        <a href="/renaissance-energie" class="bouton" data-libelle="Renaissance Énergie" data-survol="magnetique">Découvrir Renaissance Énergie</a>
+        <a href="/rendez-vous?prestation=renaissance" class="bouton bouton--contour" data-libelle="Rendez-vous">Réserver l&#39;appel découverte</a>
+      </div>
+    </div>
+    <ul class="inclus" data-anime="cascade" data-visuel>
+      <li><img class="" src="/assets/images/galets/galet-5.webp" alt="" width="128" height="56" decoding="async"><span>Appel découverte de 30 minutes offert, sans engagement</span></li>
+      <li><img class="" src="/assets/images/galets/galet-4.webp" alt="" width="170" height="66" decoding="async"><span>Un suivi chaque semaine, une fiche conseil à chaque séance</span></li>
+      <li><img class="" src="/assets/images/galets/galet-3.webp" alt="" width="210" height="76" decoding="async"><span>Accès au studio en ligne en bonus</span></li>
+    </ul>
+  </div>
+</section>
+<section class="section conteneur cabinet carole" id="cabinet">
+  <div class="carole-visuel">
+    <figure class="media forme-galet carole-media" data-effet="decoupe-galet" style="--cadrage:52% 40%">
+  <picture>
+    <img src="/assets/images/carole-douglas-1200.webp" srcset="/assets/images/carole-douglas-640.webp 640w, /assets/images/carole-douglas-960.webp 960w, /assets/images/carole-douglas-1200.webp 1200w" sizes="(max-width: 760px) 80vw, 34vw" alt="Carole Douglas, sophrologue et naturopathe, assise dans un canapé" width="1200" height="1500" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <figure class="media forme-galet-large carole-cabinet" data-fx="vitesse" data-superpose style="--cadrage:50% 55%">
+  <picture>
+    <img src="/assets/images/cabinet-1600.webp" srcset="/assets/images/cabinet-1024.webp 1024w, /assets/images/cabinet-1168.webp 1168w, /assets/images/cabinet-1600.webp 1600w" sizes="(max-width: 760px) 44vw, 18vw" alt="Le cabinet de Carole Douglas au Havre : fresque dorée et plantes" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <div>
+    <span class="surtitre">Votre accompagnante</span>
+    <h2 data-anime="lignes">Carole Douglas, au cabinet ou en visio</h2>
+    <p class="chapo" data-anime>Sophrologue, naturopathe et formatrice, Carole vous reçoit au cabinet du 107 avenue Foch, au Havre, ou en visio, où que vous soyez. Elle intervient aussi en entreprise avec TINOVA Formation et partage des séances guidées sur sa chaîne YouTube.</p>
+    <ul class="points" data-anime="cascade">
+      <li>Séance d&#39;1 h à 1 h 30, sur rendez-vous uniquement</li>
+      <li>Paiement par chèque ou en espèces, le jour de la séance</li>
+      <li>Certaines mutuelles peuvent prendre en charge la sophrologie : renseignez-vous</li>
+    </ul>
+    <p class="actions"><a href="/rendez-vous" class="bouton" data-libelle="Rendez-vous">Prendre rendez-vous</a><a href="/rendez-vous#contact" class="lien-fleche" data-libelle="Rendez-vous">Plan et accès</a></p>
+  </div>
+</section>
+<section class="section bande-sable" id="entreprises">
+  <div class="conteneur entreprises-bande">
+    <div>
+      <span class="surtitre">TINOVA Formation</span>
+      <h2 data-anime="lignes">Pour les entreprises : prévenir l&#39;épuisement</h2>
+      <p class="chapo" data-anime>Formations, ateliers QVCT et conférences pour vos équipes, au Havre et alentours. Sur devis.</p>
+      <ul class="etiquettes" data-anime="cascade">
+        <li>Gestion du stress</li><li>Sommeil et récupération</li><li>Prévention des risques liés à la sédentarité</li><li>Parcours mieux-être au travail</li>
+      </ul>
+      <p class="actions">
+        <a href="/entreprises" class="bouton" data-libelle="Entreprises">Voir les formations et ateliers</a>
+        <a href="/entreprises#devis" class="lien-fleche" data-libelle="Entreprises">Demander un devis</a>
+      </p>
+    </div>
+    <figure class="media entreprises-media" data-grok data-fx="vitesse" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/entreprises-atelier-1600.webp" srcset="/assets/images/grok/entreprises-atelier-1024.webp 1024w, /assets/images/grok/entreprises-atelier-1168.webp 1168w, /assets/images/grok/entreprises-atelier-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 42vw" alt="Table de réunion avec carnets et verres d&#39;eau dans la lumière du matin" width="1600" height="1067" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  </div>
+</section>
+<section class="section ardoise appel-final" id="appel">
+  <div class="conteneur appel">
+    <div>
+      <h2 data-anime="lignes">Un premier pas, à votre rythme</h2>
+      <p class="chapo" data-anime>Une question avant de vous lancer ? Appelez Carole ou demandez un rendez-vous : elle vous rappelle pour fixer le moment.</p>
+      <p class="actions">
+        <a href="/rendez-vous" class="bouton" data-libelle="Rendez-vous" data-survol="magnetique">Prendre rendez-vous</a>
+        <a class="bouton bouton--contour" href="tel:+33628209664">Appeler le 06 28 20 96 64</a>
+      </p>
+    </div>
+    <div class="appel-cairn" aria-hidden="true" data-effet="equilibre" data-visuel><img class="" src="/assets/images/galets/galet-1.webp" alt="" width="300" height="92" decoding="async"><img class="" src="/assets/images/galets/galet-3.webp" alt="" width="210" height="76" decoding="async"><img class="" src="/assets/images/galets/galet-5.webp" alt="" width="128" height="56" decoding="async"></div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-identite">
+      <img class="pied-logo" src="/assets/images/logo-clair.png" alt="" width="110" height="110" loading="lazy">
+      <p class="pied-nom">Carole Douglas</p>
+      <p>Sophrologue, naturopathe et formatrice<br>107 avenue Foch, Le Havre</p>
+      <p><a href="tel:+33628209664">06 28 20 96 64</a><br><span class="pied-email">Caroledouglas76@yahoo.com</span></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/accompagnements" data-libelle="Accompagnements">Accompagnements</a></li><li><a href="/renaissance-energie" data-libelle="Renaissance Énergie">Renaissance Énergie</a></li><li><a href="/entreprises" data-libelle="Entreprises">Entreprises</a></li><li><a href="/rendez-vous" data-libelle="Rendez-vous">Rendez-vous</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre Carole</p>
+      <ul>
+        <li><a href="https://www.instagram.com/carole_douglas_sophro_naturo/" target="_blank" rel="noopener" aria-label="Instagram (s&#39;ouvre dans un nouvel onglet)">Instagram</a></li>
+        <li><a href="https://www.facebook.com/caroleDouglasSophrologue" target="_blank" rel="noopener" aria-label="Facebook (s&#39;ouvre dans un nouvel onglet)">Facebook</a></li>
+        <li><a href="https://www.youtube.com/@CaroleDouglas" target="_blank" rel="noopener" aria-label="YouTube (s&#39;ouvre dans un nouvel onglet)">YouTube</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>La sophrologie et la naturopathie ne remplacent pas un traitement médical : en cas de problème de santé, consultez un professionnel de santé.</p>
+    <p>Déclaration d&#39;activité enregistrée sous le numéro 28760800876. Cet enregistrement ne vaut pas agrément de l&#39;État.</p>
+    <p>Mentions légales · Politique de confidentialité : à compléter</p>
+    <p>Maquette de présentation : formulaires et réservations simulés, rien n&#39;est envoyé. © Carole Douglas</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33628209664">Appeler</a>
+  <a class="bouton" href="/rendez-vous" data-libelle="Rendez-vous">Rendez-vous</a>
+</div>
+</body>
+</html>

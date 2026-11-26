@@ -1,0 +1,258 @@
+[
+  {
+    "source": "recu/logo.png",
+    "nom": "logo-carole-douglas",
+    "role": "logo",
+    "alt": "Logo Carole Douglas, sophrologie"
+  },
+  {
+    "source": "recu/bienvenue-blog.jpg",
+    "nom": "carole-douglas",
+    "role": "portrait",
+    "page": "Accueil",
+    "emplacement": "section Carole et le cabinet",
+    "ratio": "4:5",
+    "cadrage": [
+      52,
+      42
+    ],
+    "beaute": 3,
+    "alt": "Carole Douglas, sophrologue et naturopathe, assise dans un canapé",
+    "largeurs": [
+      640,
+      960,
+      1200
+    ]
+  },
+  {
+    "source": "recu/sommeil-recuperation.jpg",
+    "nom": "carole-douglas-portrait",
+    "role": "vignette",
+    "page": "Renaissance Énergie",
+    "emplacement": "appel découverte",
+    "ratio": "1:1",
+    "cadrage": [
+      48,
+      40
+    ],
+    "beaute": 4,
+    "alt": "Portrait de Carole Douglas",
+    "largeurs": [
+      400
+    ]
+  },
+  {
+    "source": "recu/cabinet-sophrologie-havre.jpg",
+    "nom": "cabinet",
+    "role": "galerie",
+    "page": "Accueil et Rendez-vous",
+    "emplacement": "cabinet",
+    "ratio": "4:5",
+    "cadrage": [
+      50,
+      55
+    ],
+    "beaute": 3,
+    "alt": "Le cabinet de Carole Douglas au Havre : fresque dorée et plantes"
+  },
+  {
+    "source": "recu/grok/accueil-ouverture.jpg",
+    "nom": "grok/accueil-ouverture",
+    "role": "ouverture",
+    "page": "Accueil",
+    "emplacement": "ouverture, grande photo en forme de galet à droite du titre",
+    "priorite": "Indispensable",
+    "ratio": "4:5",
+    "mobile": "4:5",
+    "zone_texte": "haut",
+    "alt": "Mer calme au petit matin, vue depuis une plage de galets",
+    "consigne_scene": "A calm grey-blue sea at dawn seen from a pebble beach, smooth rounded grey and white flint pebbles filling the foreground in soft focus, gentle tiny waves foaming over the pebbles, a pale misty sky with a faint warm glow low on the horizon, the horizon line in the lower half, vast quiet sky above",
+    "beaute": 4,
+    "largeurs": [
+      640,
+      960,
+      1280
+    ]
+  },
+  {
+    "source": "recu/grok/accueil-reconnaissez.jpg",
+    "nom": "grok/accueil-reconnaissez",
+    "role": "portrait",
+    "page": "Accueil",
+    "emplacement": "section « Vous vous reconnaissez ? »",
+    "priorite": "Indispensable",
+    "ratio": "4:5",
+    "mobile": "4:5",
+    "gabarit": "portrait-generique",
+    "alt": "Une femme de dos, enveloppée dans un plaid près d'une fenêtre",
+    "consigne_scene": "Seen strictly from behind, a woman in her forties sitting on a low sofa near a large window that looks out on a grey sea, wrapped in a soft oatmeal wool blanket, her head slightly tilted, softly blurred hair, face not visible at all, a ceramic cup on the windowsill, soft diffuse morning light, quiet and tired but peaceful",
+    "beaute": 4,
+    "largeurs": [
+      640,
+      960,
+      1280
+    ]
+  },
+  {
+    "source": "recu/grok/outil-sophrologie.jpg",
+    "nom": "grok/outil-sophrologie",
+    "role": "carte-service",
+    "page": "Accueil",
+    "emplacement": "carte Sophrologie (aussi page Accompagnements)",
+    "priorite": "Indispensable",
+    "ratio": "4:5",
+    "gabarit": "scene-metier",
+    "alt": "Fauteuil et plaid dans une pièce calme baignée de lumière",
+    "consigne_scene": "A quiet, tidy room for individual relaxation sessions: a comfortable reclining armchair in pale linen with a folded wool throw, a small side table with a glass of water, a large window with a sheer linen curtain glowing with soft morning light, pale oak floor, a green plant, peaceful and empty, nobody in the room",
+    "beaute": 4,
+    "largeurs": [
+      640,
+      960,
+      1168
+    ]
+  },
+  {
+    "source": "recu/grok/outil-naturopathie.jpg",
+    "nom": "grok/outil-naturopathie",
+    "role": "carte-service",
+    "page": "Accueil",
+    "emplacement": "carte Naturopathie (aussi page Accompagnements)",
+    "priorite": "Indispensable",
+    "ratio": "4:5",
+    "gabarit": "texture",
+    "alt": "Légumes de saison, herbes fraîches et tisane sur une table en bois clair",
+    "consigne_scene": "Seen from slightly above, a pale oak table near a window with seasonal vegetables and fresh herbs arranged loosely: a few carrots with their leaves, a small squash, a bunch of parsley and thyme, a handful of walnuts in a matte ceramic bowl, a clear glass teapot of herbal infusion, soft morning light, minimal and fresh, no bottles, no supplements, no packaging, no hands",
+    "beaute": 4,
+    "largeurs": [
+      640,
+      960,
+      1168
+    ]
+  },
+  {
+    "source": "recu/grok/outil-collective.jpg",
+    "nom": "grok/outil-collective",
+    "role": "carte-service",
+    "page": "Accueil",
+    "emplacement": "carte Sophrologie collective (aussi page Accompagnements)",
+    "priorite": "Conseillée",
+    "ratio": "4:5",
+    "gabarit": "scene-metier",
+    "alt": "Studio clair avec des tapis disposés en cercle, le soir",
+    "consigne_scene": "A bright and calm small studio in the early evening, six rolled-out natural cork and grey mats arranged in a loose circle on a pale wooden floor, folded blankets and round cushions on each mat, warm soft lamps, tall windows with the last blue light of dusk, empty and welcoming, nobody in the room",
+    "beaute": 4,
+    "largeurs": [
+      640,
+      960,
+      1168
+    ]
+  },
+  {
+    "source": "recu/grok/renaissance-ouverture.jpg",
+    "source_mobile": "recu/grok/renaissance-ouverture-mobile.jpg",
+    "nom": "grok/renaissance-ouverture",
+    "role": "ouverture",
+    "page": "Renaissance Énergie",
+    "emplacement": "ouverture plein cadre (aussi bande Renaissance de l'accueil)",
+    "priorite": "Indispensable",
+    "ratio": "16:9",
+    "mobile": "9:16",
+    "zone_texte": "gauche",
+    "alt": "Une femme de dos marche au bord de l'eau au lever du jour",
+    "consigne_scene": "Seen strictly from behind and from a distance, a woman walking slowly along the edge of the water on a wide pebble beach at sunrise, wearing a long oatmeal coat and a soft scarf, her face never visible, gentle waves, the pale sun rising low over the sea in warm apricot light, light sea mist, the figure small in the right part of the frame, a lot of calm space",
+    "beaute": 5,
+    "cadrage": [
+      70,
+      58
+    ]
+  },
+  {
+    "source": "recu/grok/accompagnements-ouverture.jpg",
+    "source_mobile": "recu/grok/accompagnements-ouverture-mobile.jpg",
+    "nom": "grok/accompagnements-ouverture",
+    "role": "section-fond",
+    "page": "Accompagnements",
+    "emplacement": "bandeau panoramique sous le grand titre",
+    "priorite": "Indispensable",
+    "ratio": "21:9",
+    "mobile": "4:5",
+    "alt": "Pièce de séance paisible, fauteuil, plaid et lumière du matin",
+    "consigne_scene": "A wide, calm consultation room in soft morning light: two pale linen armchairs facing each other at a gentle angle near a large window with sheer curtains, a low round oak table with a glass carafe of water and two glasses, a folded wool blanket, a tall green plant, white walls with a soft shadow, peaceful and empty, nobody in the room",
+    "beaute": 4,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  {
+    "source": "recu/grok/sophrologie-souffle.jpg",
+    "nom": "grok/sophrologie-souffle",
+    "role": "galerie",
+    "page": "Accompagnements",
+    "emplacement": "section Sophrologie",
+    "priorite": "Conseillée",
+    "ratio": "3:2",
+    "alt": "Une femme de dos, assise face à la mer sur une plage de galets",
+    "consigne_scene": "Seen strictly from behind, a woman sitting cross-legged on a wide pebble beach facing a calm sea, shoulders relaxed, hands resting on her knees and mostly hidden, a soft wool scarf, her face never visible, pale misty morning light, the horizon at mid-height, a lot of calm sky",
+    "beaute": 4
+  },
+  {
+    "source": "recu/grok/naturopathie-table.jpg",
+    "nom": "grok/naturopathie-table",
+    "role": "galerie",
+    "page": "Accompagnements",
+    "emplacement": "section Naturopathie",
+    "priorite": "Conseillée",
+    "ratio": "3:2",
+    "gabarit": "texture",
+    "alt": "Bol de soupe de saison, pain et tisane près d'une fenêtre",
+    "consigne_scene": "A simple, nourishing seasonal meal on a pale oak table near a window: a matte ceramic bowl of thick vegetable soup, a slice of rustic bread, a small dish of seeds and nuts, a cup of herbal tea with steam rising, a linen napkin, soft morning light, homely and calm, no hands, no packaging",
+    "beaute": 4
+  },
+  {
+    "source": "recu/grok/entreprises-ouverture.jpg",
+    "nom": "grok/entreprises-ouverture",
+    "role": "ouverture",
+    "page": "Entreprises",
+    "emplacement": "ouverture scindée, image à gauche",
+    "priorite": "Indispensable",
+    "ratio": "4:5",
+    "mobile": "4:5",
+    "alt": "Salle de réunion lumineuse et vide, chaises en cercle et plantes",
+    "consigne_scene": "A bright and calm modern meeting room in an office building, empty: eight simple chairs arranged in a circle without a table, light wooden floor, large windows with a view of a grey sky and a harbour in the far distance, green plants, a few folded blankets and cushions on some chairs, soft morning light, peaceful, nobody in the room",
+    "beaute": 4,
+    "largeurs": [
+      640,
+      960,
+      1280
+    ]
+  },
+  {
+    "source": "recu/grok/entreprises-atelier.jpg",
+    "nom": "grok/entreprises-atelier",
+    "role": "galerie",
+    "page": "Entreprises",
+    "emplacement": "section ateliers QVCT",
+    "priorite": "Conseillée",
+    "ratio": "3:2",
+    "alt": "Table de réunion avec carnets, verres d'eau et lumière du matin",
+    "consigne_scene": "A long pale wooden meeting table in soft morning light, a few closed plain notebooks with blank covers, glasses of water and a carafe, a small potted plant, chairs pushed in, large window in the background, calm and tidy, nobody at the table",
+    "beaute": 4
+  },
+  {
+    "source": "recu/grok/page-404.jpg",
+    "source_mobile": "recu/grok/page-404-mobile.jpg",
+    "nom": "grok/page-404",
+    "role": "404",
+    "page": "404",
+    "emplacement": "image en tête de page",
+    "priorite": "Conseillée",
+    "ratio": "16:9",
+    "mobile": "9:16",
+    "zone_texte": "gauche",
+    "alt": "Un galet seul sur le sable mouillé, la mer au loin",
+    "consigne_scene": "A single smooth grey flint pebble resting alone on wet sand at low tide, a thin film of water reflecting the pale dawn sky around it, the sea far away and soft, very minimal, huge calm empty space",
+    "beaute": 4
+  }
+]

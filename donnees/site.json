@@ -1,0 +1,15 @@
+{
+  "nom": "Carole Douglas",
+  "adresse": "https://carole-douglas-maquette.vercel.app",
+  "siteActuel": "www.carole-douglas.com",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "accompagnements", "renaissance-energie", "entreprises", "rendez-vous"],
+  "actionEntete": { "page": "rendez-vous" },
+  "couleurs": { "fond": "#ECEAE6", "texte": "#1F2B33", "voile": "#1F2B33", "theme": "#ECEAE6" },
+  "formeVoile": "vague",
+  "contact": { "telephone": "06 28 20 96 64", "telephoneLien": "+33628209664", "email": "Caroledouglas76@yahoo.com", "adresse": "107 avenue Foch, Le Havre" },
+  "polices": ["/assets/fonts/young-serif-400.woff2", "/assets/fonts/albert-sans-400.woff2"],
+  "imagePartage": "renaissance-ouverture-1280.webp",
+  "curseur": false
+}

@@ -1,0 +1,32 @@
+{
+  "pourqui": [
+    { "fr": "Le sentiment de subir le stress" },
+    { "fr": "Une fatigue permanente, un manque d'énergie" },
+    { "fr": "Une perte de repères dans votre corps" },
+    { "fr": "Des changements hormonaux, avec une prise de poids" },
+    { "fr": "Un sommeil perturbé" },
+    { "fr": "Une énergie qui fluctue" },
+    { "fr": "Une confiance en soi qui s'effrite" }
+  ],
+  "piliers": [
+    { "galet": 1, "titre": { "fr": "Stress et système nerveux" } },
+    { "galet": 2, "titre": { "fr": "Alimentation et équilibre" } },
+    { "galet": 3, "titre": { "fr": "Sommeil et récupération" } },
+    { "galet": 4, "titre": { "fr": "Mouvement et activité physique" } },
+    { "galet": 5, "titre": { "fr": "Respiration et équilibre émotionnel" } }
+  ],
+  "travail": [
+    { "fr": "Sortir de l'état de stress chronique" },
+    { "fr": "Apaiser votre système nerveux et réduire l'impact du stress" },
+    { "fr": "Chercher une énergie plus stable et durable" },
+    { "fr": "Remettre votre corps en mouvement, progressivement et sans épuisement" },
+    { "fr": "Prendre soin de votre récupération et de votre sommeil" },
+    { "fr": "Vous reconnecter à votre corps" }
+  ],
+  "inclus": [
+    { "titre": { "fr": "Appel découverte" }, "texte": { "fr": "30 minutes offertes, sans engagement, pour faire le point." } },
+    { "titre": { "fr": "Suivi chaque semaine" }, "texte": { "fr": "Un rendez-vous régulier pendant les trois mois." } },
+    { "titre": { "fr": "Une fiche conseil" }, "texte": { "fr": "Remise à chaque séance, pour avancer chez vous." } },
+    { "titre": { "fr": "Le studio en ligne" }, "texte": { "fr": "Accès en bonus aux séances guidées." } }
+  ]
+}

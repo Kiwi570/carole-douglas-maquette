@@ -1,0 +1,18 @@
+{
+  "formations": [
+    { "titre": { "fr": "Gestion du stress et prévention de l'épuisement professionnel" }, "texte": { "fr": "Identifier les déclencheurs du stress et pratiquer des outils de régulation, entre théorie et pratique." } },
+    { "titre": { "fr": "Sommeil et récupération du collaborateur" }, "texte": { "fr": "Le rôle du sommeil, ce qui le perturbe, et des outils de récupération à utiliser au quotidien." } }
+  ],
+  "ateliers": [
+    { "titre": { "fr": "Gestion du stress" }, "texte": { "fr": "Une sensibilisation à la régulation du stress." } },
+    { "titre": { "fr": "Sommeil et récupération" }, "texte": { "fr": "Pour la concentration et la performance." } },
+    { "titre": { "fr": "Prévention des risques liés à la sédentarité" }, "texte": { "fr": "Travail sur écran, douleurs : bouger mieux au bureau." } },
+    { "titre": { "fr": "Parcours mieux-être au travail" }, "texte": { "fr": "Énergie, équilibre et performance." } }
+  ],
+  "themes": [
+    { "fr": "Gestion du stress et de l'anxiété" },
+    { "fr": "Concentration, créativité et productivité" },
+    { "fr": "Prévention de l'épuisement professionnel" },
+    { "fr": "Sommeil et récupération" }
+  ]
+}

@@ -1,0 +1,7 @@
+[
+  { "id": "sophrologie", "titre": { "fr": "Sophrologie, séance individuelle" }, "prix": { "fr": "65 €" } },
+  { "id": "naturopathie", "titre": { "fr": "Naturopathie, séance individuelle" }, "prix": { "fr": "75 €" } },
+  { "id": "renaissance", "titre": { "fr": "Renaissance Énergie, appel découverte" }, "prix": { "fr": "offert" } },
+  { "id": "forfait", "titre": { "fr": "Un forfait (bilan et plusieurs séances)" }, "prix": { "fr": "tarif au rappel" } },
+  { "id": "autre", "titre": { "fr": "Je ne sais pas encore" }, "prix": { "fr": "Carole vous oriente" } }
+]

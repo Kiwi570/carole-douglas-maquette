@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rendez-vous et contact · Carole Douglas, 107 avenue Foch, Le Havre</title>
+<meta name="description" content="Demandez un rendez-vous de sophrologie, de naturopathie ou l&#39;appel découverte de Renaissance Énergie : au cabinet du 107 avenue Foch ou en visio.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://carole-douglas-maquette.vercel.app/rendez-vous">
+<style>:root{--fond:#ECEAE6;--texte:#1F2B33;--voile-fond:#1F2B33}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/young-serif-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/albert-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#ECEAE6">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Carole Douglas">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Rendez-vous et contact · Carole Douglas, 107 avenue Foch, Le Havre">
+<meta property="og:description" content="Demandez un rendez-vous de sophrologie, de naturopathie ou l&#39;appel découverte de Renaissance Énergie : au cabinet du 107 avenue Foch ou en visio.">
+<meta property="og:url" content="https://carole-douglas-maquette.vercel.app/rendez-vous">
+<meta property="og:image" content="https://carole-douglas-maquette.vercel.app/assets/partage/rendez-vous-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Prendre rendez-vous avec Carole Douglas au Havre ou en visio">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HealthAndBeautyBusiness","name":"Carole Douglas, sophrologue et naturopathe","url":"https://carole-douglas-maquette.vercel.app/","telephone":"+33628209664","email":"Caroledouglas76@yahoo.com","address":{"@type":"PostalAddress","streetAddress":"107 avenue Foch","addressLocality":"Le Havre","addressCountry":"FR"},"sameAs":["https://www.instagram.com/carole_douglas_sophro_naturo/","https://www.facebook.com/caroleDouglasSophrologue","https://www.youtube.com/@CaroleDouglas"],"makesOffer":[{"@type":"Offer","name":"Séance de sophrologie","price":"65","priceCurrency":"EUR"},{"@type":"Offer","name":"Séance de naturopathie","price":"75","priceCurrency":"EUR"},{"@type":"Offer","name":"Renaissance Énergie, accompagnement de 3 mois","price":"490","priceCurrency":"EUR"}],"description":"Sophrologue, naturopathe et formatrice au Havre : prévention santé et énergie, séances au cabinet ou en visio, accompagnement Renaissance Énergie et formations TINOVA pour les entreprises."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/logo-clair.png" alt="" width="84" height="84"><span data-voile-libelle>Rendez-vous</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.png" alt="" width="120" height="120" data-ouverture-objet>
+  <p class="ouverture-nom">Carole Douglas</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Sophrologie · Naturopathie · Le Havre</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="Carole Douglas, retour à l&#39;accueil">
+      <img src="/assets/images/logo-monogramme.png" alt="" width="44" height="44"><span class="entete-nom">Carole Douglas<small>Sophrologue, naturopathe et formatrice</small></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/accompagnements" data-libelle="Accompagnements">Accompagnements</a></li><li><a href="/renaissance-energie" data-libelle="Renaissance Énergie">Renaissance Énergie</a></li><li><a href="/entreprises" data-libelle="Entreprises">Entreprises</a></li><li><a href="/rendez-vous" data-libelle="Rendez-vous" aria-current="page">Rendez-vous</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/rendez-vous" data-libelle="Rendez-vous">Prendre rendez-vous</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/accompagnements" class="menu-lien" data-libelle="Accompagnements">Accompagnements</a></li><li style="--i:2"><a href="/renaissance-energie" class="menu-lien" data-libelle="Renaissance Énergie">Renaissance Énergie</a></li><li style="--i:3"><a href="/entreprises" class="menu-lien" data-libelle="Entreprises">Entreprises</a></li><li style="--i:4"><a href="/rendez-vous" class="menu-lien" data-libelle="Rendez-vous" aria-current="page">Rendez-vous</a></li></ul>
+  <p><a class="bouton" href="tel:+33628209664">Appeler 06 28 20 96 64</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="rdv conteneur" id="debut">
+  <div class="rdv-principal">
+    <h1 data-ouverture-page data-grille="typo" data-iris-centre>Prendre rendez-vous</h1>
+    <p class="chapo masque-ecran-bas" data-ouverture-page>Choisissez une prestation et vos préférences : Carole vous rappelle pour fixer l&#39;heure.</p>
+    <p class="rdv-contact-rapide" data-ouverture-page>
+      <a class="bouton bouton--contour" href="tel:+33628209664" data-action-principale>Appeler le 06 28 20 96 64</a>
+      <span class="info-cle" data-info-cle>107 avenue Foch, Le Havre · ou en visio</span>
+    </p>
+    <form class="rdv-form" data-formulaire data-rdv action="#" novalidate aria-describedby="rdv-etapes">
+      <p class="rdv-etapes" id="rdv-etapes">Trois étapes : la prestation, vos préférences, vos coordonnées.</p>
+      <ol class="rdv-progression" aria-hidden="true">
+        <li class="actif">Prestation</li><li>Préférences</li><li>Coordonnées</li>
+      </ol>
+      <div class="rdv-cadre">
+        <fieldset class="rdv-etape" data-etape="1">
+          <legend>Quelle prestation ?</legend>
+          <div class="choix-grille"><label class="choix"><input type="radio" name="prestation" value="sophrologie"><span class="choix-texte">Sophrologie, séance individuelle<small data-prix>65 €</small></span></label><label class="choix"><input type="radio" name="prestation" value="naturopathie"><span class="choix-texte">Naturopathie, séance individuelle<small data-prix>75 €</small></span></label><label class="choix"><input type="radio" name="prestation" value="renaissance"><span class="choix-texte">Renaissance Énergie, appel découverte<small data-prix>offert</small></span></label><label class="choix"><input type="radio" name="prestation" value="forfait"><span class="choix-texte">Un forfait (bilan et plusieurs séances)<small data-prix>tarif au rappel</small></span></label><label class="choix"><input type="radio" name="prestation" value="autre"><span class="choix-texte">Je ne sais pas encore<small data-prix>Carole vous oriente</small></span></label></div>
+          <p class="rdv-boutons"><button type="button" class="bouton" data-suivant>Continuer</button></p>
+        </fieldset>
+        <fieldset class="rdv-etape" data-etape="2">
+          <legend>Où ?</legend>
+          <div class="choix-grille choix-grille--deux"><label class="choix"><input type="radio" name="lieu" value="cabinet"><span class="choix-texte">Au cabinet, avenue Foch</span></label><label class="choix"><input type="radio" name="lieu" value="visio"><span class="choix-texte">En visio</span></label></div>
+          <p class="legende-champ" id="moment-titre">Moment préféré</p>
+          <div class="choix-grille choix-grille--trois" role="radiogroup" aria-labelledby="moment-titre"><label class="choix"><input type="radio" name="moment" value="matin"><span class="choix-texte">Matin</span></label><label class="choix"><input type="radio" name="moment" value="apres-midi"><span class="choix-texte">Après-midi</span></label><label class="choix"><input type="radio" name="moment" value="soir"><span class="choix-texte">Fin de journée</span></label></div>
+          <div class="champ"><label for="r-precision">Une précision (facultatif)</label><textarea id="r-precision" name="precision" rows="3"></textarea></div>
+          <p class="rdv-boutons"><button type="button" class="bouton bouton--contour" data-precedent>Retour</button><button type="button" class="bouton" data-suivant>Continuer</button></p>
+        </fieldset>
+        <fieldset class="rdv-etape" data-etape="3">
+          <legend>Coordonnées</legend>
+          <div class="champ"><label for="r-nom">Nom et prénom</label><input id="r-nom" name="nom" autocomplete="name" required></div>
+          <div class="champs-deux">
+            <div class="champ"><label for="r-email">E-mail</label><input id="r-email" name="email" type="email" autocomplete="email" required></div>
+            <div class="champ"><label for="r-tel">Téléphone</label><input id="r-tel" name="tel" type="tel" autocomplete="tel" required></div>
+          </div>
+          <p class="mention-donnees">Vos coordonnées servent seulement à organiser le rendez-vous. <a href="#pied">Politique de confidentialité : à compléter</a>.</p>
+          <p class="rdv-boutons"><button type="button" class="bouton bouton--contour" data-precedent>Retour</button><button type="submit" class="bouton">Envoyer la demande</button></p>
+          <p data-message-envoi role="status" tabindex="-1" hidden></p>
+        </fieldset>
+      </div>
+    </form>
+  </div>
+  <aside class="rdv-cote">
+    <figure class="media forme-galet rdv-media" data-fx="parallaxe" data-fx-force="6" style="--cadrage:50% 55%">
+  <picture>
+    <img src="/assets/images/cabinet-1600.webp" srcset="/assets/images/cabinet-1024.webp 1024w, /assets/images/cabinet-1168.webp 1168w, /assets/images/cabinet-1600.webp 1600w" sizes="(max-width: 900px) 60vw, 30vw" alt="Le cabinet de Carole Douglas au Havre : fresque dorée et plantes" width="1600" height="2000" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+    <div class="recap" aria-live="polite">
+      <div class="recap-tete"><p class="recap-titre">Votre demande</p><div class="appel-cairn recap-cairn" aria-hidden="true" data-effet="equilibre" data-visuel data-grille="fil retour"><img src="/assets/images/galets/galet-2.webp" alt="" width="250" height="84" loading="lazy" decoding="async"><img src="/assets/images/galets/galet-4.webp" alt="" width="170" height="66" loading="lazy" decoding="async"><img src="/assets/images/galets/galet-5.webp" alt="" width="128" height="56" loading="lazy" decoding="async"></div></div>
+      <dl class="recap-liste" data-recap>
+        <div><dt>Prestation</dt><dd data-recap-prestation>Choisissez une prestation pour commencer.</dd></div>
+        <div><dt>Où ?</dt><dd data-recap-lieu>À choisir</dd></div>
+        <div><dt>Moment préféré</dt><dd data-recap-moment>À choisir</dd></div>
+      </dl>
+      <p class="recap-note">Carole vous rappelle pour fixer l&#39;heure : aucun créneau n&#39;est réservé en ligne.</p>
+    </div>
+  </aside>
+</section>
+<section class="section bande-sable" id="contact">
+  <div class="conteneur cabinet">
+    <div>
+      <h2 data-anime="lignes">Contact et accès</h2>
+      <dl>
+        <div class="ligne-info"><dt>Téléphone</dt><dd><a href="tel:+33628209664">06 28 20 96 64</a></dd></div>
+        <div class="ligne-info"><dt>E-mail</dt><dd><span class="pied-email">Caroledouglas76@yahoo.com</span></dd></div>
+        <div class="ligne-info"><dt>Cabinet</dt><dd>107 avenue Foch, Le Havre · Sur rendez-vous uniquement</dd></div>
+        <div class="ligne-info"><dt>Séance collective</dt><dd>À Corps et Âmes, 42 rue des Galions (quartier Notre-Dame), le mercredi de 18 h à 19 h</dd></div>
+      </dl>
+      <p class="petit" style="margin-top:18px">Paiement par chèque ou en espèces, le jour de la séance. Annulation : prévenir au moins 24 h à l&#39;avance.</p>
+    </div>
+    <figure class="plan " data-visuel>
+    <svg viewBox="0 0 600 480" role="img" aria-label="Plan schématique du centre du Havre : l&#39;avenue Foch mène à la mer, le cabinet est au numéro 107" data-fx="trace">
+      <path class="plan-mer" d="M0 0 H150 C 128 90, 168 170, 140 250 C 118 320, 150 400, 132 480 H0 Z"/>
+      <path class="plan-cote" data-fx-trait d="M150 0 C 128 90, 168 170, 140 250 C 118 320, 150 400, 132 480"/>
+      <text class="plan-mer-texte" x="64" y="250" text-anchor="middle" transform="rotate(-90 64 250)">La Manche</text>
+      <path class="plan-rue" d="M240 40 C 300 120, 300 300, 250 460"/>
+      <path class="plan-rue" d="M380 30 L 400 460"/>
+      <path class="plan-rue" d="M520 40 L 500 450"/>
+      <path class="plan-rue" d="M200 380 C 320 360, 430 372, 600 350"/>
+      <path class="plan-avenue" data-fx-trait d="M150 196 C 260 190, 420 196, 590 188"/>
+      <text class="plan-avenue-texte" x="420" y="176">Avenue Foch</text>
+      <circle class="plan-onde" cx="330" cy="193" r="22"/>
+      <circle class="plan-repere-fond" cx="330" cy="193" r="11" data-repere/>
+      <text class="plan-repere-texte" x="306" y="244">Cabinet · 107</text>
+    </svg>
+    <figcaption>Plan schématique, non à l&#39;échelle</figcaption>
+  </figure>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-identite">
+      <img class="pied-logo" src="/assets/images/logo-clair.png" alt="" width="110" height="110" loading="lazy">
+      <p class="pied-nom">Carole Douglas</p>
+      <p>Sophrologue, naturopathe et formatrice<br>107 avenue Foch, Le Havre</p>
+      <p><a href="tel:+33628209664">06 28 20 96 64</a><br><span class="pied-email">Caroledouglas76@yahoo.com</span></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/accompagnements" data-libelle="Accompagnements">Accompagnements</a></li><li><a href="/renaissance-energie" data-libelle="Renaissance Énergie">Renaissance Énergie</a></li><li><a href="/entreprises" data-libelle="Entreprises">Entreprises</a></li><li><a href="/rendez-vous" data-libelle="Rendez-vous" aria-current="page">Rendez-vous</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre Carole</p>
+      <ul>
+        <li><a href="https://www.instagram.com/carole_douglas_sophro_naturo/" target="_blank" rel="noopener" aria-label="Instagram (s&#39;ouvre dans un nouvel onglet)">Instagram</a></li>
+        <li><a href="https://www.facebook.com/caroleDouglasSophrologue" target="_blank" rel="noopener" aria-label="Facebook (s&#39;ouvre dans un nouvel onglet)">Facebook</a></li>
+        <li><a href="https://www.youtube.com/@CaroleDouglas" target="_blank" rel="noopener" aria-label="YouTube (s&#39;ouvre dans un nouvel onglet)">YouTube</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>La sophrologie et la naturopathie ne remplacent pas un traitement médical : en cas de problème de santé, consultez un professionnel de santé.</p>
+    <p>Déclaration d&#39;activité enregistrée sous le numéro 28760800876. Cet enregistrement ne vaut pas agrément de l&#39;État.</p>
+    <p>Mentions légales · Politique de confidentialité : à compléter</p>
+    <p>Maquette de présentation : formulaires et réservations simulés, rien n&#39;est envoyé. © Carole Douglas</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33628209664">Appeler</a>
+  <a class="bouton" href="/rendez-vous" data-libelle="Rendez-vous">Rendez-vous</a>
+</div>
+</body>
+</html>

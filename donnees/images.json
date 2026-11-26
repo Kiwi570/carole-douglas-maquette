@@ -1,0 +1,1170 @@
+{
+  "logo-carole-douglas": {
+    "nom": "logo-carole-douglas",
+    "source": "recu/logo.png",
+    "role": "logo",
+    "alt": "Logo Carole Douglas, sophrologie",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "61174fe16a89bd38",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-carole-douglas-240.webp",
+      "logo-carole-douglas-480.webp"
+    ],
+    "poids": {
+      "logo-carole-douglas-240.webp": 14896,
+      "logo-carole-douglas-480.webp": 39862
+    },
+    "media": "c.media({ nom: 'logo-carole-douglas', alt: \"Logo Carole Douglas, sophrologie\", sizes: '240px' })"
+  },
+  "carole-douglas": {
+    "nom": "carole-douglas",
+    "source": "recu/bienvenue-blog.jpg",
+    "role": "portrait",
+    "alt": "Carole Douglas, sophrologue et naturopathe, assise dans un canapé",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "b08448a76391d481",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "52% 38%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 87.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.46,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.36,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 125,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "carole-douglas-640.webp",
+      "carole-douglas-960.webp",
+      "carole-douglas-1200.webp"
+    ],
+    "poids": {
+      "carole-douglas-640.webp": 30670,
+      "carole-douglas-960.webp": 57196,
+      "carole-douglas-1200.webp": 83656
+    },
+    "media": "c.media({ nom: 'carole-douglas', alt: \"Carole Douglas, sophrologue et naturopathe, assise dans un canapé\", cadrage: '52% 38%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "carole-douglas-portrait": {
+    "nom": "carole-douglas-portrait",
+    "source": "recu/sommeil-recuperation.jpg",
+    "role": "vignette",
+    "alt": "Portrait de Carole Douglas",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "12938005738ffa9a",
+    "ratio": "1:1",
+    "largeurs": [
+      400
+    ],
+    "mobile": null,
+    "cadrage": "48% 40%",
+    "sujet": {
+      "x": 25,
+      "y": 18.8,
+      "l": 75,
+      "h": 81.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.51,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.48,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 400,
+      "height": 400,
+      "source": [
+        400,
+        400
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "400 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "carole-douglas-portrait-400.webp"
+    ],
+    "poids": {
+      "carole-douglas-portrait-400.webp": 12530
+    },
+    "media": "c.media({ nom: 'carole-douglas-portrait', alt: \"Portrait de Carole Douglas\", cadrage: '48% 40%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "cabinet": {
+    "nom": "cabinet",
+    "source": "recu/cabinet-sophrologie-havre.jpg",
+    "role": "galerie",
+    "alt": "Le cabinet de Carole Douglas au Havre : fresque dorée et plantes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "17e8b22924f0522a",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 59%",
+    "sujet": {
+      "x": 25,
+      "y": 0,
+      "l": 75,
+      "h": 86.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.54,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.43,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "cabinet-1024.webp",
+      "cabinet-1168.webp",
+      "cabinet-1600.webp"
+    ],
+    "poids": {
+      "cabinet-1024.webp": 105758,
+      "cabinet-1168.webp": 126480,
+      "cabinet-1600.webp": 178290
+    },
+    "media": "c.media({ nom: 'cabinet', alt: \"Le cabinet de Carole Douglas au Havre : fresque dorée et plantes\", cadrage: '50% 59%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/accueil-ouverture": {
+    "nom": "grok/accueil-ouverture",
+    "source": "recu/grok/accueil-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Mer calme au petit matin, vue depuis une plage de galets",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "e1f310dd51f9219f",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960,
+      1280
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "48% 62%"
+    },
+    "cadrage": "48% 66%",
+    "sujet": {
+      "x": 0,
+      "y": 6.6,
+      "l": 95.5,
+      "h": 93.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.67,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 139,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/accueil-ouverture-640.webp",
+      "grok/accueil-ouverture-960.webp",
+      "grok/accueil-ouverture-1280.webp",
+      "grok/accueil-ouverture-mobile-640.webp",
+      "grok/accueil-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/accueil-ouverture-640.webp": 55684,
+      "grok/accueil-ouverture-960.webp": 102130,
+      "grok/accueil-ouverture-1280.webp": 152862,
+      "grok/accueil-ouverture-mobile-640.webp": 56562,
+      "grok/accueil-ouverture-mobile-1080.webp": 124090
+    },
+    "media": "c.media({ nom: 'grok/accueil-ouverture', alt: \"Mer calme au petit matin, vue depuis une plage de galets\", cadrage: '48% 66%', cadrageMobile: '48% 62%', sizes: '100vw', priorite: true })"
+  },
+  "grok/accueil-reconnaissez": {
+    "nom": "grok/accueil-reconnaissez",
+    "source": "recu/grok/accueil-reconnaissez.jpg",
+    "role": "portrait",
+    "alt": "Une femme de dos, enveloppée dans un plaid près d'une fenêtre",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "0c31d2487a30b875",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960,
+      1280
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "58% 42%"
+    },
+    "cadrage": "58% 38%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.26,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.24,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 125,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/accueil-reconnaissez-640.webp",
+      "grok/accueil-reconnaissez-960.webp",
+      "grok/accueil-reconnaissez-1280.webp",
+      "grok/accueil-reconnaissez-mobile-640.webp",
+      "grok/accueil-reconnaissez-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/accueil-reconnaissez-640.webp": 30306,
+      "grok/accueil-reconnaissez-960.webp": 58124,
+      "grok/accueil-reconnaissez-1280.webp": 88948,
+      "grok/accueil-reconnaissez-mobile-640.webp": 28818,
+      "grok/accueil-reconnaissez-mobile-1080.webp": 64672
+    },
+    "media": "c.media({ nom: 'grok/accueil-reconnaissez', alt: \"Une femme de dos, enveloppée dans un plaid près d'une fenêtre\", cadrage: '58% 38%', cadrageMobile: '58% 42%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "grok/outil-sophrologie": {
+    "nom": "grok/outil-sophrologie",
+    "source": "recu/grok/outil-sophrologie.jpg",
+    "role": "carte-service",
+    "alt": "Fauteuil et plaid dans une pièce calme baignée de lumière",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "d182eeeafc67fe56",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "43% 55%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 97.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.17,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 125,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/outil-sophrologie-640.webp",
+      "grok/outil-sophrologie-960.webp",
+      "grok/outil-sophrologie-1168.webp"
+    ],
+    "poids": {
+      "grok/outil-sophrologie-640.webp": 44672,
+      "grok/outil-sophrologie-960.webp": 96432,
+      "grok/outil-sophrologie-1168.webp": 133792
+    },
+    "media": "c.media({ nom: 'grok/outil-sophrologie', alt: \"Fauteuil et plaid dans une pièce calme baignée de lumière\", cadrage: '43% 55%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/outil-naturopathie": {
+    "nom": "grok/outil-naturopathie",
+    "source": "recu/grok/outil-naturopathie.jpg",
+    "role": "carte-service",
+    "alt": "Légumes de saison, herbes fraîches et tisane sur une table en bois clair",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "135489014164ad15",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "48% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.24,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 145,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/outil-naturopathie-640.webp",
+      "grok/outil-naturopathie-960.webp",
+      "grok/outil-naturopathie-1168.webp"
+    ],
+    "poids": {
+      "grok/outil-naturopathie-640.webp": 65990,
+      "grok/outil-naturopathie-960.webp": 118770,
+      "grok/outil-naturopathie-1168.webp": 154222
+    },
+    "media": "c.media({ nom: 'grok/outil-naturopathie', alt: \"Légumes de saison, herbes fraîches et tisane sur une table en bois clair\", cadrage: '48% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/outil-collective": {
+    "nom": "grok/outil-collective",
+    "source": "recu/grok/outil-collective.jpg",
+    "role": "carte-service",
+    "alt": "Studio clair avec des tapis disposés en cercle, le soir",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "9e99890badeb1689",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "45% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.05,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 66,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/outil-collective-640.webp",
+      "grok/outil-collective-960.webp",
+      "grok/outil-collective-1168.webp"
+    ],
+    "poids": {
+      "grok/outil-collective-640.webp": 66362,
+      "grok/outil-collective-960.webp": 144858,
+      "grok/outil-collective-1168.webp": 199554
+    },
+    "media": "c.media({ nom: 'grok/outil-collective', alt: \"Studio clair avec des tapis disposés en cercle, le soir\", cadrage: '45% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/renaissance-ouverture": {
+    "nom": "grok/renaissance-ouverture",
+    "source": "recu/grok/renaissance-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Une femme de dos marche au bord de l'eau au lever du jour",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "597f835420616025",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "54% 68%"
+    },
+    "cadrage": "70% 58%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.55,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.12,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/renaissance-ouverture-640.webp",
+      "grok/renaissance-ouverture-1280.webp",
+      "grok/renaissance-ouverture-1920.webp",
+      "grok/renaissance-ouverture-mobile-640.webp",
+      "grok/renaissance-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/renaissance-ouverture-640.webp": 34436,
+      "grok/renaissance-ouverture-1280.webp": 118322,
+      "grok/renaissance-ouverture-1920.webp": 192192,
+      "grok/renaissance-ouverture-mobile-640.webp": 95794,
+      "grok/renaissance-ouverture-mobile-1080.webp": 194910
+    },
+    "media": "c.media({ nom: 'grok/renaissance-ouverture', alt: \"Une femme de dos marche au bord de l'eau au lever du jour\", cadrage: '70% 58%', cadrageMobile: '54% 68%', sizes: '100vw', priorite: true })"
+  },
+  "grok/accompagnements-ouverture": {
+    "nom": "grok/accompagnements-ouverture",
+    "source": "recu/grok/accompagnements-ouverture.jpg",
+    "role": "section-fond",
+    "alt": "Pièce de séance paisible, fauteuil, plaid et lumière du matin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "4ccf0ee8f12a9983",
+    "ratio": "21:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "52% 51%"
+    },
+    "cadrage": "66% 66%",
+    "sujet": {
+      "x": 25,
+      "y": 12.5,
+      "l": 71.9,
+      "h": 80.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.69,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.46,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.24,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 240,
+      "width": 1792,
+      "height": 768,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accompagnements-ouverture-640.webp",
+      "grok/accompagnements-ouverture-1280.webp",
+      "grok/accompagnements-ouverture-1920.webp",
+      "grok/accompagnements-ouverture-mobile-640.webp",
+      "grok/accompagnements-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/accompagnements-ouverture-640.webp": 10972,
+      "grok/accompagnements-ouverture-1280.webp": 34806,
+      "grok/accompagnements-ouverture-1920.webp": 63970,
+      "grok/accompagnements-ouverture-mobile-640.webp": 35264,
+      "grok/accompagnements-ouverture-mobile-1080.webp": 94160
+    },
+    "media": "c.media({ nom: 'grok/accompagnements-ouverture', alt: \"Pièce de séance paisible, fauteuil, plaid et lumière du matin\", cadrage: '66% 66%', cadrageMobile: '52% 51%', sizes: '100vw' })"
+  },
+  "grok/sophrologie-souffle": {
+    "nom": "grok/sophrologie-souffle",
+    "source": "recu/grok/sophrologie-souffle.jpg",
+    "role": "galerie",
+    "alt": "Une femme de dos, assise face à la mer sur une plage de galets",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "659b799e3c8f1b97",
+    "ratio": "3:2",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "52% 77%",
+    "sujet": {
+      "x": 0,
+      "y": 36.4,
+      "l": 96.9,
+      "h": 59.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.89,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.08,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/sophrologie-souffle-1024.webp",
+      "grok/sophrologie-souffle-1168.webp",
+      "grok/sophrologie-souffle-1600.webp"
+    ],
+    "poids": {
+      "grok/sophrologie-souffle-1024.webp": 103572,
+      "grok/sophrologie-souffle-1168.webp": 124842,
+      "grok/sophrologie-souffle-1600.webp": 182618
+    },
+    "media": "c.media({ nom: 'grok/sophrologie-souffle', alt: \"Une femme de dos, assise face à la mer sur une plage de galets\", cadrage: '52% 77%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "grok/naturopathie-table": {
+    "nom": "grok/naturopathie-table",
+    "source": "recu/grok/naturopathie-table.jpg",
+    "role": "galerie",
+    "alt": "Bol de soupe de saison, pain et tisane près d'une fenêtre",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "694a347792ef9aab",
+    "ratio": "3:2",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "47% 54%",
+    "sujet": {
+      "x": 0,
+      "y": 4.5,
+      "l": 100,
+      "h": 90.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.36,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.01,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/naturopathie-table-1024.webp",
+      "grok/naturopathie-table-1168.webp",
+      "grok/naturopathie-table-1600.webp"
+    ],
+    "poids": {
+      "grok/naturopathie-table-1024.webp": 63268,
+      "grok/naturopathie-table-1168.webp": 78278,
+      "grok/naturopathie-table-1600.webp": 121734
+    },
+    "media": "c.media({ nom: 'grok/naturopathie-table', alt: \"Bol de soupe de saison, pain et tisane près d'une fenêtre\", cadrage: '47% 54%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "grok/entreprises-ouverture": {
+    "nom": "grok/entreprises-ouverture",
+    "source": "recu/grok/entreprises-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Salle de réunion lumineuse et vide, chaises en cercle et plantes",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "bd5d94d2f887ca1b",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960,
+      1280
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 42%"
+    },
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.02,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 106,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/entreprises-ouverture-640.webp",
+      "grok/entreprises-ouverture-960.webp",
+      "grok/entreprises-ouverture-1280.webp",
+      "grok/entreprises-ouverture-mobile-640.webp",
+      "grok/entreprises-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/entreprises-ouverture-640.webp": 53892,
+      "grok/entreprises-ouverture-960.webp": 104730,
+      "grok/entreprises-ouverture-1280.webp": 162114,
+      "grok/entreprises-ouverture-mobile-640.webp": 55480,
+      "grok/entreprises-ouverture-mobile-1080.webp": 133566
+    },
+    "media": "c.media({ nom: 'grok/entreprises-ouverture', alt: \"Salle de réunion lumineuse et vide, chaises en cercle et plantes\", cadrageMobile: '50% 42%', sizes: '100vw', priorite: true })"
+  },
+  "grok/entreprises-atelier": {
+    "nom": "grok/entreprises-atelier",
+    "source": "recu/grok/entreprises-atelier.jpg",
+    "role": "galerie",
+    "alt": "Table de réunion avec carnets, verres d'eau et lumière du matin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "1288c84dc74e98bd",
+    "ratio": "3:2",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "40% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.08,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/entreprises-atelier-1024.webp",
+      "grok/entreprises-atelier-1168.webp",
+      "grok/entreprises-atelier-1600.webp"
+    ],
+    "poids": {
+      "grok/entreprises-atelier-1024.webp": 52696,
+      "grok/entreprises-atelier-1168.webp": 65618,
+      "grok/entreprises-atelier-1600.webp": 104748
+    },
+    "media": "c.media({ nom: 'grok/entreprises-atelier', alt: \"Table de réunion avec carnets, verres d'eau et lumière du matin\", cadrage: '40% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "grok/page-404": {
+    "nom": "grok/page-404",
+    "source": "recu/grok/page-404.jpg",
+    "role": "404",
+    "alt": "Un galet seul sur le sable mouillé, la mer au loin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "b2aaa2fb7377d23a",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "60% 83%"
+    },
+    "cadrage": "70% 83%",
+    "sujet": {
+      "x": 46.9,
+      "y": 55.6,
+      "l": 50,
+      "h": 44.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.83,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.74,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.59,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.54,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/page-404-640.webp",
+      "grok/page-404-1280.webp",
+      "grok/page-404-1920.webp",
+      "grok/page-404-mobile-640.webp",
+      "grok/page-404-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/page-404-640.webp": 12620,
+      "grok/page-404-1280.webp": 46130,
+      "grok/page-404-1920.webp": 81918,
+      "grok/page-404-mobile-640.webp": 34296,
+      "grok/page-404-mobile-1080.webp": 77328
+    },
+    "media": "c.media({ nom: 'grok/page-404', alt: \"Un galet seul sur le sable mouillé, la mer au loin\", cadrage: '70% 83%', cadrageMobile: '60% 83%', sizes: '100vw', ratio: '16 / 9' })"
+  }
+}
