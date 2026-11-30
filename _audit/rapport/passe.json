@@ -1,15 +1,16 @@
 {
- "id": "20261126-145457-standard-partiel",
- "date": "2026-11-26T14:57:04.153Z",
- "niveau": "standard",
+ "id": "20261130-135500-complet-partiel",
+ "date": "2026-11-30T14:02:08.221Z",
+ "niveau": "complet",
  "pages": "toutes",
  "etapes": [
-  "fichiers",
-  "mesures"
+  "mesures",
+  "ecran",
+  "bords"
  ],
- "version": "1",
+ "version": "2",
  "echecs": 0,
- "aRegarder": 3,
+ "aRegarder": 4,
  "nonLances": 0,
  "manquants": 0,
  "statut": "complet"

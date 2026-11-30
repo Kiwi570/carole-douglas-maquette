@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/young-serif-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/albert-sans-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#ECEAE6">
 <link rel="icon" href="/assets/images/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -119,17 +119,17 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <span class="info-cle" data-info-cle>Appel de 30 minutes offert, sans engagement</span></p>
   </div>
 </section>
-<section class="section bande-sable chiffres-geants" id="formule">
+<section class="section chiffres-geants" id="formule">
   <div class="conteneur chiffres-geants-grille">
     <p class="chiffre-geant" data-anime="lignes" data-prix>3 mois</p>
     <p class="chiffre-geant mot-accent" data-anime="lignes" data-prix>490 €</p>
     <p class="chiffre-geant-texte" data-anime>Au cabinet, avenue Foch, ou en visio. Un accompagnement individuel qui réunit la sophrologie et la naturopathie, dédié aux femmes qui veulent retrouver une énergie plus stable et durable.</p>
   </div>
 </section>
-<section class="section conteneur deux-colonnes" id="pour-qui">
-  <figure class="media forme-galet pour-qui-media" data-grok data-fx="parallaxe" style="--cadrage:50% 45%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/accueil-reconnaissez-mobile-640.webp 640w, /assets/images/grok/accueil-reconnaissez-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 40vw">
-    <img src="/assets/images/grok/accueil-reconnaissez-1280.webp" srcset="/assets/images/grok/accueil-reconnaissez-640.webp 640w, /assets/images/grok/accueil-reconnaissez-960.webp 960w, /assets/images/grok/accueil-reconnaissez-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 40vw" alt="Une femme de dos, enveloppée dans un plaid, près d&#39;une fenêtre qui donne sur la mer" width="1280" height="1600" loading="lazy" decoding="async">
+<section class="section conteneur deux-colonnes pour-qui" id="pour-qui">
+  <figure class="media pour-qui-media" data-grok data-fx="parallaxe" style="--cadrage:62% 45%">
+  <picture>
+    <img src="/assets/images/grok/mains-tasse-1168.webp" srcset="/assets/images/grok/mains-tasse-640.webp 640w, /assets/images/grok/mains-tasse-960.webp 960w, /assets/images/grok/mains-tasse-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 40vw" alt="Deux mains tiennent une tasse chaude près d’une fenêtre qui donne sur la mer" width="1168" height="1460" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
   <div>
@@ -141,16 +141,16 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </ul>
   </div>
 </section>
-<section class="section ardoise" id="piliers">
+<section class="section bande-sable" id="piliers">
   <div class="conteneur">
     <div class="piliers-tete">
       <h2 data-anime="lignes">Cinq piliers, travaillés ensemble</h2>
       <p class="chapo" data-anime>L&#39;objectif n&#39;est pas de faire plus d&#39;efforts, mais de comprendre ce qui épuise votre corps et de réactiver progressivement vos ressources.</p>
     </div>
     <div class="piliers">
-      <svg class="piliers-trait" viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true" data-fx="trace"><path data-fx-trait d="M10 70 C 120 20, 200 110, 300 64 S 480 18, 600 66 S 800 112, 990 52" fill="none" stroke="#8CC7C4" stroke-width="2.5" stroke-linecap="round"/></svg>
+      <svg class="piliers-trait" viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true" data-fx="trace"><path data-fx-trait d="M10 70 C 120 20, 200 110, 300 64 S 480 18, 600 66 S 800 112, 990 52" fill="none" stroke="#17616E" stroke-width="2" stroke-linecap="round"/></svg>
       <ol class="piliers-liste" data-anime="cascade" data-visuel data-grille="fil">
-        <li><img class="pilier-galet" src="/assets/images/galets/galet-1.webp" alt="" width="300" height="92" loading="lazy" decoding="async"><h3>Stress et système nerveux</h3></li><li><img class="pilier-galet" src="/assets/images/galets/galet-2.webp" alt="" width="250" height="84" loading="lazy" decoding="async"><h3>Alimentation et équilibre</h3></li><li><img class="pilier-galet" src="/assets/images/galets/galet-3.webp" alt="" width="210" height="76" loading="lazy" decoding="async"><h3>Sommeil et récupération</h3></li><li><img class="pilier-galet" src="/assets/images/galets/galet-4.webp" alt="" width="170" height="66" loading="lazy" decoding="async"><h3>Mouvement et activité physique</h3></li><li><img class="pilier-galet" src="/assets/images/galets/galet-5.webp" alt="" width="128" height="56" loading="lazy" decoding="async"><h3>Respiration et équilibre émotionnel</h3></li>
+        <li><span class="pilier-num" aria-hidden="true">01</span><h3>Stress et système nerveux</h3></li><li><span class="pilier-num" aria-hidden="true">02</span><h3>Alimentation et équilibre</h3></li><li><span class="pilier-num" aria-hidden="true">03</span><h3>Sommeil et récupération</h3></li><li><span class="pilier-num" aria-hidden="true">04</span><h3>Mouvement et activité physique</h3></li><li><span class="pilier-num" aria-hidden="true">05</span><h3>Respiration et équilibre émotionnel</h3></li>
       </ol>
     </div>
   </div>
@@ -167,7 +167,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <div>
       <h2 data-anime="lignes">Ce qui est compris</h2>
       <ul class="inclus inclus--cartes" data-anime="cascade" data-visuel>
-        <li><img class="" src="/assets/images/galets/galet-5.webp" alt="" width="128" height="56" loading="lazy" decoding="async"><div><h3>Appel découverte</h3><p>30 minutes offertes, sans engagement, pour faire le point.</p></div></li><li><img class="" src="/assets/images/galets/galet-4.webp" alt="" width="170" height="66" loading="lazy" decoding="async"><div><h3>Suivi chaque semaine</h3><p>Un rendez-vous régulier pendant les trois mois.</p></div></li><li><img class="" src="/assets/images/galets/galet-3.webp" alt="" width="210" height="76" loading="lazy" decoding="async"><div><h3>Une fiche conseil</h3><p>Remise à chaque séance, pour avancer chez vous.</p></div></li><li><img class="" src="/assets/images/galets/galet-2.webp" alt="" width="250" height="84" loading="lazy" decoding="async"><div><h3>Le studio en ligne</h3><p>Accès en bonus aux séances guidées.</p></div></li>
+        <li><span class="repere" aria-hidden="true"></span><div><h3>Appel découverte</h3><p>30 minutes offertes, sans engagement, pour faire le point.</p></div></li><li><span class="repere" aria-hidden="true"></span><div><h3>Suivi chaque semaine</h3><p>Un rendez-vous régulier pendant les trois mois.</p></div></li><li><span class="repere" aria-hidden="true"></span><div><h3>Une fiche conseil</h3><p>Remise à chaque séance, pour avancer chez vous.</p></div></li><li><span class="repere" aria-hidden="true"></span><div><h3>Le studio en ligne</h3><p>Accès en bonus aux séances guidées.</p></div></li>
       </ul>
     </div>
   </div>
@@ -189,7 +189,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p class="petit">Envie d&#39;essayer d&#39;abord ? Une journée Immersion Renaissance Énergie existe aussi (tarif donné à la réservation).</p>
     </div>
     <div class="avec-carole">
-      <figure class="media forme-galet avec-carole-portrait" data-effet="decoupe-galet" style="--cadrage:48% 40%">
+      <figure class="media avec-carole-portrait" data-effet="decoupe-galet" style="--cadrage:48% 40%">
   <picture>
     <img src="/assets/images/carole-douglas-portrait-400.webp" srcset="/assets/images/carole-douglas-portrait-400.webp 400w" sizes="220px" alt="Portrait de Carole Douglas" width="400" height="400" loading="lazy" decoding="async">
   </picture>

@@ -1,10 +1,9 @@
-/* Renaissance Énergie : ouverture plein cadre, puis « 3 mois · 490 € » en très grand.
+/* Renaissance Énergie : ouverture plein cadre, puis « 3 mois · 490 € » en très grand, sur le même fond que « Pour qui ».
    Pour qui, cinq piliers sur un trait qui se dessine, ce qui se travaille et ce qui est compris, modalités. */
 import { html } from '../../outils/gabarit.mjs';
 
 export const page = { cle: 'renaissance-energie', fichier: 'renaissance-energie', imagePartage: 'grok/renaissance-ouverture-1280.webp' };
 
-const galet = (n, classe = '') => html`<img class="${classe}" src="/assets/images/galets/galet-${n}.webp" alt="" width="${[0, 300, 250, 210, 170, 128][n]}" height="${[0, 92, 84, 76, 66, 56][n]}" loading="lazy" decoding="async">`;
 
 export default (c) => html`
 <section class="plein-cadre ecran" id="debut">
@@ -18,7 +17,7 @@ export default (c) => html`
   </div>
 </section>
 
-<section class="section bande-sable chiffres-geants" id="formule">
+<section class="section chiffres-geants" id="formule">
   <div class="conteneur chiffres-geants-grille">
     <p class="chiffre-geant" data-anime="lignes" data-prix>${c.t('renaissance.duree')}</p>
     <p class="chiffre-geant mot-accent" data-anime="lignes" data-prix>${c.t('renaissance.prix')}</p>
@@ -26,8 +25,8 @@ export default (c) => html`
   </div>
 </section>
 
-<section class="section conteneur deux-colonnes" id="pour-qui">
-  ${c.media({ nom: 'grok/accueil-reconnaissez', alt: c.s('accueil.reconnaitre.alt'), cadrage: '50% 45%', classe: 'forme-galet pour-qui-media', sizes: '(max-width: 760px) 100vw, 40vw', attrs: 'data-fx="parallaxe"' })}
+<section class="section conteneur deux-colonnes pour-qui" id="pour-qui">
+  ${c.media({ nom: 'grok/mains-tasse', alt: c.s('renaissance.pourqui.alt'), cadrage: '62% 45%', classe: 'pour-qui-media', sizes: '(max-width: 760px) 100vw, 40vw', attrs: 'data-fx="parallaxe"' })}
   <div>
     <h2 data-anime="lignes">${c.t('renaissance.pourqui.titre')}</h2>
     <p class="chapo">${c.t('renaissance.pourqui.texte')}</p>
@@ -38,16 +37,16 @@ export default (c) => html`
   </div>
 </section>
 
-<section class="section ardoise" id="piliers">
+<section class="section bande-sable" id="piliers">
   <div class="conteneur">
     <div class="piliers-tete">
       <h2 data-anime="lignes">${c.t('renaissance.piliers.titre')}</h2>
       <p class="chapo" data-anime>${c.t('renaissance.piliers.texte')}</p>
     </div>
     <div class="piliers">
-      <svg class="piliers-trait" viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true" data-fx="trace"><path data-fx-trait d="M10 70 C 120 20, 200 110, 300 64 S 480 18, 600 66 S 800 112, 990 52" fill="none" stroke="#8CC7C4" stroke-width="2.5" stroke-linecap="round"/></svg>
+      <svg class="piliers-trait" viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true" data-fx="trace"><path data-fx-trait d="M10 70 C 120 20, 200 110, 300 64 S 480 18, 600 66 S 800 112, 990 52" fill="none" stroke="#17616E" stroke-width="2" stroke-linecap="round"/></svg>
       <ol class="piliers-liste" data-anime="cascade" data-visuel data-grille="fil">
-        ${c.donnees.renaissance.piliers.map((p) => html`<li>${galet(p.galet, 'pilier-galet')}<h3>${p.titre}</h3></li>`)}
+        ${c.donnees.renaissance.piliers.map((p, i) => html`<li><span class="pilier-num" aria-hidden="true">0${i + 1}</span><h3>${p.titre}</h3></li>`)}
       </ol>
     </div>
   </div>
@@ -65,7 +64,7 @@ export default (c) => html`
     <div>
       <h2 data-anime="lignes">${c.t('renaissance.inclus.titre')}</h2>
       <ul class="inclus inclus--cartes" data-anime="cascade" data-visuel>
-        ${c.donnees.renaissance.inclus.map((x, i) => html`<li>${galet([5, 4, 3, 2][i])}<div><h3>${x.titre}</h3><p>${x.texte}</p></div></li>`)}
+        ${c.donnees.renaissance.inclus.map((x) => html`<li><span class="repere" aria-hidden="true"></span><div><h3>${x.titre}</h3><p>${x.texte}</p></div></li>`)}
       </ul>
     </div>
   </div>
@@ -88,7 +87,7 @@ export default (c) => html`
       <p class="petit">${c.t('renaissance.immersion')}</p>
     </div>
     <div class="avec-carole">
-      ${c.media({ nom: 'carole-douglas-portrait', alt: c.s('renaissance.appel.altPortrait'), cadrage: '48% 40%', classe: 'forme-galet avec-carole-portrait', sizes: '220px', attrs: 'data-effet="decoupe-galet"' })}
+      ${c.media({ nom: 'carole-douglas-portrait', alt: c.s('renaissance.appel.altPortrait'), cadrage: '48% 40%', classe: 'avec-carole-portrait', sizes: '220px', attrs: 'data-effet="decoupe-galet"' })}
       <p>${c.t('renaissance.appel.avec')}</p>
     </div>
   </div>

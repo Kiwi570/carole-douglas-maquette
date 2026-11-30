@@ -80,7 +80,7 @@
       "titre3": "stable",
       "texte": "Comprendre ce qui épuise votre corps, puis réactiver pas à pas vos ressources : stress, sommeil, respiration, mouvement, alimentation.",
       "action": "Prendre rendez-vous",
-      "approche": "Découvrir mon approche",
+      "approche": "Trouver par où commencer",
       "info": "Cabinet au 107 avenue Foch, Le Havre · ou en visio",
       "alt": "Mer calme au petit matin, vue depuis une plage de galets",
       "cairn": "Cinq galets empilés en équilibre"
@@ -90,7 +90,8 @@
       "intro": "Ce que décrivent souvent les femmes qui poussent la porte du cabinet :",
       "conclusion": "L'objectif n'est pas de faire plus d'efforts. C'est de comprendre ce qui épuise votre corps, et de réactiver progressivement vos ressources naturelles d'énergie.",
       "lien": "Voir l'accompagnement Renaissance Énergie",
-      "alt": "Une femme de dos, enveloppée dans un plaid, près d'une fenêtre qui donne sur la mer"
+      "alt": "Une femme de dos, enveloppée dans un plaid, près d'une fenêtre qui donne sur la mer",
+      "lienJeu": "Voir ce qui pèse sur votre énergie"
     },
     "leviers": {
       "surtitre": "Mon approche",
@@ -102,12 +103,13 @@
       "surtitre": "Mes outils",
       "titre": "Sophrologie, naturopathie, et un temps en groupe",
       "texte": "Séances individuelles au cabinet ou en visio, et une séance collective chaque mercredi au Havre.",
-      "voir": "En savoir plus"
+      "voir": "En savoir plus",
+      "altSophro": "Mains posées sur le ventre, allongée sur un tapis, dans la lumière du matin"
     },
     "renaissance": {
       "mot1": "Renaissance",
       "mot2": "Énergie",
-      "legende": "Accompagnement premium · 3 mois · 490 €",
+      "legende": "Accompagnement premium · dédié aux femmes",
       "titre": "Trois mois pour sortir du stress chronique",
       "texte": "Un accompagnement individuel qui réunit la sophrologie et la naturopathie, dédié aux femmes qui veulent retrouver une énergie plus stable et durable.",
       "inclus1": "Appel découverte de 30 minutes offert, sans engagement",
@@ -115,7 +117,8 @@
       "inclus3": "Accès au studio en ligne en bonus",
       "action": "Découvrir Renaissance Énergie",
       "appel": "Réserver l'appel découverte",
-      "alt": "Une femme de dos marche au bord de l'eau au lever du jour"
+      "alt": "Une femme de dos marche au bord de l'eau au lever du jour",
+      "altAube": "Lever du soleil sur la Manche, vu depuis une plage de galets"
     },
     "cabinet": {
       "surtitre": "Votre accompagnante",
@@ -152,13 +155,39 @@
       "prenom": "Prénom",
       "email": "E-mail",
       "rejoindre": "Rejoindre la lettre",
-      "donnees": "Votre prénom et votre e-mail servent seulement à envoyer la lettre ; désinscription en un clic. <a href=\"#pied\">Politique de confidentialité : à compléter</a>."
+      "donnees": "Votre prénom et votre e-mail servent seulement à envoyer la lettre ; désinscription en un clic."
     },
     "appel": {
       "titre": "Un premier pas, à votre rythme",
       "texte": "Une question avant de vous lancer ? Appelez Carole ou demandez un rendez-vous : elle vous rappelle pour fixer le moment.",
       "action": "Prendre rendez-vous",
       "appeler": "Appeler le 06 28 20 96 64"
+    },
+    "jeu": {
+      "surtitre": "Mon approche · cinq leviers",
+      "titre": "Qu'est-ce qui pèse sur votre énergie en ce moment ?",
+      "texte": "Choisissez un, deux ou trois leviers : le cairn se rééquilibre et vous indique par où commencer.",
+      "votrePiste": "Votre piste",
+      "note": "Une simple piste pour commencer : Carole affine avec vous au premier échange.",
+      "attente": {
+        "titre": "Votre piste apparaîtra ici",
+        "texte": "Choisissez au moins un levier dans la liste."
+      },
+      "sophrologie": {
+        "prix": "Séance individuelle · 65 €",
+        "titre": "Commencer par la sophrologie",
+        "texte": "Pour apprendre à ralentir, respirer et revenir au calme : respiration, relaxation, mouvement doux et visualisation, au cabinet ou en visio."
+      },
+      "naturopathie": {
+        "prix": "Séance individuelle · 75 €",
+        "titre": "Commencer par la naturopathie",
+        "texte": "Pour regarder ensemble l'alimentation, le mouvement et le rythme de vie, et trouver les changements simples qui soutiennent votre énergie."
+      },
+      "renaissance": {
+        "prix": "3 mois · 490 € · appel découverte offert",
+        "titre": "Renaissance Énergie, sur trois mois",
+        "texte": "Plusieurs leviers à la fois : l’accompagnement qui réunit sophrologie et naturopathie, avec un suivi chaque semaine."
+      }
     }
   },
   "accompagnements": {
@@ -198,7 +227,8 @@
       "citation": "Un temps pour soi, mais aussi une énergie qui se partage.",
       "lieu": "À Corps et Âmes · 42 rue des Galions, Le Havre",
       "reserver": "Réserver sa place chez À Corps et Âmes",
-      "alt": "Studio clair avec des tapis disposés en cercle, le soir"
+      "alt": "Studio clair avec des tapis disposés en cercle, le soir",
+      "altCercle": "Un petit groupe assis en cercle sur des coussins, vu de dos, le soir"
     },
     "tarifs": {
       "titre": "Tarifs",
@@ -228,7 +258,8 @@
     "modalites": "Au cabinet, avenue Foch, ou en visio",
     "pourqui": {
       "titre": "Pour qui ?",
-      "texte": "Pour les femmes qui se reconnaissent dans l'une de ces situations :"
+      "texte": "Pour les femmes qui se reconnaissent dans l'une de ces situations :",
+      "alt": "Deux mains tiennent une tasse chaude près d’une fenêtre qui donne sur la mer"
     },
     "piliers": {
       "titre": "Cinq piliers, travaillés ensemble",
@@ -269,7 +300,8 @@
     "ateliers": {
       "titre": "Ateliers QVCT",
       "texte": "Des ateliers courts pour sensibiliser vos équipes et leur donner des outils concrets.",
-      "alt": "Table de réunion avec carnets, verres d'eau et lumière du matin"
+      "alt": "Table de réunion avec carnets, verres d'eau et lumière du matin",
+      "altPause": "Une petite équipe vue de dos fait une pause étirements dans un bureau lumineux"
     },
     "sophro": {
       "titre": "Sophrologie en entreprise",
@@ -291,7 +323,7 @@
       "effectif": "Nombre de personnes concernées",
       "message": "Votre besoin",
       "envoyer": "Envoyer la demande",
-      "donnees": "Vos coordonnées servent seulement à répondre à votre demande. <a href=\"#pied\">Politique de confidentialité : à compléter</a>."
+      "donnees": "Vos coordonnées servent seulement à répondre à votre demande."
     }
   },
   "rdv": {
@@ -320,7 +352,7 @@
     "recap": "Votre demande",
     "recapVide": "Choisissez une prestation pour commencer.",
     "rappel": "Carole vous rappelle pour fixer l'heure : aucun créneau n'est réservé en ligne.",
-    "donnees": "Vos coordonnées servent seulement à organiser le rendez-vous. <a href=\"#pied\">Politique de confidentialité : à compléter</a>.",
+    "donnees": "Vos coordonnées servent seulement à organiser le rendez-vous.",
     "alt": "Coin d'accueil calme avec fauteuil, plante et lumière douce",
     "contact": {
       "titre": "Contact et accès",

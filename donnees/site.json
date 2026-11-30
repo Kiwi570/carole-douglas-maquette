@@ -2,7 +2,7 @@
   "nom": "Carole Douglas",
   "adresse": "https://carole-douglas-maquette.vercel.app",
   "siteActuel": "www.carole-douglas.com",
-  "version": 1,
+  "version": 2,
   "langues": ["fr"],
   "navigation": ["accueil", "accompagnements", "renaissance-energie", "entreprises", "rendez-vous"],
   "actionEntete": { "page": "rendez-vous" },

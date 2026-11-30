@@ -1,4 +1,4 @@
-# Carole Douglas · maquette v1
+# Carole Douglas · maquette v2
 
 Maquette du futur site de Carole Douglas, sophrologue, naturopathe et formatrice au Havre (site actuel : carole-douglas.com, sur Wix).
 Adresse de la maquette : https://carole-douglas-maquette.vercel.app
@@ -9,14 +9,14 @@ Direction « Le cairn de galets » : galet clair, sable gris, ardoise et bleu Ma
 
 | Page | Adresse | Ouverture |
 |---|---|---|
-| Accueil | `/` | titre à gauche, mer en forme de galet à droite, cairn qui se pose à l'intro |
+| Accueil | `/` | titre à gauche, mer en forme de galet à droite (en bandeau au-dessus du titre sur téléphone), cairn qui se pose à l'intro |
 | Accompagnements | `/accompagnements` | grand titre, puis bandeau panoramique qui s'ouvre d'une découpe en galet |
-| Renaissance Énergie | `/renaissance-energie` | photo plein cadre, puis « 3 mois · 490 € » en très grand |
+| Renaissance Énergie | `/renaissance-energie` | photo plein cadre, puis « 3 mois · 490 € » en très grand, enchaîné avec « Pour qui » |
 | Entreprises | `/entreprises` | fond ardoise, image en galet à gauche, texte à droite |
 | Rendez-vous | `/rendez-vous` | la demande en trois étapes dès le premier écran |
 | 404 | `/404` | un galet seul sur le sable |
 
-Non reprises en v1 (disponibles en v2) : Blog, Studio en ligne et programmes, les cinq sous-pages de l'approche (fondues dans Accompagnements), page Tarifs séparée (les tarifs sont dans Accompagnements).
+Non reprises pour l'instant (prévues au lot 2) : Blog, Studio en ligne et programmes, les cinq sous-pages de l'approche (fondues dans Accompagnements), page Tarifs séparée (les tarifs sont dans Accompagnements).
 
 ## Fiche : ce que le client doit fournir (à compléter)
 
@@ -34,8 +34,8 @@ Non reprises en v1 (disponibles en v2) : Blog, Studio en ligne et programmes, le
 - Horaires d'ouverture du cabinet : absents (« sur rendez-vous uniquement »). La page Rendez-vous ne propose donc aucun créneau : Carole rappelle pour fixer l'heure.
 - Tarifs des forfaits (bilan + 4 séances de sophrologie, bilan + 3 séances de naturopathie), du Programme sérénité, du Programme Vitalité et de l'Immersion Renaissance Énergie : non affichés sur le site actuel, remplacés par « tarif donné à la réservation » (Accompagnements, Renaissance Énergie, Rendez-vous).
 - Tarif de la sophrologie collective chez À Corps et Âmes : non affiché ; le bouton renvoie vers la réservation d'À Corps et Âmes.
-- Photo de la séance collective (« 20240403 ») : absente du zip reçu, remplacée par une illustration générée (Accompagnements et Accueil).
-- Studio en ligne et blog : non repris en v1 (voir plus haut).
+- Photo de la séance collective (« 20240403 ») : absente du zip reçu, remplacée par des illustrations générées (Accueil : salle aux tapis ; Accompagnements : groupe en cercle).
+- Studio en ligne et blog : non repris pour l'instant (voir plus haut).
 - Code postal du cabinet : non affiché sur le site actuel, donc non repris (« 107 avenue Foch, Le Havre »).
 
 **À confirmer par Carole**

@@ -35,7 +35,6 @@ export default (c) => html`
   </div>
   <div class="formations-grille" data-anime="cascade" data-visuel data-grille="fil">
     ${c.donnees.entreprises.formations.map((f, i) => html`<article class="carte-douce carte-formation">
-      ${galet(i ? 3 : 1, 'carte-douce-galet')}
       <span class="surtitre">Formation</span>
       <h3>${f.titre}</h3>
       <p>${f.texte}</p>
@@ -54,7 +53,7 @@ export default (c) => html`
       </ol>
       <p>${c.lien('entreprises', { ancre: 'devis', params: 'format=atelier', classe: 'lien-fleche', texte: c.t('entreprises.action') })}</p>
     </div>
-    ${c.media({ nom: 'grok/entreprises-atelier', alt: c.s('entreprises.ateliers.alt'), cadrage: '50% 50%', classe: 'forme-galet-large', sizes: '(max-width: 760px) 100vw, 46vw', attrs: 'data-effet="decoupe-galet"' })}
+    ${c.media({ nom: 'grok/entreprises-pause', alt: c.s('entreprises.ateliers.altPause'), cadrage: '50% 45%', classe: 'ateliers-media', sizes: '(max-width: 760px) 100vw, 44vw', attrs: 'data-effet="decoupe-galet"' })}
   </div>
 </section>
 
@@ -71,7 +70,6 @@ export default (c) => html`
       <span class="surtitre">TINOVA</span>
       <h2 data-anime="lignes">${c.t('entreprises.evenements.titre')}</h2>
       <p>${c.t('entreprises.evenements.texte')}</p>
-      <div class="appel-cairn carte-cairn" aria-hidden="true" data-effet="equilibre" data-visuel>${[2, 3, 5].map((n) => galet(n))}</div>
       ${c.lien('entreprises', { ancre: 'devis', params: 'format=evenement', classe: 'lien-fleche', texte: c.t('entreprises.action') })}
     </article>
   </div>

@@ -1,28 +1,24 @@
 # Rapport d’audit
 
-Projet : `carole-douglas-maquette` · 26/11/2026 15:57:04 · 2 min · 6 page(s) · audit standard (étapes : fichiers, mesures)
+Projet : `carole-douglas-maquette` · 30/11/2026 15:02:08 · 7 min · 6 page(s) · audit complet (étapes : mesures, ecran, bords)
 
 ## Résumé
 
 - Statut : **tout a tourné, aucun échec**
-- Passe : `20261126-145457-standard-partiel` · version ?v=1
+- Passe : `20261130-135500-complet-partiel` · version ?v=2
 - Échecs : **0**
-- À regarder : **3**
+- À regarder : **4**
 - Non lancé : **0**
-- Contrôles passés : vercel.json (1), .vercelignore (1), robots.txt (1), numéro de version (1), langues (1), mesures (66), balayage (5)
+- Contrôles passés : mesures (234), balayage (5), bords de l’écran (6), tient dans l’écran (8)
 
-## Passes de cette version (?v=1)
+## Passes de cette version (?v=2)
 
 Chaque passe garde son rapport dans `_audit/passes/` : une relance ciblée ne fait pas disparaître la preuve d’une passe plus large.
 
 | Passe | Niveau | Pages | Étapes | Échecs | À regarder | Non lancé | Statut |
 |---|---|---|---|---:|---:|---:|---|
-| 20261126-140503-standard | standard | toutes | toutes | 27 | 31 | 1 | échecs |
-| 20261126-142554-standard | standard | toutes | toutes | 3 | 4 | 1 | échecs |
-| 20261126-144341-complet-partiel | complet | toutes | mesures, ecran | 5 | 1 | 0 | échecs |
-| 20261126-145108-complet-cible-partiel | complet | /,/renaissance-energie | fichiers, mesures | 1 | 3 | 0 | échecs |
-| 20261126-145340-complet-cible-partiel | complet | / | fichiers, mesures | 0 | 2 | 0 | complet |
-| **20261126-145457-standard-partiel** (celle-ci) | standard | toutes | fichiers, mesures | 0 | 3 | 0 | complet |
+| 20261130-133255-standard | standard | toutes | toutes | 0 | 6 | 1 | complet |
+| **20261130-135500-complet-partiel** (celle-ci) | complet | toutes | mesures, ecran, bords | 0 | 4 | 0 | complet |
 
 ## Échecs
 
@@ -30,14 +26,12 @@ Aucun.
 
 ## À regarder
 
-### « à compléter » visible (2)
+### section sans visuel (4)
 
-- **« à compléter » visible** — `entreprises.html` — 1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)
-- **« à compléter » visible** — `rendez-vous.html` — 1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)
-
-### section sans visuel (1)
-
-- **section sans visuel** — `/renaissance-energie` — section#formule « 3 mois 490 € Au cabinet, avenue Foch, ou en visio. » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(390×844 normal, 320×568 normal, 768×1024 normal, 844×390 normal, 390×844 sansJs, 1366×768 normal, +5)_
+- **section sans visuel** — `/` — section#renaissance-detail « Renaissance Énergie Trois mois pour sortir du stre » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(390×844 normal, 375×667 normal, 320×568 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
+- **section sans visuel** — `/accompagnements` — section#tarifs « Tarifs Au cabinet ou en visio, sur rendez-vous uni » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(375×667 normal, 320×568 normal, 390×844 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
+- **section sans visuel** — `/entreprises` — section#sophrologie-entreprise « 30 min ou 1 h Sophrologie en entreprise Des séance » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(320×568 normal, 375×667 normal, 390×844 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
+- **section sans visuel** — `/renaissance-energie` — section#formule « 3 mois 490 € Au cabinet, avenue Foch, ou en visio. » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(320×568 normal, 375×667 normal, 390×844 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
 
 ## Non lancé
 
@@ -46,10 +40,12 @@ Tout a été lancé.
 
 ## Repères
 
-- Numéro de version des fichiers : ?v=1
-- Journal v1 : 5 étape(s) notée(s), 50 min de travail pour 115 min de budget, 56 min d’attente de l’utilisateur.
-- Audit standard : étapes lourdes sur /, /accompagnements, /entreprises, /renaissance-energie, /rendez-vous.
 - Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.
+- Bords de l’écran : 413 images d’intro, 19 de voile et 131 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.
+- Tient dans l'écran /accompagnements : aucune section épinglée ou plein écran.
+- Tient dans l'écran /entreprises : aucune section épinglée ou plein écran.
+- Tient dans l'écran /renaissance-energie : aucune section épinglée ou plein écran.
+- Tient dans l'écran /rendez-vous : aucune section épinglée ou plein écran.
 
 ## Fichiers
 

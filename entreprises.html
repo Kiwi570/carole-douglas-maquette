@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/young-serif-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/albert-sans-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#ECEAE6">
 <link rel="icon" href="/assets/images/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -128,13 +128,11 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </div>
   <div class="formations-grille" data-anime="cascade" data-visuel data-grille="fil">
     <article class="carte-douce carte-formation">
-      <img class="carte-douce-galet" src="/assets/images/galets/galet-1.webp" alt="" width="300" height="92" loading="lazy" decoding="async">
       <span class="surtitre">Formation</span>
       <h3>Gestion du stress et prévention de l&#39;épuisement professionnel</h3>
       <p>Identifier les déclencheurs du stress et pratiquer des outils de régulation, entre théorie et pratique.</p>
       <a href="/entreprises?format=stress#devis" class="lien-fleche" data-libelle="Entreprises">Demander un devis</a>
     </article><article class="carte-douce carte-formation">
-      <img class="carte-douce-galet" src="/assets/images/galets/galet-3.webp" alt="" width="210" height="76" loading="lazy" decoding="async">
       <span class="surtitre">Formation</span>
       <h3>Sommeil et récupération du collaborateur</h3>
       <p>Le rôle du sommeil, ce qui le perturbe, et des outils de récupération à utiliser au quotidien.</p>
@@ -152,9 +150,9 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       </ol>
       <p><a href="/entreprises?format=atelier#devis" class="lien-fleche" data-libelle="Entreprises">Demander un devis</a></p>
     </div>
-    <figure class="media forme-galet-large" data-grok data-effet="decoupe-galet" style="--cadrage:50% 50%">
+    <figure class="media ateliers-media" data-grok data-effet="decoupe-galet" style="--cadrage:50% 45%">
   <picture>
-    <img src="/assets/images/grok/entreprises-atelier-1600.webp" srcset="/assets/images/grok/entreprises-atelier-1024.webp 1024w, /assets/images/grok/entreprises-atelier-1168.webp 1168w, /assets/images/grok/entreprises-atelier-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 46vw" alt="Table de réunion avec carnets, verres d&#39;eau et lumière du matin" width="1600" height="1067" loading="lazy" decoding="async">
+    <img src="/assets/images/grok/entreprises-pause-1168.webp" srcset="/assets/images/grok/entreprises-pause-640.webp 640w, /assets/images/grok/entreprises-pause-960.webp 960w, /assets/images/grok/entreprises-pause-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 44vw" alt="Une petite équipe vue de dos fait une pause étirements dans un bureau lumineux" width="1168" height="1460" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
   </div>
@@ -172,7 +170,6 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <span class="surtitre">TINOVA</span>
       <h2 data-anime="lignes">Conférences et événements</h2>
       <p>Conférences, séminaires et team-building autour de la prévention santé.</p>
-      <div class="appel-cairn carte-cairn" aria-hidden="true" data-effet="equilibre" data-visuel><img class="" src="/assets/images/galets/galet-2.webp" alt="" width="250" height="84" loading="lazy" decoding="async"><img class="" src="/assets/images/galets/galet-3.webp" alt="" width="210" height="76" loading="lazy" decoding="async"><img class="" src="/assets/images/galets/galet-5.webp" alt="" width="128" height="56" loading="lazy" decoding="async"></div>
       <a href="/entreprises?format=evenement#devis" class="lien-fleche" data-libelle="Entreprises">Demander un devis</a>
     </article>
   </div>
@@ -199,7 +196,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <select id="d-format" name="format"><option value="stress">Formation gestion du stress et prévention de l’épuisement</option><option value="sommeil">Formation sommeil et récupération</option><option value="atelier">Atelier QVCT</option><option value="sophrologie">Sophrologie en entreprise</option><option value="evenement">Conférence, séminaire ou team-building</option><option value="autre" selected>Je ne sais pas encore</option></select></div>
       <div class="champ"><label for="d-effectif">Nombre de personnes concernées</label><input id="d-effectif" name="effectif" inputmode="numeric"></div>
       <div class="champ"><label for="d-message">Votre besoin</label><textarea id="d-message" name="message" rows="4" required></textarea></div>
-      <p class="mention-donnees">Vos coordonnées servent seulement à répondre à votre demande. <a href="#pied">Politique de confidentialité : à compléter</a>.</p>
+      <p class="mention-donnees">Vos coordonnées servent seulement à répondre à votre demande.</p>
       <button type="submit" class="bouton">Envoyer la demande</button>
       <p data-message-envoi role="status" tabindex="-1" hidden></p>
     </form>

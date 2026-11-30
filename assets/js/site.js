@@ -6,7 +6,7 @@
    - decoupe-galet    : une photo se révèle par une découpe en galet qui s'ouvre ;
    - phrases-allumees : les phrases de « Vous vous reconnaissez ? » s'allument une à une, un fil se remplit ;
    - equilibre        : le petit cairn de l'appel final oscille puis retrouve son équilibre. */
-import { demarrer, versObjet } from './socle/index.js?v=1';
+import { demarrer, versObjet } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const ST = () => window.ScrollTrigger;
@@ -26,56 +26,12 @@ function cairnDefilement() {
     }, 0);
 }
 
-/* ---------- Le cairn se défait : les galets partent d'une pile au centre et rejoignent leur levier ---------- */
-function cairnDefait() {
-  const grille = $('[data-effet="cairn-defait"]');
-  if (!grille) return;
-  const imgs = $$('.levier-galet-img', grille);
-  const textes = $$('.levier h3, .levier p', grille);
-  const mm = gsap.matchMedia();
-  /* Positions lues dans la mise en page (offsetLeft/Top, sans transformations), recalculées à chaque refresh. */
-  const pos = (el) => { let x = 0, y = 0, n = el; while (n && n !== grille) { x += n.offsetLeft; y += n.offsetTop; n = n.offsetParent; } return { x, y, l: el.offsetWidth, h: el.offsetHeight }; };
-  const pile = () => {
-    const p = imgs.map(pos);
-    const base = p[0].y + p[0].h + Math.min(150, grille.offsetHeight * 0.35);
-    let bas = base;
-    return p.map((q, i) => {
-      if (i) bas -= p[i - 1].h * 0.8;
-      return { dx: grille.offsetWidth / 2 - (q.x + q.l / 2) + (i % 2 ? 6 : -4), dy: bas - q.h - q.y };
-    });
-  };
-  mm.add('(min-width: 761px)', () => {
-    let cibles = pile();
-    const tl = gsap.timeline({
-      scrollTrigger: {
-        trigger: grille, start: 'top 88%', end: 'top 28%', scrub: 0.7, invalidateOnRefresh: true,
-        onRefreshInit: () => { cibles = pile(); },
-      },
-    });
-    imgs.forEach((img, i) => {
-      tl.fromTo(img, { x: () => cibles[i].dx, y: () => cibles[i].dy, rotation: (i % 2 ? 4 : -3) },
-        { x: 0, y: 0, rotation: 0, ease: 'power2.inOut', duration: 0.62 }, 0.08 + (4 - i) * 0.06);
-    });
-    tl.fromTo(textes, { clipPath: 'inset(0% 0% 100% 0%)' }, { clipPath: 'inset(0% 0% -10% 0%)', ease: 'power2.out', duration: 0.3, stagger: 0.02 }, 0.7);
-    return () => gsap.set([...imgs, ...textes], { clearProps: 'transform,clipPath' });
-  });
-  mm.add('(max-width: 760px)', () => {
-    imgs.forEach((img, i) => {
-      gsap.fromTo(img, { xPercent: -150, rotation: -150 }, {
-        xPercent: 0, rotation: 0, ease: 'power2.out',
-        scrollTrigger: { trigger: img.closest('.levier'), start: 'top 95%', end: 'top 62%', scrub: 0.6 },
-      });
-    });
-    return () => gsap.set(imgs, { clearProps: 'transform' });
-  });
-}
-
 /* ---------- Photo révélée par une découpe en galet ---------- */
 function decoupeGalet() {
   $$('[data-effet="decoupe-galet"]').forEach((fig) => {
     const img = $('img', fig);
     const tl = gsap.timeline({ scrollTrigger: { trigger: fig, start: 'top 92%', end: 'top 38%', scrub: 0.6 } });
-    tl.fromTo(fig, { clipPath: 'ellipse(30% 22% at 50% 56%)' }, { clipPath: 'ellipse(76% 76% at 50% 50%)', ease: 'power2.out', duration: 1 }, 0);
+    tl.fromTo(fig, { clipPath: 'inset(13% 13% 13% 13% round 42%)' }, { clipPath: 'inset(0% 0% 0% 0% round 22px)', ease: 'power2.out', duration: 1 }, 0);
     if (img) tl.fromTo(img, { scale: 1.2 }, { scale: 1, ease: 'power2.out', duration: 1 }, 0);
   });
 }
@@ -172,6 +128,89 @@ function ouvrirBandeau(tl, a) {
   tl.fromTo(b, { clipPath: 'inset(12% 34% 12% 34% round 48%)' }, { clipPath: 'inset(0% 0% 0% 0% round 0%)', duration: 1.1, ease: 'power3.inOut', immediateRender: false }, a);
 }
 
+
+/* ---------- Vaciller puis retrouver l'équilibre (cairn de l'ouverture, jeu des leviers) ---------- */
+function vaciller(els, force = 1) {
+  if (!gsap || !els || !els.length) return null;
+  const a = (i) => (i % 2 ? 1 : -1) * (2 + i * 0.8) * force;
+  return gsap.timeline()
+    .to(els, { rotation: (i) => a(i), duration: 0.22, ease: 'sine.out', overwrite: 'auto' })
+    .to(els, { rotation: (i) => -a(i) * 0.6, duration: 0.3, ease: 'sine.inOut' })
+    .to(els, { rotation: (i) => a(i) * 0.3, duration: 0.3, ease: 'sine.inOut' })
+    .to(els, { rotation: 0, duration: 0.5, ease: 'sine.out' });
+}
+
+/* ---------- Le cairn de l'ouverture vacille au survol (souris) ---------- */
+function cairnSurvol() {
+  const zone = $('.hero-visuel'), cairn = $('.cairn');
+  if (!zone || !cairn || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+  let pret = true;
+  zone.addEventListener('pointerenter', () => {
+    if (!pret || !document.documentElement.classList.contains('intro-finie')) return;
+    pret = false;
+    const tl = vaciller([cairn], 1.2);
+    if (tl) tl.eventCallback('onComplete', () => { pret = true; });
+  });
+}
+
+/* ---------- Le jeu des leviers : « Qu'est-ce qui pèse sur votre énergie ? » ---------- */
+const MENTAL = ['stress', 'sommeil', 'respiration'], CORPS = ['alimentation', 'mouvement'];
+function pisteDe(choix) {
+  if (!choix.length) return 'attente';
+  if (choix.length >= 3) return 'renaissance';
+  if (choix.every((c) => MENTAL.includes(c))) return 'sophrologie';
+  if (choix.every((c) => CORPS.includes(c))) return 'naturopathie';
+  return 'renaissance';
+}
+function jeu() {
+  const boutons = $$('.jeu-levier');
+  if (!boutons.length) return;
+  const pierres = $$('.jeu-pierre');
+  const pierre = (id) => $(`.jeu-pierre[data-pierre="${id}"]`);
+  const pistes = $$('[data-piste]');
+  const montrer = (cle) => {
+    pistes.forEach((p) => p.classList.toggle('visible', p.dataset.piste === cle));
+    $$('[data-outil]').forEach((o) => o.classList.toggle('outil--piste', o.dataset.outil === cle));
+  };
+  montrer('attente');
+  boutons.forEach((b) => b.addEventListener('click', () => {
+    const on = b.getAttribute('aria-pressed') !== 'true';
+    b.setAttribute('aria-pressed', String(on));
+    const p = pierre(b.dataset.levier);
+    if (p) {
+      p.classList.toggle('choisie', on);
+      if (gsap) gsap.fromTo(p, { y: on ? -26 : -10 }, { y: 0, duration: 0.6, ease: 'bounce.out', overwrite: 'auto' });
+    }
+    vaciller(pierres, on ? 1 : 0.6);
+    montrer(pisteDe(boutons.filter((x) => x.getAttribute('aria-pressed') === 'true').map((x) => x.dataset.levier)));
+  }));
+  /* Entrée : les cinq galets tombent et s'empilent quand le jeu arrive à l'écran. */
+  if (!gsap || !ST()) return;
+  const mode = document.documentElement.dataset.arrivee;
+  if (mode === 'retour' || document.documentElement.classList.contains('secours')) return;
+  gsap.set(pierres, { opacity: 0, y: (i) => -90 - i * 24 });
+  ST().create({ trigger: '.jeu-cairn', start: 'top 85%', once: true, onEnter: () => {
+    gsap.to(pierres, { opacity: 1, y: 0, duration: 0.55, ease: 'bounce.out', stagger: 0.1, overwrite: 'auto', onComplete: () => vaciller(pierres, 0.5) });
+  } });
+}
+
+/* ---------- Renaissance : la nuit se retire et la lumière de l'aube monte au défilement ---------- */
+function leverDuJour() {
+  const scene = $('#renaissance'), aube = $('.aube');
+  if (!scene || !aube || !gsap || !ST()) return;
+  const img = $('.renaissance-cadre img', scene);
+  const tl = gsap.timeline({ scrollTrigger: { trigger: scene, start: 'top top', end: 'bottom bottom', scrub: 0.6, invalidateOnRefresh: true } });
+  tl.fromTo($('.aube-nuit', aube), { opacity: 1 }, { opacity: 0, ease: 'power1.inOut', duration: 0.85 }, 0)
+    .fromTo($('.aube-lumiere', aube), { opacity: 0 }, { opacity: 1, ease: 'power1.inOut', duration: 0.75 }, 0.25);
+  if (img) tl.fromTo(img, { scale: 1.1 }, { scale: 1, ease: 'none', duration: 1 }, 0);
+  /* Le jour monte : le titre passe du clair à l'encre pour rester lisible sur le ciel. */
+  const [mot1, mot2] = $$('.renaissance-mots span', scene);
+  if (mot1 && mot2) {
+    tl.fromTo(mot1, { color: '#ECEAE6', textShadow: '0 2px 28px rgba(31,43,51,0.35)' }, { color: '#1F2B33', textShadow: '0 2px 28px rgba(255,244,232,0.55)', ease: 'power1.inOut', duration: 0.2 }, 0.47)
+      .fromTo(mot2, { color: '#F6D8B8', textShadow: '0 2px 28px rgba(31,43,51,0.35)' }, { color: '#17616E', textShadow: '0 2px 28px rgba(255,244,232,0.55)', ease: 'power1.inOut', duration: 0.2 }, 0.47);
+  }
+}
+
 /* ---------- Ouverture de l'accueil ---------- */
 const lignes = () => $$('.hero-ligne');
 const galetsCairn = () => $$('.cairn-galet');
@@ -186,11 +225,13 @@ demarrer({
   preparer() {
     if (!gsap || !ST()) return;
     cairnDefilement();
-    cairnDefait();
     decoupeGalet();
     phrasesAllumees();
     equilibre();
     rendezVous();
+    jeu();
+    leverDuJour();
+    cairnSurvol();
   },
   jouer() {
     if (!gsap) return null;
@@ -206,6 +247,7 @@ demarrer({
     const interieur = $$('[data-ouverture-page]');
     if (interieur.length) tl.fromTo(interieur, { y: 26, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, stagger: 0.08, immediateRender: false }, 1.5);
     ouvrirBandeau(tl, 1.45);
+    if ($('.cairn')) tl.call(() => vaciller([$('.cairn')], 0.8), null, 2.62);
     return tl;
   },
   etatFinal() {
@@ -213,6 +255,7 @@ demarrer({
     gsap.set('.hero h1', { opacity: 1 });
     gsap.set([...galetsCairn(), ...lignes(), ...$$('[data-ouverture-page]')], { opacity: 1, y: 0, yPercent: 0 });
     if ($('.bandeau-media')) gsap.set('.bandeau-media', { clipPath: 'inset(0% 0% 0% 0% round 0%)' });
+    gsap.set($$('.jeu-pierre'), { opacity: 1, y: 0 });
   },
   arrivee() {
     if (!gsap) return;
@@ -220,6 +263,7 @@ demarrer({
     if (h1) gsap.set(h1, { opacity: 1 });
     const tl = gsap.timeline({ defaults: { ease: 'power3.out' }, delay: 0.1 });
     tomber(tl, 0.1, 0.07, 0.48);
+    if ($('.cairn')) tl.call(() => vaciller([$('.cairn')], 0.8), null, 0.95);
     if (lignes().length) tl.fromTo(lignes(), { yPercent: 45, opacity: 0 }, { yPercent: 0, opacity: 1, duration: 0.7, stagger: 0.08 }, 0.05);
     const interieur = $$('[data-ouverture-page]');
     if (interieur.length) tl.fromTo(interieur, { y: 26, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, stagger: 0.08 }, 0.05);

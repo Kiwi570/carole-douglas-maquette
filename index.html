@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/young-serif-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/albert-sans-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#ECEAE6">
 <link rel="icon" href="/assets/images/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -112,23 +112,23 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <p class="chapo" data-anime>Comprendre ce qui épuise votre corps, puis réactiver pas à pas vos ressources : stress, sommeil, respiration, mouvement, alimentation.</p>
     <p class="hero-actions" data-anime>
       <a href="/rendez-vous" class="bouton" data-libelle="Rendez-vous" data-action-principale data-survol="magnetique">Prendre rendez-vous</a>
-      <a href="/accompagnements#approche" class="bouton bouton--contour" data-libelle="Accompagnements">Découvrir mon approche</a>
+      <a class="bouton bouton--contour" href="#leviers" data-sans-transition>Trouver par où commencer</a>
     </p>
     <p class="info-cle" data-info-cle data-anime>Cabinet au 107 avenue Foch, Le Havre · ou en visio</p>
   </div>
   <div class="hero-visuel">
-    <figure class="media hero-media forme-galet" data-grok data-fx="onde" style="--cadrage:50% 60%">
+    <figure class="media hero-media forme-galet" data-grok data-fx="onde" style="--cadrage:50% 60%;--cadrage-mobile:50% 62%">
   <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/accueil-ouverture-mobile-640.webp 640w, /assets/images/grok/accueil-ouverture-mobile-1080.webp 1080w" sizes="(max-width: 760px) 80vw, 42vw">
     <img src="/assets/images/grok/accueil-ouverture-1280.webp" srcset="/assets/images/grok/accueil-ouverture-640.webp 640w, /assets/images/grok/accueil-ouverture-960.webp 960w, /assets/images/grok/accueil-ouverture-1280.webp 1280w" sizes="(max-width: 760px) 80vw, 42vw" alt="Mer calme au petit matin, vue depuis une plage de galets" width="1280" height="1600" fetchpriority="high" loading="eager" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-    <div class="cairn" role="img" aria-label="Cinq galets empilés en équilibre" data-iris-centre data-effet="cairn" data-grille="manipuler fil">
+    <div class="cairn" role="img" aria-label="Cinq galets empilés en équilibre" data-iris-centre data-effet="cairn" data-grille="fil">
       <img class="cairn-galet" src="/assets/images/galets/galet-1.webp" alt="" width="300" height="92" decoding="async" fetchpriority="high"><img class="cairn-galet" src="/assets/images/galets/galet-2.webp" alt="" width="250" height="84" decoding="async"><img class="cairn-galet" src="/assets/images/galets/galet-3.webp" alt="" width="210" height="76" decoding="async"><img class="cairn-galet" src="/assets/images/galets/galet-4.webp" alt="" width="170" height="66" decoding="async"><img class="cairn-galet" src="/assets/images/galets/galet-5.webp" alt="" width="128" height="56" decoding="async">
     </div>
   </div>
 </section>
 <section class="section conteneur reconnaitre" id="reconnaitre">
-  <figure class="media reconnaitre-media forme-galet" data-grok data-fx="parallaxe" style="--cadrage:50% 45%">
+  <figure class="media reconnaitre-media" data-grok data-fx="parallaxe" style="--cadrage:50% 45%">
   <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/accueil-reconnaissez-mobile-640.webp 640w, /assets/images/grok/accueil-reconnaissez-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 38vw">
     <img src="/assets/images/grok/accueil-reconnaissez-1280.webp" srcset="/assets/images/grok/accueil-reconnaissez-640.webp 640w, /assets/images/grok/accueil-reconnaissez-960.webp 960w, /assets/images/grok/accueil-reconnaissez-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 38vw" alt="Une femme de dos, enveloppée dans un plaid, près d&#39;une fenêtre qui donne sur la mer" width="1280" height="1600" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
@@ -141,95 +141,134 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <li class="situation">Vous avez l&#39;impression de subir le stress.</li><li class="situation">La fatigue est là en permanence, même après une nuit.</li><li class="situation">Votre énergie monte et descend sans prévenir.</li><li class="situation">Le sommeil n&#39;est plus réparateur.</li><li class="situation">Le mental ne s&#39;arrête jamais.</li><li class="situation">Vous avez perdu vos repères dans votre corps.</li>
     </ul>
     <p class="reconnaitre-conclusion" data-anime>L&#39;objectif n&#39;est pas de faire plus d&#39;efforts. C&#39;est de comprendre ce qui épuise votre corps, et de réactiver progressivement vos ressources naturelles d&#39;énergie.</p>
-    <p><a href="/renaissance-energie" class="lien-fleche" data-libelle="Renaissance Énergie">Voir l&#39;accompagnement Renaissance Énergie</a></p>
+    <p><a class="lien-fleche" href="#leviers" data-sans-transition>Voir ce qui pèse sur votre énergie</a></p>
   </div>
 </section>
-<section class="section bande-sable" id="leviers">
-  <div class="conteneur">
-    <div class="leviers-tete">
-      <div>
-        <span class="surtitre">Mon approche</span>
-        <h2 data-anime="lignes">Cinq leviers qui tiennent ensemble</h2>
-      </div>
-      <p class="chapo" data-anime>Une approche globale de la prévention santé : on explore ensemble ce qui influence votre énergie au quotidien, levier par levier.</p>
-    </div>
-    <ol class="leviers-grille" data-effet="cairn-defait" data-grille="scene" data-visuel>
-      <li class="levier" id="levier-stress">
-        <div class="levier-galet"><img class="levier-galet-img" src="/assets/images/galets/galet-1.webp" alt="" width="300" height="92" decoding="async"></div>
-        <h3>Stress et système nerveux</h3>
-        <p>Comprendre l&#39;effet du stress sur l&#39;énergie, la récupération et le sommeil, puis réapprendre à revenir au calme.</p>
-      </li><li class="levier" id="levier-sommeil">
-        <div class="levier-galet"><img class="levier-galet-img" src="/assets/images/galets/galet-2.webp" alt="" width="250" height="84" decoding="async"></div>
-        <h3>Sommeil et récupération</h3>
-        <p>Comprendre comment vous récupérez et adopter des habitudes favorables à un sommeil de qualité.</p>
-      </li><li class="levier" id="levier-respiration">
-        <div class="levier-galet"><img class="levier-galet-img" src="/assets/images/galets/galet-3.webp" alt="" width="210" height="76" decoding="async"></div>
-        <h3>Respiration</h3>
-        <p>Utiliser le souffle pour réguler, récupérer et se reconnecter à son corps.</p>
-      </li><li class="levier" id="levier-mouvement">
-        <div class="levier-galet"><img class="levier-galet-img" src="/assets/images/galets/galet-4.webp" alt="" width="170" height="66" decoding="async"></div>
-        <h3>Mouvement</h3>
-        <p>Remettre l&#39;activité physique au cœur de la vitalité, progressivement et sans épuisement.</p>
-      </li><li class="levier" id="levier-alimentation">
-        <div class="levier-galet"><img class="levier-galet-img" src="/assets/images/galets/galet-5.webp" alt="" width="128" height="56" decoding="async"></div>
-        <h3>Alimentation et micronutrition</h3>
-        <p>Soutenir les besoins de l&#39;organisme par une alimentation adaptée et une approche individualisée.</p>
-      </li>
-    </ol>
-    <p class="leviers-lien"><a href="/accompagnements#approche" class="lien-fleche" data-libelle="Accompagnements">Découvrir l&#39;approche en détail</a></p>
-  </div>
-</section>
-<section class="section conteneur" id="outils">
-  <div class="outils-tete">
-    <span class="surtitre">Mes outils</span>
-    <h2 data-anime="lignes">Sophrologie, naturopathie, et un temps en groupe</h2>
-    <p class="chapo" data-anime>Séances individuelles au cabinet ou en visio, et une séance collective chaque mercredi au Havre.</p>
-  </div>
-  <div class="outils-grille">
-    <article class="outil">
-      <figure class="media outil-media forme-galet" data-grok data-effet="decoupe-galet" style="--cadrage:50% 50%">
+<section class="section bande-sable" id="cabinet">
+  <div class="conteneur cabinet carole">
+    <div class="carole-visuel">
+      <figure class="media carole-media" data-effet="decoupe-galet" style="--cadrage:52% 40%">
   <picture>
-    <img src="/assets/images/grok/outil-sophrologie-1168.webp" srcset="/assets/images/grok/outil-sophrologie-640.webp 640w, /assets/images/grok/outil-sophrologie-960.webp 960w, /assets/images/grok/outil-sophrologie-1168.webp 1168w" sizes="(max-width: 900px) 92vw, 30vw" alt="Une femme de dos, assise face à la mer sur une plage de galets" width="1168" height="1460" loading="lazy" decoding="async">
+    <img src="/assets/images/carole-douglas-1200.webp" srcset="/assets/images/carole-douglas-640.webp 640w, /assets/images/carole-douglas-960.webp 960w, /assets/images/carole-douglas-1200.webp 1200w" sizes="(max-width: 760px) 80vw, 34vw" alt="Carole Douglas, sophrologue et naturopathe, assise dans un canapé" width="1200" height="1500" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <figure class="media carole-cabinet" data-fx="vitesse" data-superpose style="--cadrage:50% 55%">
+  <picture>
+    <img src="/assets/images/cabinet-1600.webp" srcset="/assets/images/cabinet-1024.webp 1024w, /assets/images/cabinet-1168.webp 1168w, /assets/images/cabinet-1600.webp 1600w" sizes="(max-width: 760px) 44vw, 18vw" alt="Le cabinet de Carole Douglas au Havre : fresque dorée et plantes" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    </div>
+    <div>
+      <span class="surtitre">Votre accompagnante</span>
+      <h2 data-anime="lignes">Carole Douglas, au cabinet ou en visio</h2>
+      <p class="chapo" data-anime>Sophrologue, naturopathe et formatrice, Carole vous reçoit au cabinet du 107 avenue Foch, au Havre, ou en visio, où que vous soyez. Elle intervient aussi en entreprise avec TINOVA Formation et partage des séances guidées sur sa chaîne YouTube.</p>
+      <ul class="points" data-anime="cascade">
+        <li>Séance d&#39;1 h à 1 h 30, sur rendez-vous uniquement</li>
+        <li>Paiement par chèque ou en espèces, le jour de la séance</li>
+        <li>Certaines mutuelles peuvent prendre en charge la sophrologie : renseignez-vous</li>
+      </ul>
+      <p class="actions"><a href="/rendez-vous" class="bouton" data-libelle="Rendez-vous">Prendre rendez-vous</a><a href="/rendez-vous#contact" class="lien-fleche" data-libelle="Rendez-vous">Plan et accès</a></p>
+    </div>
+  </div>
+</section>
+<section class="section conteneur jeu" id="leviers">
+  <div class="jeu-tete">
+    <span class="surtitre">Mon approche · cinq leviers</span>
+    <h2 data-anime="lignes">Qu&#39;est-ce qui pèse sur votre énergie en ce moment ?</h2>
+    <p class="chapo" data-anime>Choisissez un, deux ou trois leviers : le cairn se rééquilibre et vous indique par où commencer.</p>
+  </div>
+  <ul class="jeu-leviers" data-jeu-leviers>
+    <li><button type="button" class="jeu-levier" aria-pressed="false" data-levier="stress"><img class="jeu-levier-galet" src="/assets/images/galets/galet-1.webp" alt="" width="300" height="92" decoding="async"><span class="jeu-levier-nom">Stress et système nerveux</span><span class="jeu-levier-texte">Comprendre l&#39;effet du stress sur l&#39;énergie, la récupération et le sommeil, puis réapprendre à revenir au calme.</span></button></li><li><button type="button" class="jeu-levier" aria-pressed="false" data-levier="sommeil"><img class="jeu-levier-galet" src="/assets/images/galets/galet-2.webp" alt="" width="250" height="84" decoding="async"><span class="jeu-levier-nom">Sommeil et récupération</span><span class="jeu-levier-texte">Comprendre comment vous récupérez et adopter des habitudes favorables à un sommeil de qualité.</span></button></li><li><button type="button" class="jeu-levier" aria-pressed="false" data-levier="respiration"><img class="jeu-levier-galet" src="/assets/images/galets/galet-3.webp" alt="" width="210" height="76" decoding="async"><span class="jeu-levier-nom">Respiration</span><span class="jeu-levier-texte">Utiliser le souffle pour réguler, récupérer et se reconnecter à son corps.</span></button></li><li><button type="button" class="jeu-levier" aria-pressed="false" data-levier="mouvement"><img class="jeu-levier-galet" src="/assets/images/galets/galet-4.webp" alt="" width="170" height="66" decoding="async"><span class="jeu-levier-nom">Mouvement</span><span class="jeu-levier-texte">Remettre l&#39;activité physique au cœur de la vitalité, progressivement et sans épuisement.</span></button></li><li><button type="button" class="jeu-levier" aria-pressed="false" data-levier="alimentation"><img class="jeu-levier-galet" src="/assets/images/galets/galet-5.webp" alt="" width="128" height="56" decoding="async"><span class="jeu-levier-nom">Alimentation et micronutrition</span><span class="jeu-levier-texte">Soutenir les besoins de l&#39;organisme par une alimentation adaptée et une approche individualisée.</span></button></li>
+  </ul>
+  <div class="jeu-scene">
+    <div class="jeu-cairn" aria-hidden="true" data-effet="cairn-jeu" data-grille="manipuler scene retour" data-visuel>
+      <div class="jeu-pierre" data-pierre="stress"><img class="jeu-pierre-galet" src="/assets/images/galets/galet-1.webp" alt="" width="300" height="92" decoding="async"><span class="jeu-etiquette">Stress</span></div><div class="jeu-pierre" data-pierre="sommeil"><img class="jeu-pierre-galet" src="/assets/images/galets/galet-2.webp" alt="" width="250" height="84" decoding="async"><span class="jeu-etiquette">Sommeil</span></div><div class="jeu-pierre" data-pierre="respiration"><img class="jeu-pierre-galet" src="/assets/images/galets/galet-3.webp" alt="" width="210" height="76" decoding="async"><span class="jeu-etiquette">Respiration</span></div><div class="jeu-pierre" data-pierre="mouvement"><img class="jeu-pierre-galet" src="/assets/images/galets/galet-4.webp" alt="" width="170" height="66" decoding="async"><span class="jeu-etiquette">Mouvement</span></div><div class="jeu-pierre" data-pierre="alimentation"><img class="jeu-pierre-galet" src="/assets/images/galets/galet-5.webp" alt="" width="128" height="56" decoding="async"><span class="jeu-etiquette">Alimentation</span></div>
+    </div>
+    <div class="jeu-resultat" aria-live="polite" data-jeu-resultat>
+      <div class="jeu-piste jeu-piste--attente" data-piste="attente">
+        <p class="jeu-piste-titre">Votre piste apparaîtra ici</p>
+        <p>Choisissez au moins un levier dans la liste.</p>
+      </div>
+      <div class="jeu-piste" data-piste="sophrologie">
+  <p class="surtitre" data-prix>Séance individuelle · 65 €</p>
+  <p class="jeu-piste-titre">Commencer par la sophrologie</p>
+  <p>Pour apprendre à ralentir, respirer et revenir au calme : respiration, relaxation, mouvement doux et visualisation, au cabinet ou en visio.</p>
+  <p class="actions"><a href="/rendez-vous?prestation=sophrologie" class="bouton" data-libelle="Rendez-vous">Prendre rendez-vous</a><a href="/accompagnements#sophrologie" class="lien-fleche" data-libelle="Accompagnements">En savoir plus</a></p>
+</div>
+      <div class="jeu-piste" data-piste="naturopathie">
+  <p class="surtitre" data-prix>Séance individuelle · 75 €</p>
+  <p class="jeu-piste-titre">Commencer par la naturopathie</p>
+  <p>Pour regarder ensemble l&#39;alimentation, le mouvement et le rythme de vie, et trouver les changements simples qui soutiennent votre énergie.</p>
+  <p class="actions"><a href="/rendez-vous?prestation=naturopathie" class="bouton" data-libelle="Rendez-vous">Prendre rendez-vous</a><a href="/accompagnements#naturopathie" class="lien-fleche" data-libelle="Accompagnements">En savoir plus</a></p>
+</div>
+      <div class="jeu-piste" data-piste="renaissance">
+  <p class="surtitre" data-prix>3 mois · 490 € · appel découverte offert</p>
+  <p class="jeu-piste-titre">Renaissance Énergie, sur trois mois</p>
+  <p>Plusieurs leviers à la fois : l’accompagnement qui réunit sophrologie et naturopathie, avec un suivi chaque semaine.</p>
+  <p class="actions"><a href="/rendez-vous?prestation=renaissance" class="bouton" data-libelle="Rendez-vous">Prendre rendez-vous</a><a href="/renaissance-energie" class="lien-fleche" data-libelle="Renaissance Énergie">En savoir plus</a></p>
+</div>
+      <p class="jeu-note">Une simple piste pour commencer : Carole affine avec vous au premier échange.</p>
+    </div>
+  </div>
+</section>
+<section class="section bande-sable" id="outils">
+  <div class="conteneur">
+    <div class="outils-tete">
+      <span class="surtitre">Mes outils</span>
+      <h2 data-anime="lignes">Sophrologie, naturopathie, et un temps en groupe</h2>
+      <p class="chapo" data-anime>Séances individuelles au cabinet ou en visio, et une séance collective chaque mercredi au Havre.</p>
+    </div>
+    <div class="outils-grille">
+      <article class="outil" data-outil="sophrologie">
+        <figure class="media outil-media" data-grok data-effet="decoupe-galet" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/mains-respiration-1168.webp" srcset="/assets/images/grok/mains-respiration-640.webp 640w, /assets/images/grok/mains-respiration-960.webp 960w, /assets/images/grok/mains-respiration-1168.webp 1168w" sizes="(max-width: 900px) 92vw, 30vw" alt="Mains posées sur le ventre, allongée sur un tapis, dans la lumière du matin" width="1168" height="1460" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-      <span class="surtitre" data-prix>Séance individuelle · 65 €</span>
-      <h3>Sophrologie</h3>
-      <p>Respiration, relaxation, mouvement doux et visualisation. Au cabinet ou en visio.</p>
-      <a href="/accompagnements#sophrologie" class="lien-fleche" data-libelle="Accompagnements">En savoir plus</a>
-    </article>
-    <article class="outil">
-      <figure class="media outil-media forme-galet" data-grok data-effet="decoupe-galet" style="--cadrage:50% 50%">
+        <span class="outil-piste">Votre piste</span>
+        <span class="surtitre" data-prix>Séance individuelle · 65 €</span>
+        <h3>Sophrologie</h3>
+        <p>Respiration, relaxation, mouvement doux et visualisation. Au cabinet ou en visio.</p>
+        <a href="/accompagnements#sophrologie" class="lien-fleche" data-libelle="Accompagnements">En savoir plus</a>
+      </article>
+      <article class="outil" data-outil="naturopathie">
+        <figure class="media outil-media" data-grok data-effet="decoupe-galet" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/grok/outil-naturopathie-1168.webp" srcset="/assets/images/grok/outil-naturopathie-640.webp 640w, /assets/images/grok/outil-naturopathie-960.webp 960w, /assets/images/grok/outil-naturopathie-1168.webp 1168w" sizes="(max-width: 900px) 92vw, 30vw" alt="Bol de soupe de saison, pain et tisane près d&#39;une fenêtre" width="1168" height="1460" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-      <span class="surtitre" data-prix>Séance individuelle · 75 €</span>
-      <h3>Naturopathie</h3>
-      <p>Alimentation, sommeil, mouvement, gestion du stress, respiration, rythme de vie. Au cabinet ou en visio.</p>
-      <a href="/accompagnements#naturopathie" class="lien-fleche" data-libelle="Accompagnements">En savoir plus</a>
-    </article>
-    <article class="outil">
-      <figure class="media outil-media forme-galet" data-grok data-effet="decoupe-galet" style="--cadrage:50% 50%">
+        <span class="outil-piste">Votre piste</span>
+        <span class="surtitre" data-prix>Séance individuelle · 75 €</span>
+        <h3>Naturopathie</h3>
+        <p>Alimentation, sommeil, mouvement, gestion du stress, respiration, rythme de vie. Au cabinet ou en visio.</p>
+        <a href="/accompagnements#naturopathie" class="lien-fleche" data-libelle="Accompagnements">En savoir plus</a>
+      </article>
+      <article class="outil" data-outil="collectif">
+        <figure class="media outil-media" data-grok data-effet="decoupe-galet" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/grok/outil-collective-1168.webp" srcset="/assets/images/grok/outil-collective-640.webp 640w, /assets/images/grok/outil-collective-960.webp 960w, /assets/images/grok/outil-collective-1168.webp 1168w" sizes="(max-width: 900px) 92vw, 30vw" alt="Studio clair avec des tapis disposés en cercle, le soir" width="1168" height="1460" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-      <span class="surtitre">Séance collective · mercredi 18 h – 19 h</span>
-      <h3>Sophrologie en groupe</h3>
-      <p>À Corps et Âmes · 42 rue des Galions, Le Havre.</p>
-      <a href="/accompagnements#collectif" class="lien-fleche" data-libelle="Accompagnements">En savoir plus</a>
-    </article>
+        <span class="surtitre">Séance collective · mercredi 18 h – 19 h</span>
+        <h3>Sophrologie en groupe</h3>
+        <p>À Corps et Âmes · 42 rue des Galions, Le Havre.</p>
+        <a href="/accompagnements#collectif" class="lien-fleche" data-libelle="Accompagnements">En savoir plus</a>
+      </article>
+    </div>
   </div>
 </section>
 <section class="renaissance-scene" id="renaissance" data-fx="plein-ecran" data-entete-cache data-fx-depart="inset(16% 22% 16% 22% round 46%)">
   <div data-collant>
-    <figure class="media " data-grok style="--cadrage:62% 55%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/renaissance-ouverture-mobile-640.webp 640w, /assets/images/grok/renaissance-ouverture-mobile-1080.webp 1080w" sizes="100vw">
-    <img src="/assets/images/grok/renaissance-ouverture-1280.webp" srcset="/assets/images/grok/renaissance-ouverture-640.webp 640w, /assets/images/grok/renaissance-ouverture-1280.webp 1280w, /assets/images/grok/renaissance-ouverture-1920.webp 1920w" sizes="100vw" alt="Une femme de dos marche au bord de l&#39;eau au lever du jour" width="1280" height="720" loading="lazy" decoding="async">
+    <div class="renaissance-cadre" data-fx-cible>
+      <figure class="media " data-grok style="--cadrage:48% 45%;--cadrage-mobile:50% 42%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/renaissance-aube-mobile-640.webp 640w, /assets/images/grok/renaissance-aube-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/renaissance-aube-1280.webp" srcset="/assets/images/grok/renaissance-aube-640.webp 640w, /assets/images/grok/renaissance-aube-1280.webp 1280w, /assets/images/grok/renaissance-aube-1920.webp 1920w" sizes="100vw" alt="Lever du soleil sur la Manche, vu depuis une plage de galets" width="1280" height="720" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-    <p class="renaissance-mots" aria-hidden="true"><span data-fx-ecarte="g">Renaissance</span><span data-fx-ecarte="d">Énergie</span></p>
-    <p class="renaissance-legende" data-fx-apres>Accompagnement premium · 3 mois · 490 €</p>
+      <div class="aube" aria-hidden="true" data-effet="lever-du-jour"><span class="aube-nuit"></span><span class="aube-lumiere"></span></div>
+    </div>
+    <p class="renaissance-mots" aria-hidden="true"><span>Renaissance</span><span class="mot-accent">Énergie</span></p>
+    <p class="renaissance-legende" data-fx-apres>Accompagnement premium · dédié aux femmes</p>
   </div>
 </section>
 <section class="section ardoise renaissance-detail" id="renaissance-detail">
@@ -244,62 +283,17 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <a href="/rendez-vous?prestation=renaissance" class="bouton bouton--contour" data-libelle="Rendez-vous">Réserver l&#39;appel découverte</a>
       </div>
     </div>
-    <ul class="inclus" data-anime="cascade" data-visuel>
-      <li><img class="" src="/assets/images/galets/galet-5.webp" alt="" width="128" height="56" decoding="async"><span>Appel découverte de 30 minutes offert, sans engagement</span></li>
-      <li><img class="" src="/assets/images/galets/galet-4.webp" alt="" width="170" height="66" decoding="async"><span>Un suivi chaque semaine, une fiche conseil à chaque séance</span></li>
-      <li><img class="" src="/assets/images/galets/galet-3.webp" alt="" width="210" height="76" decoding="async"><span>Accès au studio en ligne en bonus</span></li>
+    <ul class="inclus" data-anime="cascade">
+      <li><span class="repere" aria-hidden="true"></span><span>Appel découverte de 30 minutes offert, sans engagement</span></li>
+      <li><span class="repere" aria-hidden="true"></span><span>Un suivi chaque semaine, une fiche conseil à chaque séance</span></li>
+      <li><span class="repere" aria-hidden="true"></span><span>Accès au studio en ligne en bonus</span></li>
     </ul>
   </div>
 </section>
-<section class="section conteneur cabinet carole" id="cabinet">
-  <div class="carole-visuel">
-    <figure class="media forme-galet carole-media" data-effet="decoupe-galet" style="--cadrage:52% 40%">
-  <picture>
-    <img src="/assets/images/carole-douglas-1200.webp" srcset="/assets/images/carole-douglas-640.webp 640w, /assets/images/carole-douglas-960.webp 960w, /assets/images/carole-douglas-1200.webp 1200w" sizes="(max-width: 760px) 80vw, 34vw" alt="Carole Douglas, sophrologue et naturopathe, assise dans un canapé" width="1200" height="1500" loading="lazy" decoding="async">
-  </picture>
-</figure>
-    <figure class="media forme-galet-large carole-cabinet" data-fx="vitesse" data-superpose style="--cadrage:50% 55%">
-  <picture>
-    <img src="/assets/images/cabinet-1600.webp" srcset="/assets/images/cabinet-1024.webp 1024w, /assets/images/cabinet-1168.webp 1168w, /assets/images/cabinet-1600.webp 1600w" sizes="(max-width: 760px) 44vw, 18vw" alt="Le cabinet de Carole Douglas au Havre : fresque dorée et plantes" width="1600" height="2000" loading="lazy" decoding="async">
-  </picture>
-</figure>
-  </div>
-  <div>
-    <span class="surtitre">Votre accompagnante</span>
-    <h2 data-anime="lignes">Carole Douglas, au cabinet ou en visio</h2>
-    <p class="chapo" data-anime>Sophrologue, naturopathe et formatrice, Carole vous reçoit au cabinet du 107 avenue Foch, au Havre, ou en visio, où que vous soyez. Elle intervient aussi en entreprise avec TINOVA Formation et partage des séances guidées sur sa chaîne YouTube.</p>
-    <ul class="points" data-anime="cascade">
-      <li>Séance d&#39;1 h à 1 h 30, sur rendez-vous uniquement</li>
-      <li>Paiement par chèque ou en espèces, le jour de la séance</li>
-      <li>Certaines mutuelles peuvent prendre en charge la sophrologie : renseignez-vous</li>
-    </ul>
-    <p class="actions"><a href="/rendez-vous" class="bouton" data-libelle="Rendez-vous">Prendre rendez-vous</a><a href="/rendez-vous#contact" class="lien-fleche" data-libelle="Rendez-vous">Plan et accès</a></p>
-  </div>
-</section>
-<section class="section bande-sable" id="entreprises">
-  <div class="conteneur entreprises-bande">
-    <div>
-      <span class="surtitre">TINOVA Formation</span>
-      <h2 data-anime="lignes">Pour les entreprises : prévenir l&#39;épuisement</h2>
-      <p class="chapo" data-anime>Formations, ateliers QVCT et conférences pour vos équipes, au Havre et alentours. Sur devis.</p>
-      <ul class="etiquettes" data-anime="cascade">
-        <li>Gestion du stress</li><li>Sommeil et récupération</li><li>Prévention des risques liés à la sédentarité</li><li>Parcours mieux-être au travail</li>
-      </ul>
-      <p class="actions">
-        <a href="/entreprises" class="bouton" data-libelle="Entreprises">Voir les formations et ateliers</a>
-        <a href="/entreprises#devis" class="lien-fleche" data-libelle="Entreprises">Demander un devis</a>
-      </p>
-    </div>
-    <figure class="media entreprises-media" data-grok data-fx="vitesse" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/grok/entreprises-atelier-1600.webp" srcset="/assets/images/grok/entreprises-atelier-1024.webp 1024w, /assets/images/grok/entreprises-atelier-1168.webp 1168w, /assets/images/grok/entreprises-atelier-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 42vw" alt="Table de réunion avec carnets et verres d&#39;eau dans la lumière du matin" width="1600" height="1067" loading="lazy" decoding="async">
-  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
-</figure>
-  </div>
-</section>
-<section class="section ardoise appel-final" id="appel">
-  <div class="conteneur appel">
-    <div>
+<section class="section bande-sable appel-final" id="appel">
+  <div class="conteneur appel appel--double">
+    <div class="appel-principal">
+      <div class="appel-cairn" aria-hidden="true" data-effet="equilibre" data-visuel><img class="" src="/assets/images/galets/galet-1.webp" alt="" width="300" height="92" decoding="async"><img class="" src="/assets/images/galets/galet-3.webp" alt="" width="210" height="76" decoding="async"><img class="" src="/assets/images/galets/galet-5.webp" alt="" width="128" height="56" decoding="async"></div>
       <h2 data-anime="lignes">Un premier pas, à votre rythme</h2>
       <p class="chapo" data-anime>Une question avant de vous lancer ? Appelez Carole ou demandez un rendez-vous : elle vous rappelle pour fixer le moment.</p>
       <p class="actions">
@@ -307,7 +301,18 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <a class="bouton bouton--contour" href="tel:+33628209664">Appeler le 06 28 20 96 64</a>
       </p>
     </div>
-    <div class="appel-cairn" aria-hidden="true" data-effet="equilibre" data-visuel><img class="" src="/assets/images/galets/galet-1.webp" alt="" width="300" height="92" decoding="async"><img class="" src="/assets/images/galets/galet-3.webp" alt="" width="210" height="76" decoding="async"><img class="" src="/assets/images/galets/galet-5.webp" alt="" width="128" height="56" decoding="async"></div>
+    <aside class="appel-entreprises" id="entreprises" aria-labelledby="titre-entreprises">
+      <span class="surtitre">TINOVA Formation</span>
+      <h3 id="titre-entreprises">Pour les entreprises : prévenir l&#39;épuisement</h3>
+      <p>Formations, ateliers QVCT et conférences pour vos équipes, au Havre et alentours. Sur devis.</p>
+      <ul class="etiquettes">
+        <li>Gestion du stress</li><li>Sommeil et récupération</li><li>Prévention des risques liés à la sédentarité</li><li>Parcours mieux-être au travail</li>
+      </ul>
+      <p class="actions">
+        <a href="/entreprises" class="lien-fleche" data-libelle="Entreprises">Voir les formations et ateliers</a>
+        <a href="/entreprises#devis" class="lien-fleche" data-libelle="Entreprises">Demander un devis</a>
+      </p>
+    </aside>
   </div>
 </section>
 </main>

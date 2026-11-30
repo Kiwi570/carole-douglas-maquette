@@ -34,7 +34,7 @@ export default (c) => html`
     <p class="chapo" data-anime>${c.t('accompagnements.approche.texte')}</p>
   </div>
   <ol class="approche-liste" data-anime="cascade" data-visuel data-grille="fil">
-    ${c.donnees.leviers.map((l) => html`<li id="approche-${l.id}">${galet(l.galet, 'approche-galet')}<h3>${l.titre}</h3><p>${l.texte}</p></li>`)}
+    ${c.donnees.leviers.map((l, i) => html`<li id="approche-${l.id}"><span class="approche-num" aria-hidden="true">0${i + 1}</span><h3>${l.titre}</h3><p>${l.texte}</p></li>`)}
   </ol>
 </section>
 
@@ -52,7 +52,7 @@ export default (c) => html`
       </dl>
       <p class="actions" style="margin-top:24px">${c.lien('rendez-vous', { params: 'prestation=sophrologie', classe: 'bouton', texte: c.t('accompagnements.action') })}</p>
     </div>
-    ${c.media({ nom: 'grok/sophrologie-souffle', alt: c.s('accompagnements.sophro.alt'), cadrage: '50% 55%', classe: 'forme-galet-large', sizes: '(max-width: 760px) 100vw, 46vw', attrs: 'data-effet="decoupe-galet"' })}
+    ${c.media({ nom: 'grok/sophrologie-souffle', alt: c.s('accompagnements.sophro.alt'), cadrage: '50% 55%', classe: 'fiche-media', sizes: '(max-width: 760px) 100vw, 50vw', attrs: 'data-effet="decoupe-galet"' })}
   </div>
 </section>
 
@@ -70,13 +70,13 @@ export default (c) => html`
       </dl>
       <p class="actions" style="margin-top:24px">${c.lien('rendez-vous', { params: 'prestation=naturopathie', classe: 'bouton', texte: c.t('accompagnements.action') })}</p>
     </div>
-    ${c.media({ nom: 'grok/naturopathie-table', alt: c.s('accompagnements.naturo.alt'), cadrage: '50% 50%', classe: 'forme-galet', sizes: '(max-width: 760px) 100vw, 46vw', attrs: 'data-fx="zoom"' })}
+    ${c.media({ nom: 'grok/naturopathie-table', alt: c.s('accompagnements.naturo.alt'), cadrage: '50% 50%', classe: 'fiche-media', sizes: '(max-width: 760px) 100vw, 50vw', attrs: 'data-fx="zoom"' })}
   </div>
 </section>
 
 <section class="section ardoise" id="collectif">
   <div class="conteneur deux-colonnes">
-    ${c.media({ nom: 'grok/outil-collective', alt: c.s('accompagnements.collectif.alt'), cadrage: '50% 55%', classe: 'collectif-media forme-galet', sizes: '(max-width: 760px) 100vw, 40vw', attrs: 'data-effet="decoupe-galet"' })}
+    ${c.media({ nom: 'grok/collectif-cercle', alt: c.s('accompagnements.collectif.altCercle'), cadrage: '50% 55%', classe: 'collectif-media', sizes: '(max-width: 760px) 100vw, 44vw', attrs: 'data-effet="decoupe-galet"' })}
     <div>
       <span class="surtitre">${c.t('accompagnements.collectif.surtitre')}</span>
       <h2 data-anime="lignes">${c.t('accompagnements.collectif.titre')}</h2>
@@ -89,18 +89,20 @@ export default (c) => html`
 </section>
 
 <section class="section conteneur tarifs" id="tarifs">
+  <div class="tarifs-tete">
+    <h2 data-anime="lignes">${c.t('accompagnements.tarifs.titre')}</h2>
+    <p class="chapo">${c.t('accompagnements.tarifs.texte')}</p>
+  </div>
   <div class="tarifs-grille">
-    <div>
-      <h2 data-anime="lignes">${c.t('accompagnements.tarifs.titre')}</h2>
-      <p class="chapo">${c.t('accompagnements.tarifs.texte')}</p>
-      <table class="tarifs-table" data-anime>
-        <tbody>
-          <tr><th scope="row">${c.t('accompagnements.sophro.titre')}<small>Séance individuelle, 1 h à 1 h 30</small></th><td data-prix>65 €</td></tr>
-          <tr><th scope="row">${c.t('accompagnements.naturo.titre')}<small>Séance individuelle</small></th><td data-prix>75 €</td></tr>
-          <tr><th scope="row">${c.t('pages.renaissance-energie.nav')}<small>Accompagnement premium de 3 mois</small></th><td data-prix>490 €</td></tr>
-          <tr><th scope="row">${c.t('accompagnements.tarifs.entreprise')}<small>Formations, ateliers, séances</small></th><td data-prix>${c.t('accompagnements.tarifs.devis')}</td></tr>
-        </tbody>
-      </table>
+    <table class="tarifs-table" data-anime>
+      <tbody>
+        <tr><th scope="row">${c.t('accompagnements.sophro.titre')}<small>Séance individuelle, 1 h à 1 h 30</small></th><td data-prix>65 €</td></tr>
+        <tr><th scope="row">${c.t('accompagnements.naturo.titre')}<small>Séance individuelle</small></th><td data-prix>75 €</td></tr>
+        <tr><th scope="row">${c.t('pages.renaissance-energie.nav')}<small>Accompagnement premium de 3 mois</small></th><td data-prix>490 €</td></tr>
+        <tr><th scope="row">${c.t('accompagnements.tarifs.entreprise')}<small>Formations, ateliers, séances</small></th><td data-prix>${c.t('accompagnements.tarifs.devis')}</td></tr>
+      </tbody>
+    </table>
+    <div class="tarifs-conditions">
       <ul class="points">
         <li>${c.t('accompagnements.tarifs.paiement')}</li>
         <li>${c.t('accompagnements.tarifs.mutuelle')}</li>
@@ -108,7 +110,6 @@ export default (c) => html`
       </ul>
       <p class="note-sante">${c.t('commun.sante')}</p>
     </div>
-    <div class="appel-cairn tarifs-cairn" aria-hidden="true" data-effet="equilibre" data-visuel>${[1, 3, 5].map((n) => galet(n))}</div>
   </div>
 </section>
 

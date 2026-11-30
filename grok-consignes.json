@@ -2,7 +2,7 @@
   "client": "Carole Douglas",
   "activite": "bien-être",
   "direction": "Le cairn de galets",
-  "date": "2026-11-26T13:23:43.441Z",
+  "date": "2026-11-30T13:09:21.027Z",
   "images": [
     {
       "nom": "accueil-ouverture",
@@ -189,19 +189,6 @@
       "consigne": "A long pale wooden meeting table in soft morning light, a few closed plain notebooks with blank covers, glasses of water and a carafe, a small potted plant, chairs pushed in, large window in the background, calm and tidy, nobody at the table. Landscape composition, aspect ratio 3:2. Soft natural documentary photography, calm, mineral and gently hopeful mood, palette of pebble grey, chalk white, soft slate blue, deep sea teal and a touch of pale warm sand, soft diffuse early morning light from a low pale sun, tactile washed linen, pale oak, matte ceramic and smooth grey stone, set in a bright seaside town on the northern coast of France on a mild, clear early morning with light sea mist, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
     },
     {
-      "nom": "rendez-vous",
-      "fichier": "rendez-vous.jpg",
-      "page": "Rendez-vous",
-      "emplacement": "colonne à côté du formulaire de rendez-vous",
-      "role": "portrait",
-      "format": "4:5",
-      "grok": "784×1168",
-      "priorite": "Conseillée",
-      "gabarit": "scene-metier",
-      "pieges": [],
-      "consigne": "A calm small waiting corner: a pale linen armchair, a round side table with a ceramic vase of dry grasses and a glass of water, a soft wool rug on a light oak floor, a window with a sheer curtain, soft morning light, minimal and welcoming, nobody in the room. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, calm, mineral and gently hopeful mood, palette of pebble grey, chalk white, soft slate blue, deep sea teal and a touch of pale warm sand, soft diffuse early morning light from a low pale sun, tactile washed linen, pale oak, matte ceramic and smooth grey stone, set in a bright seaside town on the northern coast of France on a mild, clear early morning with light sea mist, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
-    },
-    {
       "nom": "page-404",
       "fichier": "page-404.jpg",
       "page": "404",
@@ -226,6 +213,99 @@
       "gabarit": "404",
       "pieges": [],
       "consigne": "A single smooth grey flint pebble resting alone on wet sand at low tide, a thin film of water reflecting the pale dawn sky around it, the sea far away and soft, very minimal, huge calm empty space. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, calm, mineral and gently hopeful mood, palette of pebble grey, chalk white, soft slate blue, deep sea teal and a touch of pale warm sand, soft diffuse early morning light from a low pale sun, tactile washed linen, pale oak, matte ceramic and smooth grey stone, set in a bright seaside town on the northern coast of France on a mild, clear early morning with light sea mist, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/mains-respiration",
+      "fichier": "mains-respiration.jpg",
+      "page": "Accueil",
+      "emplacement": "carte Sophrologie",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "mains en trop",
+        "visages"
+      ],
+      "consigne": "Seen from slightly above, a woman lying on her back on a pale linen mat in soft morning light, only her torso visible from the shoulders to the hips, both hands resting gently on her lower belly as she breathes, an oatmeal wool sweater, relaxed fingers, a folded blanket beside her, calm and intimate, her head out of the frame. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, calm, mineral and gently hopeful mood, palette of pebble grey, chalk white, soft slate blue, deep sea teal and a touch of pale warm sand, soft diffuse early morning light from a low pale sun, tactile washed linen, pale oak, matte ceramic and smooth grey stone, set in a bright seaside town on the northern coast of France on a mild, clear early morning with light sea mist, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/collectif-cercle",
+      "fichier": "collectif-cercle.jpg",
+      "page": "Accompagnements",
+      "emplacement": "section Sophrologie en groupe",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "visages"
+      ],
+      "consigne": "A small group of five women seen strictly from behind, sitting cross-legged on round cushions in a loose circle in a bright wooden-floored studio in the early evening, shoulders relaxed, eyes closed, warm soft lamps and the last blue light of dusk through tall windows, faces never visible, each person clearly separated, calm and gentle. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, calm, mineral and gently hopeful mood, palette of pebble grey, chalk white, soft slate blue, deep sea teal and a touch of pale warm sand, soft diffuse early morning light from a low pale sun, tactile washed linen, pale oak, matte ceramic and smooth grey stone, set in a bright seaside town on the northern coast of France on a mild, clear early morning with light sea mist, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/renaissance-aube",
+      "fichier": "renaissance-aube.jpg",
+      "page": "Accueil",
+      "emplacement": "Renaissance Énergie, image qui s’ouvre en plein écran au lever du jour (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "paysage qui dérive"
+      ],
+      "consigne": "A wide calm sea at the very first minutes of sunrise seen from a pebble beach, the sun just above the horizon slightly left of center, a long path of warm golden light on the water, smooth grey and white flint pebbles in the foreground, pale blue sky turning apricot near the horizon, light sea mist, nobody, no boat, vast and hopeful. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, calm empty space in the middle of the frame for a title. Soft natural documentary photography, calm, mineral and gently hopeful mood, palette of pebble grey, chalk white, soft slate blue, deep sea teal and a touch of pale warm sand, soft diffuse early morning light from a low pale sun, tactile washed linen, pale oak, matte ceramic and smooth grey stone, set in a bright seaside town on the northern coast of France on a mild, clear early morning with light sea mist, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. A bright seaside town on the northern coast of France landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/renaissance-aube",
+      "fichier": "renaissance-aube-mobile.jpg",
+      "page": "Accueil",
+      "emplacement": "Renaissance Énergie, image qui s’ouvre en plein écran au lever du jour (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "paysage qui dérive"
+      ],
+      "consigne": "A wide calm sea at the very first minutes of sunrise seen from a pebble beach, the sun just above the horizon slightly left of center, a long path of warm golden light on the water, smooth grey and white flint pebbles in the foreground, pale blue sky turning apricot near the horizon, light sea mist, nobody, no boat, vast and hopeful. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, calm, mineral and gently hopeful mood, palette of pebble grey, chalk white, soft slate blue, deep sea teal and a touch of pale warm sand, soft diffuse early morning light from a low pale sun, tactile washed linen, pale oak, matte ceramic and smooth grey stone, set in a bright seaside town on the northern coast of France on a mild, clear early morning with light sea mist, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. A bright seaside town on the northern coast of France landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/mains-tasse",
+      "fichier": "mains-tasse.jpg",
+      "page": "Renaissance Énergie",
+      "emplacement": "section Pour qui",
+      "role": "portrait",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "mains en trop",
+        "visages"
+      ],
+      "consigne": "Close-up of two hands of one woman holding a warm matte ceramic mug, the sleeves of a soft oatmeal wool sweater, steam rising gently, a window behind with the grey sea blurred in soft morning light, only the hands and forearms visible, no face, intimate and quiet. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, calm, mineral and gently hopeful mood, palette of pebble grey, chalk white, soft slate blue, deep sea teal and a touch of pale warm sand, soft diffuse early morning light from a low pale sun, tactile washed linen, pale oak, matte ceramic and smooth grey stone, set in a bright seaside town on the northern coast of France on a mild, clear early morning with light sea mist, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/entreprises-pause",
+      "fichier": "entreprises-pause.jpg",
+      "page": "Entreprises",
+      "emplacement": "section Ateliers QVCT",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "écrans",
+        "visages"
+      ],
+      "consigne": "In a bright modern office with large windows, three colleagues seen strictly from behind stand near their desks doing a gentle stretching break, arms raised slowly overhead, each person clearly separated, plain unbranded laptops closed on the desks, plants, soft morning light, calm and friendly, faces never visible. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Soft natural documentary photography, calm, mineral and gently hopeful mood, palette of pebble grey, chalk white, soft slate blue, deep sea teal and a touch of pale warm sand, soft diffuse early morning light from a low pale sun, tactile washed linen, pale oak, matte ceramic and smooth grey stone, set in a bright seaside town on the northern coast of France on a mild, clear early morning with light sea mist, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
     }
   ]
 }

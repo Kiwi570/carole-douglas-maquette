@@ -149,31 +149,6 @@ html.js:not(.secours):is([data-arrivee="intro"], [data-arrivee="voile"]) :is(.he
 @media (max-width: 760px) { .reconnaitre { grid-template-columns: minmax(0, 1fr); } .reconnaitre-media { aspect-ratio: 16 / 11; max-height: 44svh; } }
 .reconnaitre-conclusion { font-size: 1.1rem; max-width: 34em; border-left: 3px solid var(--accent); padding-left: 1em; }
 
-/* ---------- Cinq leviers : le cairn se défait ---------- */
-.leviers-tete { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(20px, 5vw, 80px); align-items: end; margin-bottom: clamp(40px, 6vw, 80px); }
-.leviers-tete p { margin: 0; }
-.leviers-grille { position: relative; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(14px, 2vw, 28px); align-items: start; }
-.levier { display: grid; align-content: start; gap: 10px; }
-.levier-galet { height: clamp(96px, 9vw, 128px); display: flex; align-items: flex-end; justify-content: center; }
-.levier-galet img { width: auto; height: auto; max-width: 100%; will-change: auto; }
-.levier:nth-child(1) .levier-galet img { width: 96%; }
-.levier:nth-child(2) .levier-galet img { width: 84%; }
-.levier:nth-child(3) .levier-galet img { width: 74%; }
-.levier:nth-child(4) .levier-galet img { width: 64%; }
-.levier:nth-child(5) .levier-galet img { width: 52%; }
-.levier h3 { margin: 10px 0 0; font-size: clamp(1.15rem, .95rem + .55vw, 1.45rem); border-top: 1px solid var(--ligne); padding-top: 14px; }
-.levier p { margin: 0; font-size: .98rem; color: var(--texte-doux); }
-.leviers-lien { margin: clamp(32px, 4vw, 56px) 0 0; }
-@media (max-width: 1100px) and (min-width: 761px) { .leviers-grille { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 40px; } }
-@media (max-width: 760px) {
-  .leviers-tete { grid-template-columns: minmax(0, 1fr); }
-  .leviers-grille { grid-template-columns: minmax(0, 1fr); gap: 22px; }
-  .levier { grid-template-columns: 34% minmax(0, 1fr); column-gap: 18px; align-items: center; }
-  .levier-galet { grid-row: span 2; height: auto; }
-  .levier h3 { margin: 0; border: 0; padding: 0; align-self: end; }
-  .levier p { align-self: start; }
-}
-
 /* ---------- Mes outils ---------- */
 .outils-tete { max-width: 760px; margin-bottom: clamp(36px, 5vw, 64px); }
 .outils-grille { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(20px, 3vw, 44px); }
@@ -252,10 +227,9 @@ html.js:not(.secours):is([data-arrivee="intro"], [data-arrivee="voile"]) :is(.he
 /* ---------- Entre deux séances ---------- */
 .entre-grille { align-items: start; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(18px, 2.4vw, 32px); margin-top: clamp(32px, 4vw, 56px); }
 .carte-douce { position: relative; display: grid; align-content: start; gap: 8px; padding: clamp(22px, 2.6vw, 34px); border-radius: var(--rayon); background: #F5F4F1; box-shadow: 0 1px 0 rgba(31, 43, 51, .06); overflow: hidden; }
-.carte-douce h3 { margin: 0; padding-right: 64px; }
+.carte-douce h3 { margin: 0; }
 .carte-douce p { margin: 0; color: var(--texte-doux); }
 .carte-douce .prix { font-family: var(--police-titres); font-size: 1.7rem; color: var(--texte); }
-.carte-douce-galet { position: absolute; right: -14px; top: 16px; width: 92px; height: auto; rotate: -14deg; }
 .lettre .champ { margin-bottom: 10px; }
 .lettre .champ input { background: #fff; }
 .lettre .bouton { justify-self: start; }
@@ -338,16 +312,10 @@ html.js:not(.secours):is([data-arrivee="intro"], [data-arrivee="voile"]) .bandea
 .approche-liste { list-style: none; margin: 0; padding: 0; display: grid; }
 .approche-liste li { display: grid; grid-template-columns: 120px minmax(0, 1fr); column-gap: 24px; align-items: center; padding: 22px 0; border-top: 1px solid var(--ligne); }
 .approche-liste li:last-child { border-bottom: 1px solid var(--ligne); }
-.approche-galet { grid-row: span 2; width: 100%; height: auto; justify-self: center; }
-.approche-liste li:nth-child(2) .approche-galet { width: 88%; } .approche-liste li:nth-child(3) .approche-galet { width: 78%; }
-.approche-liste li:nth-child(4) .approche-galet { width: 68%; } .approche-liste li:nth-child(5) .approche-galet { width: 56%; }
 .approche-liste h3 { margin: 0; align-self: end; }
 .approche-liste p { margin: 4px 0 0; color: var(--texte-doux); align-self: start; }
 @media (max-width: 760px) { .approche { grid-template-columns: minmax(0, 1fr); } .approche-tete { position: static; } .approche-liste li { grid-template-columns: 84px minmax(0, 1fr); column-gap: 16px; } }
 .collectif-media { aspect-ratio: 4 / 5; max-height: 72svh; }
-.tarifs-grille { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, .5fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
-.tarifs-cairn { width: clamp(140px, 18vw, 240px); }
-@media (max-width: 760px) { .tarifs-grille { grid-template-columns: minmax(0, 1fr); } .tarifs-cairn { order: -1; width: 120px; justify-self: start; } }
 
 /* ---------- Renaissance : plein cadre ---------- */
 .plein-cadre { position: relative; justify-content: flex-end; background-color: var(--ardoise); color: var(--clair); overflow: hidden; }
@@ -380,18 +348,13 @@ html.js:not(.secours):is([data-arrivee="intro"], [data-arrivee="voile"]) .bandea
 .piliers-trait { position: absolute; left: 0; right: 0; top: clamp(10px, 2vw, 24px); width: 100%; height: 110px; }
 .piliers-liste { position: relative; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(14px, 2vw, 28px); }
 .piliers-liste li { display: grid; justify-items: center; text-align: center; gap: 14px; }
-.pilier-galet { height: auto; width: 72%; }
-.piliers-liste li:nth-child(2n) .pilier-galet { margin-top: 30px; }
 .piliers-liste h3 { margin: 0; font-size: clamp(1.1rem, .95rem + .45vw, 1.4rem); }
 @media (max-width: 900px) {
   .piliers-trait { display: none; }
   .piliers-liste { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .piliers-liste li { grid-template-columns: 96px minmax(0, 1fr); justify-items: start; text-align: left; align-items: center; padding: 14px 0; border-top: 1px solid var(--ligne); }
-  .piliers-liste li:nth-child(2n) .pilier-galet { margin-top: 0; }
-  .pilier-galet { width: 100%; }
 }
-.inclus--cartes li { grid-template-columns: 64px minmax(0, 1fr); align-items: start; }
-.inclus--cartes img { width: 64px; margin-top: 6px; }
+.inclus--cartes li { grid-template-columns: 22px minmax(0, 1fr); align-items: start; }
 .inclus--cartes h3 { margin: 0 0 2px; font-size: 1.25rem; }
 .inclus--cartes p { margin: 0; color: var(--texte-doux); }
 
@@ -420,7 +383,6 @@ html.js:not(.secours):is([data-arrivee="intro"], [data-arrivee="voile"]) .bandea
 .deux-cartes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(18px, 2.4vw, 32px); }
 .carte-grande { padding: clamp(26px, 3.4vw, 48px); }
 .carte-grande h2 { font-size: clamp(1.8rem, 1.3rem + 1.6vw, 2.8rem); margin: 0; padding-right: 0; }
-.carte-cairn { width: 120px; justify-self: start; margin: 10px 0; }
 .devis-grille { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(32px, 6vw, 96px); align-items: start; }
 .devis-cairn { width: 150px; margin-top: 24px; justify-self: start; }
 .formulaire-clair { padding: clamp(22px, 3vw, 40px); border-radius: var(--rayon); background: var(--fond); color: var(--texte); }
@@ -507,7 +469,6 @@ html.js .rdv-etape + .rdv-etape { margin-top: 0; }
 .surtitre + h1, .surtitre + h2 { padding-top: .1em; }
 .hero .surtitre { margin-bottom: 1.3em; }
 .plein-cadre .surtitre { margin-bottom: 1.2em; }
-.levier { gap: 14px; }
 a[href^="tel:"]:not(.bouton) { display: inline-flex; align-items: center; min-height: 44px; }
 .ardoise .formulaire-clair a:not(.bouton) { color: var(--texte); }
 .mention-ia { font-size: 13px; }
@@ -519,3 +480,145 @@ html:not(.js) .ecran { min-height: calc(100svh - 120px); }
 [data-barre-fixe] .bouton { padding-inline: .8em; white-space: nowrap; }
 @media (max-width: 560px) { .chiffres-geants-grille { grid-template-columns: minmax(0, 1fr); gap: 10px; } .chiffre-geant { line-height: 1.12; } }
 @media (max-height: 640px) and (min-width: 761px) { .hero .chapo, .hero-actions .bouton--contour { display: none; } .hero h1 { font-size: clamp(2.3rem, 9.5vh, 3.8rem); } .hero .surtitre { margin-bottom: .8em; } }
+
+/* ===================== v2 (lot 1 du rapport d'audit) ===================== */
+
+/* Une seule photo en forme de galet par page : les autres sont rectangulaires, coins doux. */
+.reconnaitre-media, .carole-media, .carole-cabinet, .outil-media, .outil:nth-child(2) .outil-media { border-radius: var(--rayon); }
+.carole-cabinet { border-color: var(--fond-2); }
+.repere { display: block; width: 14px; height: 10px; border-radius: 50%; background: var(--accent-clair); justify-self: center; }
+.inclus li { grid-template-columns: 28px minmax(0, 1fr); }
+
+/* Premier écran du téléphone : la mer et le cairn en bandeau au-dessus du titre. */
+@media (max-width: 760px) {
+  .hero { gap: 4px; padding-top: calc(var(--entete-h) + 10px); }
+  .hero-visuel { order: -1; height: min(30svh, 260px); margin: 0 0 12px; }
+  .hero-media { inset: 0 0 0 18%; border-radius: 50% 50% 46% 54% / 56% 52% 48% 44%; }
+  .hero .surtitre { margin-bottom: .5em; }
+  .hero h1 { font-size: clamp(2.3rem, 11vw, 3.3rem); }
+  .cairn { width: clamp(104px, 30vw, 136px); bottom: 0; }
+}
+@media (max-width: 760px) and (max-height: 700px) { .hero-visuel { height: 24svh; } .hero h1 { font-size: clamp(2.1rem, 10vw, 2.8rem); } }
+
+/* Le jeu des leviers. */
+.jeu { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); grid-template-areas: 'tete scene' 'leviers scene'; gap: clamp(20px, 3vw, 40px) clamp(32px, 6vw, 96px); align-items: start; }
+.jeu-tete { grid-area: tete; }
+.jeu-tete h2 { max-width: 15ch; }
+.jeu-leviers { grid-area: leviers; list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.jeu-levier { width: 100%; display: grid; grid-template-columns: 84px minmax(0, 1fr); grid-template-rows: auto auto; column-gap: 18px; align-items: center; text-align: left; padding: 14px 18px; border: 0; border-radius: 18px; background: #F5F4F1; color: var(--texte); box-shadow: inset 0 0 0 1px var(--ligne); cursor: pointer; transition: box-shadow .25s var(--courbe), background-color .25s var(--courbe); }
+.jeu-levier:hover { box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--accent) 45%, var(--fond)); }
+.jeu-levier[aria-pressed="true"] { background: #fff; box-shadow: inset 0 0 0 2px var(--accent); }
+.jeu-levier-galet { grid-row: span 2; width: 100%; height: auto; transition: transform .4s var(--courbe); }
+.jeu-levier[aria-pressed="true"] .jeu-levier-galet { transform: translateY(-3px) rotate(-4deg); }
+.jeu-levier-nom { font-family: var(--police-titres); font-size: clamp(1.15rem, 1rem + .4vw, 1.4rem); line-height: 1.15; align-self: end; }
+.jeu-levier-nom::after { content: ''; display: inline-block; width: 10px; height: 10px; margin-left: 10px; border-radius: 50%; box-shadow: inset 0 0 0 2px var(--texte-doux); vertical-align: middle; }
+.jeu-levier[aria-pressed="true"] .jeu-levier-nom::after { background: var(--accent); box-shadow: none; }
+.jeu-levier-texte { font-size: .98rem; color: var(--texte-doux); align-self: start; margin-top: 2px; }
+.jeu-scene { grid-area: scene; position: sticky; top: calc(var(--entete-h) + 24px); display: grid; justify-items: center; gap: 22px; padding: clamp(24px, 3vw, 40px); border-radius: 28px; background: var(--fond-2); }
+.jeu-cairn { position: relative; display: flex; flex-direction: column-reverse; align-items: center; width: clamp(190px, 22vw, 300px); padding-bottom: 14px; }
+.jeu-cairn::after { content: ''; position: absolute; left: 4%; right: 4%; bottom: 2px; height: 22px; border-radius: 50%; background: radial-gradient(closest-side, rgba(31, 43, 51, .28), rgba(31, 43, 51, 0)); z-index: -1; }
+.jeu-pierre { position: relative; display: flex; justify-content: center; margin-top: -5%; transform-origin: 50% 100%; }
+.jeu-pierre:nth-child(1) { width: 100%; margin-top: 0; }
+.jeu-pierre:nth-child(2) { width: 83%; } .jeu-pierre:nth-child(3) { width: 70%; } .jeu-pierre:nth-child(4) { width: 57%; } .jeu-pierre:nth-child(5) { width: 43%; }
+.jeu-pierre-galet { width: 100%; height: auto; }
+.jeu-etiquette { position: absolute; top: 50%; translate: 0 -50%; white-space: nowrap; padding: .3em .8em; border-radius: 999px; background: var(--accent); color: #fff; font-size: .9rem; font-weight: 600; opacity: 0; scale: .6; transition: opacity .3s var(--courbe), scale .4s var(--courbe); pointer-events: none; }
+.jeu-pierre:nth-child(odd) .jeu-etiquette { left: calc(100% + 10px); }
+.jeu-pierre:nth-child(even) .jeu-etiquette { right: calc(100% + 10px); }
+.jeu-pierre.choisie .jeu-etiquette { opacity: 1; scale: 1; }
+.jeu-resultat { width: 100%; display: grid; }
+.jeu-piste { grid-area: 1 / 1; }
+html.js .jeu-piste { visibility: hidden; opacity: 0; transition: opacity .35s var(--courbe), visibility 0s .35s; }
+html.js .jeu-piste.visible { visibility: visible; opacity: 1; transition: opacity .45s var(--courbe); }
+html:not(.js) .jeu-piste { grid-area: auto; margin-bottom: 18px; }
+html:not(.js) .jeu-piste--attente { display: none; }
+.jeu-piste .surtitre { margin: 0 0 .4em; }
+.jeu-piste-titre { font-family: var(--police-titres); font-size: clamp(1.5rem, 1.2rem + 1vw, 2.1rem); line-height: 1.1; margin: 0 0 .4em; }
+.jeu-piste p { margin-bottom: .8em; }
+.jeu-piste .actions { gap: 10px 18px; margin: 0; }
+.jeu-note { grid-area: 2 / 1; margin: 14px 0 0; font-size: .92rem; color: var(--texte-doux); }
+@media (max-width: 900px) {
+  .jeu { grid-template-columns: minmax(0, 1fr); grid-template-areas: 'tete' 'leviers' 'scene'; }
+  .jeu-scene { position: static; }
+  .jeu-levier { grid-template-columns: 64px minmax(0, 1fr); padding: 12px 14px; column-gap: 14px; }
+}
+@media (max-width: 520px) {
+  .jeu { row-gap: 18px; }
+  .jeu-leviers { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; }
+  .jeu-leviers li:last-child { grid-column: 1 / -1; }
+  .jeu-levier { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto; min-height: 58px; padding: 10px 14px; border-radius: 14px; }
+  .jeu-levier-texte, .jeu-levier-galet { display: none; }
+  .jeu-levier-nom { align-self: center; font-size: 1.02rem; }
+  .jeu-scene { gap: 16px; padding: 20px 18px 22px; }
+  .jeu-cairn { width: 150px; }
+}
+
+/* L'outil recommandé par le jeu. */
+.outil { position: relative; }
+.outil-piste { position: absolute; top: 14px; left: 14px; z-index: 3; padding: .3em .8em; border-radius: 999px; background: var(--accent); color: #fff; font-size: .9rem; font-weight: 600; opacity: 0; scale: .8; transition: opacity .3s var(--courbe), scale .4s var(--courbe); pointer-events: none; }
+.outil.outil--piste .outil-piste { opacity: 1; scale: 1; }
+.outil.outil--piste .outil-media { box-shadow: 0 0 0 3px var(--accent); }
+
+/* Renaissance au lever du jour : la nuit se retire, la lumière monte au défilement. */
+.renaissance-cadre { position: relative; overflow: hidden; }
+.renaissance-cadre .media { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 0; }
+.aube { position: absolute; inset: 0; pointer-events: none; z-index: 1; }
+.aube span { position: absolute; inset: 0; }
+.aube-nuit { background: linear-gradient(180deg, rgba(14, 24, 36, .9) 0%, rgba(20, 32, 44, .7) 60%, rgba(20, 32, 44, .55) 100%); }
+.aube-lumiere { opacity: 0; background: radial-gradient(ellipse 60% 45% at var(--soleil-x, 42%) var(--soleil-y, 48%), rgba(255, 200, 150, .45), rgba(255, 200, 150, 0) 70%); }
+:is(html.secours, html:not(.js)) .aube-nuit { opacity: 0; }
+.renaissance-scene .renaissance-cadre .media::after { display: none; }
+.renaissance-mots { flex-direction: column; gap: 0; line-height: 1; text-align: center; }
+.renaissance-mots .mot-accent { color: #F6D8B8; }
+.renaissance-legende { background: rgba(31, 43, 51, .88); }
+
+/* Appel final et entreprises dans la même bande. */
+.appel--double { grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); align-items: stretch; }
+.appel-principal .appel-cairn { width: clamp(110px, 12vw, 160px); justify-self: start; margin: 0 0 18px; }
+.appel-principal { display: grid; align-content: center; }
+.appel-entreprises { padding: clamp(24px, 3vw, 40px); border-radius: var(--rayon); background: var(--fond); box-shadow: inset 0 0 0 1px var(--ligne); }
+.appel-entreprises h3 { font-size: clamp(1.5rem, 1.2rem + 1vw, 2.1rem); margin: 0 0 .4em; }
+.appel-entreprises .etiquettes li { background: var(--fond-2); }
+.appel-entreprises .actions { gap: 4px 20px; margin: 0; }
+@media (max-width: 760px) { .appel--double { grid-template-columns: minmax(0, 1fr); } .appel-principal .appel-cairn { order: 0; } }
+@media (max-width: 900px) {
+  .jeu-pierre:nth-child(n) .jeu-etiquette { left: 50%; right: auto; translate: -50% -50%; font-size: .85rem; }
+}
+
+/* v2 · pages intérieures : une seule forme de galet par page, rectangles doux ailleurs, plus de galets dans les listes et les cartes. */
+.approche-liste li { grid-template-columns: 76px minmax(0, 1fr); }
+.approche-num { grid-row: span 2; align-self: center; font-family: var(--police-titres); font-size: clamp(2rem, 1.5rem + 1.6vw, 3rem); line-height: 1; color: var(--accent); }
+@media (max-width: 760px) { .approche-liste li { grid-template-columns: 56px minmax(0, 1fr); } }
+.fiche-outil .fiche-media { aspect-ratio: 4 / 3; }
+.collectif-media, .ateliers-media { aspect-ratio: 4 / 5; max-height: 76svh; width: 100%; }
+.tarifs-tete { max-width: 760px; margin-bottom: clamp(24px, 3vw, 40px); }
+.tarifs-grille { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, .7fr); gap: clamp(32px, 5vw, 80px); align-items: start; }
+.tarifs-grille .tarifs-table { margin: 0; }
+.tarifs-conditions { padding: clamp(22px, 2.6vw, 34px); border-radius: var(--rayon); background: var(--fond-2); }
+.tarifs-conditions .points { margin-top: 0; }
+.tarifs-conditions .note-sante { margin-bottom: 0; }
+@media (max-width: 860px) { .tarifs-grille { grid-template-columns: minmax(0, 1fr); } }
+#formule { padding-bottom: clamp(28px, 4vw, 56px); }
+.pour-qui { padding-top: clamp(28px, 4vw, 56px); }
+.pilier-num { display: grid; place-items: center; width: clamp(56px, 5.4vw, 72px); aspect-ratio: 1; margin-top: 22px; border-radius: 50%; background: var(--fond); box-shadow: inset 0 0 0 2px var(--accent); font-family: var(--police-titres); font-size: clamp(1.3rem, 1rem + .8vw, 1.8rem); line-height: 1; color: var(--accent); }
+.piliers-liste li:nth-child(2n) .pilier-num { margin-top: 48px; }
+@media (max-width: 900px) {
+  .piliers-liste li { grid-template-columns: 64px minmax(0, 1fr); }
+  .pilier-num, .piliers-liste li:nth-child(2n) .pilier-num { margin-top: 0; width: 48px; font-size: 1.2rem; }
+}
+.inclus--cartes .repere { margin-top: .55em; }
+.avec-carole-portrait { aspect-ratio: 4 / 5; width: clamp(160px, 16vw, 220px); }
+@media (max-width: 760px) { .pour-qui-media, .collectif-media, .ateliers-media { aspect-ratio: 1; max-height: none; } }
+#renaissance { --soleil-x: 47%; --soleil-y: 44%; }
+@media (max-width: 760px) and (orientation: portrait) { #renaissance { --soleil-x: 50%; --soleil-y: 40%; } }
+/* v2 · accueil plus court : moins d'air entre les sections, scène Renaissance plus brève, cartes d'outils carrées. */
+.section { padding-block: clamp(56px, 7vw, 100px); }
+.renaissance-scene { --fx-longueur: 150svh; }
+@media (min-width: 901px) { .outil-media { aspect-ratio: 1; } }
+@media (max-width: 900px) { .outils-grille { gap: 36px; } }
+@media (max-width: 760px) { .carole-media { aspect-ratio: 1; } .carole-cabinet { width: 38%; } }
+/* Pied plus compact sur téléphone : coordonnées en pleine largeur, sommaire et réseaux côte à côte. */
+@media (max-width: 560px) {
+  .pied-grille { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px 20px; }
+  .pied-identite { grid-column: 1 / -1; }
+  .pied-logo { width: 84px; height: 84px; }
+}
