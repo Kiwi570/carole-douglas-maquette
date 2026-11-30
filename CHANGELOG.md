@@ -16,6 +16,7 @@ Lot 1 du rapport d'audit UX et design : plus de jeu, une forme de galet plus rar
 - Entreprises : nouvelle photo pour les ateliers QVCT, galets retirés des cartes de formation et de la carte conférences.
 - Six nouvelles illustrations générées (Grok) : mains et respiration, tasse près de la fenêtre, groupe en cercle, pause étirements en entreprise, lever du soleil sur la Manche (ordinateur et téléphone). Plus aucune illustration n'est utilisée sur deux pages.
 - Retirées : les illustrations « carte sophrologie » et « table de réunion », remplacées.
+- Carte Sophrologie de l'accueil : nouvelle image (une main sur la poitrine, l'autre sur le ventre), recadrée au centre de l'image générée, carrée sur ordinateur et sur téléphone.
 - Pages plus courtes : un peu moins d'air entre les sections, pied de page plus compact sur téléphone. L'accueil passe de 10,6 à 9,7 écrans sur ordinateur et de 13,3 à 12 sur téléphone.
 - Formulaires : le lien « Politique de confidentialité : à compléter » est retiré sous les formulaires (il reste noté dans la fiche du README et dans le pied de page).
 

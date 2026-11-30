@@ -622,3 +622,5 @@ html:not(.js) .jeu-piste--attente { display: none; }
   .pied-identite { grid-column: 1 / -1; }
   .pied-logo { width: 84px; height: 84px; }
 }
+/* La carte Sophrologie garde ses deux mains entières sur téléphone. */
+@media (max-width: 900px) { .outil[data-outil="sophrologie"] .outil-media { aspect-ratio: 1; max-height: none; } }

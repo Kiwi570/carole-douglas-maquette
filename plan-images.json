@@ -232,20 +232,21 @@
     "page": "Accueil",
     "emplacement": "carte Sophrologie",
     "priorite": "Indispensable",
-    "ratio": "4:5",
+    "ratio": "1:1",
     "largeurs": [
       640,
       960,
       1168
     ],
     "gabarit": "scene-metier",
-    "alt": "Mains posées sur le ventre, allongée sur un tapis, dans la lumière du matin",
-    "consigne_scene": "Seen from slightly above, a woman lying on her back on a pale linen mat in soft morning light, only her torso visible from the shoulders to the hips, both hands resting gently on her lower belly as she breathes, an oatmeal wool sweater, relaxed fingers, a folded blanket beside her, calm and intimate, her head out of the frame",
-    "beaute": 3,
+    "alt": "Une main sur la poitrine, l’autre sur le ventre, pour respirer calmement",
+    "consigne_scene": "Seen from slightly above, a slim woman lying on her back on a pale linen mat in soft morning light, only her torso visible from the shoulders to the hips, wearing a loose oatmeal wool sweater that fully covers her flat belly, one hand resting flat on her chest and the other hand resting flat on her belly over the sweater, the two hands apart and not touching, relaxed open fingers, a folded blanket beside her, calm and intimate, her head out of the frame",
+    "beaute": 4,
     "cadrage": [
       50,
-      40
-    ]
+      50
+    ],
+    "note": "recadrée au centre de l’image Grok (buste mal dessiné en haut et en bas)"
   },
   {
     "source": "recu/grok/collectif-cercle.jpg",

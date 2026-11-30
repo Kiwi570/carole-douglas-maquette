@@ -29,6 +29,13 @@
     "actionCourte": "Rendez-vous"
   },
   "pages": {
+    "404": {
+      "titre": "Page introuvable · Carole Douglas",
+      "description": "Cette page n'existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    },
     "accueil": {
       "titre": "Carole Douglas · Sophrologue et naturopathe au Havre",
       "description": "Prévention santé et énergie : sophrologie, naturopathie et accompagnement Renaissance Énergie au Havre, au cabinet avenue Foch ou en visio.",
@@ -63,13 +70,6 @@
       "nav": "Rendez-vous",
       "partageAlt": "Prendre rendez-vous avec Carole Douglas au Havre ou en visio",
       "accroche": "Au cabinet ou en visio"
-    },
-    "404": {
-      "titre": "Page introuvable · Carole Douglas",
-      "description": "Cette page n'existe pas ou plus.",
-      "nav": "Page introuvable",
-      "partageAlt": "Page introuvable",
-      "accroche": "Page introuvable"
     }
   },
   "accueil": {
@@ -104,7 +104,7 @@
       "titre": "Sophrologie, naturopathie, et un temps en groupe",
       "texte": "Séances individuelles au cabinet ou en visio, et une séance collective chaque mercredi au Havre.",
       "voir": "En savoir plus",
-      "altSophro": "Mains posées sur le ventre, allongée sur un tapis, dans la lumière du matin"
+      "altSophro": "Une main sur la poitrine, l’autre sur le ventre, pour respirer calmement"
     },
     "renaissance": {
       "mot1": "Renaissance",
